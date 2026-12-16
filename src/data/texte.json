@@ -1,10 +1,10 @@
 {
   "menueButton": "Menü",
   "skipLink": "Zum Inhalt springen",
-  "navAngebote": "Angebote",
+  "navAngebote": "Leistungen",
   "navRegion": "Region",
   "footerText": "Veränderung über Stärken statt über Druck. Organisationsberatung von Bea Eder, Diplom-Psychologin, in {ort}.",
-  "footerAngebote": "Angebote",
+  "footerAngebote": "Leistungen",
   "footerRegion": "Region",
   "footerMehrTitel": "Mehr",
   "footerRechtTitel": "Rechtliches",
@@ -14,7 +14,7 @@
   "ctaEyebrow": "Erstgespräch",
   "ctaDefault": {
     "title": "Steht bei Ihnen eine Veränderung an?",
-    "text": "Wir sprechen kostenfrei und unverbindlich darüber. Sie schildern Ihre Lage, ich sage Ihnen ehrlich, was ich für sinnvoll halte.",
+    "text": "Sie schildern Ihre Situation. Gemeinsam klären wir, wo ich Sie unterstützen kann und welcher erste Schritt sinnvoll ist.",
     "button": "Erstgespräch vereinbaren"
   },
   "seiteFaq": "Häufige Fragen",
@@ -25,7 +25,7 @@
   "ratgeberName": "Ratgeber",
   "ratgeberMeta": "Von Bea Eder · Stand {datum} · etwa {minuten} Minuten Lesezeit",
   "startHeroButton1": "Erstgespräch vereinbaren",
-  "startHeroButton2": "Wie ich begleite",
+  "startHeroButton2": "Mein Angebot",
   "startMehrDazu": "Mehr dazu →",
   "startFuer": "Für",
   "startHaltung": "Meine Haltung",

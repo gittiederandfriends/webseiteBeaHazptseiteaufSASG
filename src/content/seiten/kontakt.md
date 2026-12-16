@@ -1,9 +1,9 @@
 ---
 title: "Kontakt und Erstgespräch | eder & friends"
-description: "Kostenfreies Erstgespräch mit Bea Eder: telefonisch, per E-Mail oder vor Ort. Diplom-Psychologin in Otterfing, tätig im Oberland, in München und Rosenheim."
+description: "Erstgespräch mit Bea Eder per Telefon oder E-Mail vereinbaren. Diplom-Psychologin und Organisationsberaterin in Otterfing, tätig in ganz Bayern."
 h1: "Kontakt und Erstgespräch"
 eyebrow: "Sprechen wir darüber"
-lead: "Das Erstgespräch ist kostenfrei und unverbindlich. Sie schildern Ihre Lage, ich sage Ihnen ehrlich, was ich für sinnvoll halte, und ob und wie ich helfen kann."
+lead: "Sie schildern Ihre Situation. Gemeinsam klären wir, wie ich Sie unterstützen kann und welcher erste Schritt sinnvoll ist."
 kind: info
 related: ["integrations-check", "haeufige-fragen"]
 cta:
@@ -18,9 +18,9 @@ cta:
 - **E-Mail:** [bea.eder@ederandfriends.com](mailto:bea.eder@ederandfriends.com?subject=Erstgespr%C3%A4ch)
 - **Ort:** Otterfing, Landkreis Miesbach. Ich komme zu Ihnen.
 
-## Termin online buchen {#termin}
+<h2 id="termin">Termin vereinbaren</h2>
 
-Eine Online-Terminbuchung wird noch eingerichtet. Bis dahin vereinbaren wir Termine am schnellsten per Telefon oder E-Mail.
+Rufen Sie mich an oder schreiben Sie mir eine E-Mail, um einen Termin für Ihr Erstgespräch zu vereinbaren.
 
 ## Was Sie für das Erstgespräch mitbringen
 
@@ -35,4 +35,4 @@ Nichts Besonderes. Hilfreich sind drei Angaben: **Was ist passiert** (Übernahme
 
 ## Einzugsgebiet
 
-[Oberland](/organisationsentwicklung-oberland/) (Otterfing, Holzkirchen, Miesbach, Tegernsee, Bad Tölz), [München](/organisationsentwicklung-muenchen/) und [Rosenheim](/organisationsentwicklung-rosenheim/).
+Mein Standort ist Otterfing. Ich begleite Unternehmen vor Ort in ganz Bayern.

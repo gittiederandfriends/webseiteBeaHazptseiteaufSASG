@@ -48,27 +48,20 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
   <meta property="og:url" content={canonical} />
   <meta property="og:site_name" content={site.name} />
   <meta name="twitter:card" content="summary" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%236B7F5C'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23F5F1EB' font-family='Georgia'%3Ee%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23165a94'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='%23F5F1EB' font-family='Georgia'%3Ee%3C/text%3E%3C/svg%3E" />
   {all.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head>
 <body>
   <a class="skip" href="#inhalt">{t.skipLink}</a>
-  {site.preview && (
-    <div class="preview"><strong>{t.vorschauKopf} {site.previewDate}</strong> · {site.previewText} · <a href="/intern/freigabe/">{t.vorschauLink}</a></div>
-  )}
   <header class="top">
     <div class="wrap nav">
       <a class="brand" href="/">{site.brandTop}<span class="amp"> &amp; </span>{site.brandBottom}</a>
       <input type="checkbox" id="mt" class="menu-toggle" aria-label="Menü" />
       <label for="mt" class="menu-btn">{t.menueButton}</label>
       <nav class="nav-links" aria-label="Hauptmenü">
-        <details class="dd"><summary>{t.navAngebote}</summary>
-          <div class="menu">{nav.angebote.map((n) => <a href={n.url}>{n.title}<small>{n.text}</small></a>)}</div>
-        </details>
-        <details class="dd"><summary>{t.navRegion}</summary>
-          <div class="menu">{nav.regionen.map((n) => <a href={n.url}>{n.title}{n.text && <small>{n.text}</small>}</a>)}</div>
-        </details>
+        <a href="/#angebot">{t.navAngebote}</a>
         {nav.hauptmenue.map((n) => <a href={n.url}>{n.title}</a>)}
+        <a href="/#netzwerk">Netzwerk</a>
         <a class="btn" href={nav.button.url}>{nav.button.title}</a>
       </nav>
     </div>
@@ -83,17 +76,12 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
           <p style="margin-top:10px"><a href={`tel:${site.phoneLink}`}>{site.phone}</a><br /><a href={`mailto:${site.email}`}>{site.email}</a></p>
         </div>
         <div><h4>{t.footerAngebote}</h4><ul>{nav.angebote.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
-        <div><h4>{t.footerRegion}</h4><ul>{nav.regionen.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul>
+        <div><h4>{t.footerRegion} Bayern</h4><ul>{nav.regionen.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul>
           <h4 style="margin-top:18px">{t.footerMehrTitel}</h4><ul>{nav.footerMehr.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
         <div><h4>{t.footerRechtTitel}</h4><ul>{nav.footerRecht.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
       </div>
       <p class="copy">© {new Date().getFullYear()} {t.copyright.replace('{ort}', site.locality)}</p>
     </div>
   </footer>
-  <script>
-    document.addEventListener('click', (e) => {
-      document.querySelectorAll('details.dd[open]').forEach((d) => { if (!d.contains(e.target as Node)) d.removeAttribute('open'); });
-    });
-  </script>
 </body>
 </html>

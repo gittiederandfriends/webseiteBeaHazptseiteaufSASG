@@ -3,7 +3,7 @@ title: "Über Bea Eder: Diplom-Psychologin und Beraterin"
 description: "Bea Eder, Diplom-Psychologin und Changemanagerin: über 20 Jahre Personalarbeit, Integration nach Firmenübernahmen, seit 2013 selbstständig in Otterfing."
 h1: "Bea Eder – Diplom-Psychologin, Changemanagerin, Beraterin"
 eyebrow: "Über mich"
-lead: "Veränderung kenne ich nicht nur aus Seminaren. Ich habe sie über 20 Jahre in der Personalarbeit von innen begleitet und zuletzt die Integration nach Firmenübernahmen in einem Anlagenbau-Konzern verantwortet. Heute bringe ich diese Erfahrung mit eder & friends zu Betrieben im Oberland, in München und in Rosenheim."
+lead: "Veränderung kenne ich nicht nur aus Seminaren. Ich habe sie über 20 Jahre in der Personalarbeit von innen begleitet und zuletzt die Integration nach Firmenübernahmen in einem Anlagenbau-Konzern verantwortet. Heute bringe ich diese Erfahrung mit eder & friends zu Unternehmen in ganz Bayern."
 kind: info
 related: ["uebernahme-nachfolge", "fuehrungskraefte-begleiten", "ratgeber/staerkenorientiert-fuehren"]
 faq:
@@ -55,9 +55,7 @@ Nach dem VIA-Modell der Charakterstärken: Fairness und Vergebungsbereitschaft, 
 
 ## Netzwerk
 
-eder & friends arbeitet im Netzwerk: **Andrea Prehofer**, Mathematikerin mit über zwei Jahrzehnten Führungserfahrung und seit 2014 in Beratung, Training und Coaching, ergänzt mit analytischer Klarheit und Empathie.
-
-<img src="/img/andrea.jpg" alt="Andrea Prehofer" width="120" height="120" style="border-radius:50%;object-fit:cover" />
+Je nach Projekt arbeite ich mit Partnerinnen und Partnern zusammen. [Das Netzwerk kennenlernen](/#netzwerk).
 
 ## Kontakt
 

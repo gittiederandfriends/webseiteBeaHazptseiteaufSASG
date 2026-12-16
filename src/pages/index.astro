@@ -1,76 +1,99 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import s from '../data/start.json';
 import site from '../data/site.json';
+import nav from '../data/navigation.json';
+import network from '../data/netzwerk.json';
 import t from '../data/texte.json';
-const rat = (await getCollection('seiten')).filter((e) => e.data.kind === 'ratgeber').sort((a, b) => a.id.localeCompare(b.id)).slice(0, 3);
-const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: s.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
 ---
-<Base title={s.title} description={s.description} path="/" schema={[faqLd]}>
-  <section class="hero"><div class="wrap">
-    <p class="eyebrow">{s.eyebrow}</p>
-    <h1>{s.h1a} <em>{s.h1b}</em></h1>
-    <p class="lead">{s.lead}</p>
-    <div class="actions"><a class="btn" href="/kontakt/">{t.startHeroButton1}</a><a class="btn btn-ghost" href="/uebernahme-nachfolge/">{t.startHeroButton2}</a></div>
-    <div class="trust">{s.trust.map(([a, b]) => <span><b>{a}</b> {b}</span>)}</div>
-  </div></section>
+<Base title={s.title} description={s.description} path="/">
+  <section class="hero">
+    <div class="wrap home-hero">
+      <div>
+        <p class="eyebrow">{s.eyebrow}</p>
+        <h1>{s.h1}</h1>
+        <p class="lead">{s.lead}</p>
+        <div class="actions">
+          <a class="btn" href={site.bookingUrl}>{t.startHeroButton1}</a>
+          <a class="btn btn-ghost" href="#angebot">{t.startHeroButton2}</a>
+        </div>
+      </div>
+      <figure class="hero-portrait">
+        <img src="/img/bea-freigestellt.png" alt={t.startPersonBildAlt} fetchpriority="high" />
+        <figcaption><strong>{site.owner}</strong><span>{site.jobTitle}</span></figcaption>
+      </figure>
+    </div>
+  </section>
 
-  <section class="block alt"><div class="wrap">
-    <p class="section-eyebrow">{s.painEyebrow}</p><h2 class="section-title">{s.painTitle}</h2><p class="section-lead">{s.painLead}</p>
-    <div class="grid3">{s.pains.map(([q, t]) => <div class="card"><div class="q">{q}</div><p>{t}</p></div>)}</div>
-  </div></section>
+  <section class="block alt center" id="angebot">
+    <div class="wrap">
+      <h2 class="section-title">{s.offersTitle}</h2>
+      <div class="grid3 icon-grid">
+        {nav.angebote.map((offer) => (
+          <a class="offer-link" href={offer.url}>
+            <span class="icon-circle"><img src={`/img/leistungen/${offer.icon}.svg`} alt="" width="96" height="96" /></span>
+            <h3>{offer.title}</h3>
+            <p>{offer.text}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
 
-  <section class="block" id="angebote"><div class="wrap">
-    <p class="section-eyebrow">{s.offersEyebrow}</p><h2 class="section-title">{s.offersTitle}</h2><p class="section-lead">{s.offersLead}</p>
-    <div class="grid2">{s.offers.map((o) => (
-      <article class="offer"><div class="num">{o.num}</div><h3><a href={o.url} style="color:inherit;text-decoration:none">{o.title}</a></h3><p>{o.text}</p>
-        <ul>{o.items.map((i) => <li>{i}</li>)}</ul><p class="for"><strong>{t.startFuer}</strong> {o.for}</p><p style="margin-top:14px"><a href={o.url}>{t.startMehrDazu}</a></p></article>))}</div>
-    <div class="grid3" style="grid-template-columns:1fr 1fr;margin-top:26px">{s.extras.map(([t, d, u, b]) => <div class="card"><div class="q">{t}</div><p>{d}</p><a class="more" href={u}>{b} →</a></div>)}</div>
-  </div></section>
+  <section class="block" id="ueber-mich">
+    <div class="wrap narrow">
+      <h2 class="section-title">{s.aboutTitle}</h2>
+      <p>{s.about}</p>
+      <p class="region-text">{s.region}</p>
+      <a href="/ueber-bea/">{t.startPersonLink}</a>
+    </div>
+  </section>
 
-  <section class="block alt" id="ablauf"><div class="wrap">
-    <p class="section-eyebrow">{s.stepsEyebrow}</p><h2 class="section-title">{s.stepsTitle}</h2><p class="section-lead">{s.stepsLead}</p>
-    <div class="steps">{s.steps.map(([t, d], i) => <div class="step"><div class="dot">{i + 1}</div><h3>{t}</h3><p>{d}</p></div>)}</div>
-  </div></section>
+  <section class="block alt" id="anlaesse">
+    <div class="wrap">
+      <h2 class="section-title">Aus zwei Firmen <em>ein Team.</em></h2>
+      <p class="occasion-heading">{s.occasionTitle}</p>
+      <p class="section-lead">{s.occasionLead}</p>
+      <div class="grid3 icon-grid center">
+        {s.occasions.map((occasion) => (
+          <div class="occasion">
+            <span class="icon-circle"><img src={`/img/leistungen/${occasion.icon}.svg`} alt="" width="96" height="96" loading="lazy" /></span>
+            <h3>{occasion.title}</h3>
+            <p>{occasion.text}</p>
+          </div>
+        ))}
+      </div>
+      <aside class="home-check">
+        <div><h3>{s.checkTitle}</h3><p>{s.checkText}</p></div>
+        <a class="btn btn-ghost" href="/integrations-check/">{t.startMehrDazu}</a>
+      </aside>
+    </div>
+  </section>
 
-  <section class="block stance"><div class="wrap">
-    <p class="section-eyebrow">{t.startHaltung}</p>
-    <blockquote>{s.stanceQuote[0]} <em>{s.stanceQuote[1]}</em> {s.stanceQuote[2]}</blockquote>
-    <div class="stance-grid">{s.stance.map(([h, t]) => <div><h3>{h}</h3><p>{t}</p></div>)}</div>
-  </div></section>
+  <section class="block" id="netzwerk">
+    <div class="wrap narrow">
+      <h2 class="section-title">{network.title}</h2>
+      <p class="network-intro">{network.intro}</p>
+      <div class="network-list">
+        {network.people.map((person) => (
+          <article class="person">
+            <img src={person.photo} alt="" width="150" height="150" loading="lazy" />
+            <div><h3>{person.name}</h3><p class="role">{person.role}</p><p>{person.bio}</p></div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
 
-  <section class="block"><div class="wrap">
-    <p class="section-eyebrow">{s.toolsEyebrow}</p><h2 class="section-title">{s.toolsTitle}</h2><p class="section-lead">{s.toolsLead}</p>
-    <div class="tools">{s.tools.map(([t, d]) => <div class="tool"><h3>{t}</h3><p>{d}</p></div>)}</div>
-  </div></section>
-
-  <section class="block alt" id="ueber-mich"><div class="wrap">
-    <p class="section-eyebrow">{s.personEyebrow}</p><h2 class="section-title">{s.personTitle}</h2>
-    <div class="person" style="margin-top:30px"><img src="/img/bea.jpg" alt={t.startPersonBildAlt} width="150" height="150" />
-      <div><h3>Bea Eder</h3><div class="role">{t.startPersonRolle}</div>
-        {s.personText.map((p) => <p style="margin-bottom:10px;color:var(--ink-soft)">{p}</p>)}<a href="/ueber-bea/">{t.startPersonLink}</a></div></div>
-  </div></section>
-
-  <section class="block center"><div class="wrap">
-    <p class="section-eyebrow">{s.regionEyebrow}</p><h2 class="section-title">{s.regionTitle}</h2><p class="section-lead">{s.regionLead}</p>
-    <div class="pills">{s.regionLinks.map(([t, u]) => <a class="pill" href={u} style="font-weight:600;color:var(--ink)">{t}</a>)}{s.regionPills.map((t) => <span class="pill">{t}</span>)}</div>
-  </div></section>
-
-  <section class="block alt"><div class="wrap narrow" style="max-width:860px">
-    <p class="section-eyebrow">{t.ratgeberName}</p><h2 class="section-title">{t.startRatgeberTitel}</h2>
-    <div class="related-grid" style="margin-top:24px">{rat.map((r) => <a class="card" href={`/${r.id}/`} style="text-decoration:none;color:inherit"><div class="q" style="font-size:19px">{r.data.h1}</div><p>{r.data.description}</p></a>)}</div>
-    <p style="margin-top:20px"><a href="/ratgeber/">{t.startRatgeberAlle}</a></p>
-  </div></section>
-
-  <section class="block faq"><div class="wrap narrow">
-    <p class="section-eyebrow">{t.startFaqEyebrow}</p><h2 class="section-title">{t.startFaqTitel}</h2>
-    {s.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
-    <p style="margin-top:22px"><a href="/haeufige-fragen/">{t.startFaqAlle}</a></p>
-  </div></section>
-
-  <section class="cta"><div class="wrap">
-    <p class="section-eyebrow">{t.ctaEyebrow}</p><h2 class="section-title">{s.ctaTitle}</h2><p class="section-lead">{s.ctaText}</p>
-    <div class="actions"><a class="btn" href="/kontakt/">{t.startHeroButton1}</a><a class="btn btn-ghost" href={`tel:${site.phoneLink}`}>{site.phone}</a></div>
-  </div></section>
+  <section class="cta">
+    <div class="wrap">
+      <p class="section-eyebrow">{t.ctaEyebrow}</p>
+      <h2 class="section-title">{s.ctaTitle}</h2>
+      <p class="section-lead">{s.ctaText}</p>
+      <div class="actions">
+        <a class="btn" href={site.bookingUrl}>{t.startHeroButton1}</a>
+        <a class="btn btn-ghost" href={`tel:${site.phoneLink}`}>{site.phone}</a>
+      </div>
+    </div>
+  </section>
 </Base>

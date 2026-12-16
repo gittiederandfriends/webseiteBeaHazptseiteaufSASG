@@ -30,7 +30,7 @@ if (d.kind === 'ratgeber') schema.push({ '@context': 'https://schema.org', '@typ
   datePublished: d.updated, dateModified: d.updated, inLanguage: 'de', mainEntityOfPage: base + path,
   author: { '@type': 'Person', name: site.owner, url: base + '/ueber-bea/' }, publisher: { '@id': base + '/#organisation' } });
 if (['hub', 'angebot'].includes(d.kind)) schema.push({ '@context': 'https://schema.org', '@type': 'Service', name: d.h1, description: d.description,
-  provider: { '@id': base + '/#organisation' }, areaServed: 'Oberbayern', url: base + path });
+  provider: { '@id': base + '/#organisation' }, areaServed: site.areaServed, url: base + path });
 const cta = d.cta ?? t.ctaDefault;
 ---
 <Base title={d.title} description={d.description} path={path} schema={schema} noindex={d.noindex} crumbs={crumbs} ogType={d.kind === 'ratgeber' ? 'article' : 'website'}>
@@ -39,6 +39,7 @@ const cta = d.cta ?? t.ctaDefault;
     <header class="page-head">
       {d.eyebrow && <p class="eyebrow">{d.eyebrow}</p>}
       <h1>{d.h1}</h1>
+      {d.claim && <p class="page-claim">{d.claim}</p>}
       {d.lead && <p class="lead">{d.lead}</p>}
       {d.kind === 'ratgeber' && <p class="meta">{t.ratgeberMeta.replace('{datum}', d.updated.split('-').reverse().join('.')).replace('{minuten}', String(minutes))}</p>}
     </header>

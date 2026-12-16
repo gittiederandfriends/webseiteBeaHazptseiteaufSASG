@@ -1,91 +1,34 @@
 {
-  "title": "Change nach Übernahme und Nachfolge | eder & friends",
-  "description": "Diplom-Psychologin Bea Eder begleitet Teams nach Übernahme, Nachfolge und Umstrukturierung: klare Rollen, Stärken statt Druck. Oberland, München, Rosenheim.",
-  "eyebrow": "Change · Teamentwicklung · Übernahme und Nachfolge",
-  "h1a": "Aus zwei Firmen",
-  "h1b": "ein Team.",
-  "lead": "Ich begleite Veränderungsprozesse nach Übernahmen und Nachfolgen – mit klaren Rollen, Aufgaben und Kompetenzen und mit dem Blick auf die Stärken, die beide Seiten mitbringen.",
-  "trust": [
-    ["Diplom-Psychologin", "und Changemanagerin"],
-    ["Seit 2013", "Beraterin, Trainerin und Coach"],
-    ["Über 20 Jahre", "Personalarbeit, zuletzt Integration nach Firmenübernahmen"],
-    ["Vor Ort", "Oberland, München, Rosenheim"]
-  ],
-  "painEyebrow": "Die Lage nach dem Vertrag",
-  "painTitle": "Auf dem Papier ist alles geregelt. Im Alltag nicht.",
-  "painLead": "Ob Firmenkauf, Fusion oder Generationswechsel: Der Vertrag ist unterschrieben, aber die eigentliche Arbeit beginnt erst. Diese Sätze höre ich dann immer wieder.",
-  "pains": [
-    ["„Wer entscheidet hier eigentlich was?“", "Zuständigkeiten sind unklar, Entscheidungen bleiben liegen oder landen alle beim Chef."],
-    ["„Bei uns war das immer anders.“", "Zwei Arten zu arbeiten treffen aufeinander. Aus Unterschieden werden Lager."],
-    ["„Die Guten schauen sich schon um.“", "Unsicherheit kostet Vertrauen. Wer gefragt ist, geht zuerst."]
-  ],
-  "offersEyebrow": "Zwei Schwerpunkte",
-  "offersTitle": "Veränderung begleiten. Teams entwickeln.",
-  "offersLead": "Ich arbeite mit der ganzen Organisation, mit Teams und mit Führungskräften – je nachdem, wo der Hebel liegt.",
-  "offers": [
+  "title": "Organisationsberatung in Bayern | eder & friends",
+  "description": "Bea Eder begleitet Unternehmer, Führungskräfte und Teams in Bayern bei Veränderung, Übernahme und Nachfolge.",
+  "eyebrow": "Organisationsberatung für Unternehmer und Führungskräfte",
+  "h1": "Ich begleite Führungskräfte und ihre Teams durch Veränderungen.",
+  "lead": "Bei einer Übernahme, einer Nachfolge oder einer Neuaufstellung helfe ich Ihnen, Rollen zu klären und die Zusammenarbeit im Alltag zu gestalten.",
+  "offersTitle": "Mein Angebot",
+  "aboutTitle": "Bea Eder",
+  "about": "Als Diplom-Psychologin, Organisationsberaterin und Changemanagerin verbinde ich den Blick auf Strukturen mit dem, was Führungskräfte und Teams im Alltag brauchen.",
+  "region": "Mein Standort ist Otterfing. Ich begleite Unternehmen vor Ort in ganz Bayern.",
+  "occasionTitle": "Auf dem Papier ist alles geregelt. Im Alltag nicht.",
+  "occasionLead": "Wenn Verantwortlichkeiten wechseln, braucht das Team Klarheit darüber, wer entscheidet, was sich ändert und wie die Zusammenarbeit künftig aussieht.",
+  "occasions": [
     {
-      "num": "01", "title": "Zusammenwachsen nach Übernahme und Nachfolge", "url": "/uebernahme-nachfolge/",
-      "text": "Damit aus zwei Belegschaften eine Firma wird – oder aus dem Betrieb des Seniors der Betrieb der Nachfolgerin.",
-      "items": ["Integrations-Workshop „Das Beste aus beiden Firmen“", "Rollen, Aufgaben und Kompetenzen neu klären", "Teamentwicklung an den Schnittstellen", "Begleitung der Führungskräfte in der neuen Rolle"],
-      "for": "Geschäftsführung, Käufer, Nachfolgerinnen und Nachfolger, Personalverantwortliche"
+      "icon": "uebernahme",
+      "title": "Firmenübernahme",
+      "text": "Zwei Belegschaften finden gemeinsame Rollen und Arbeitsweisen."
     },
     {
-      "num": "02", "title": "Führen, wenn sich alles ändert", "url": "/fuehren-in-veraenderung/",
-      "text": "Für Umstrukturierungen, neue Abläufe, Digitalisierungsprojekte oder die Einführung von KI – wenn sich Aufgaben verschieben und Teams Halt brauchen.",
-      "items": ["Teams durch die Veränderung führen", "Rollenklärung im eigenen Bereich", "Feedback- und Leistungsgespräche, die motivieren", "Workshops, Klausuren und Strategietage moderieren"],
-      "for": "Führungskräfte, Führungsteams, Personalentwicklung"
+      "icon": "generation",
+      "title": "Nachfolge",
+      "text": "Die bisherige und die neue Führung gestalten die Übergabe mit dem Team."
+    },
+    {
+      "icon": "umbau",
+      "title": "Umbau",
+      "text": "Das Team klärt, wie Aufgaben und Entscheidungen künftig verteilt sind."
     }
   ],
-  "extras": [
-    ["Integrations-Check", "Ein Tag vertrauliche Gespräche, danach eine klare Landkarte und drei nächste Schritte. Festpreis, Ergebnis in drei Wochen.", "/integrations-check/", "Mehr zum Check"],
-    ["Führungskräfte begleiten", "Coaching für Nachfolgerinnen, neue Führungskräfte und die Führung in der Mitte – eingebettet in den Veränderungsprozess.", "/fuehrungskraefte-begleiten/", "Mehr zur Begleitung"]
-  ],
-  "stepsEyebrow": "So gehe ich vor",
-  "stepsTitle": "Vier Schritte vom Vertrag zum Team.",
-  "stepsLead": "Jeder Prozess ist anders. Diese vier Schritte geben die Richtung vor.",
-  "steps": [
-    ["Wertschätzen", "Was hat jede Seite stark gemacht? Was nehmen wir mit? Wer seine Geschichte anerkannt sieht, kann sich auf Neues einlassen."],
-    ["Klarheit schaffen", "Rollen, Aufgaben und Kompetenzen klären. Wer entscheidet, wer wirkt mit, wer wird informiert?"],
-    ["Selbstführung stärken", "Führungskräfte sind selbst betroffen und sollen trotzdem Halt geben. Erst sich selbst führen, dann andere."],
-    ["Verankern", "Nach etwa 90 Tagen gemeinsam prüfen: Funktioniert das neue Miteinander im Alltag? Was braucht es noch?"]
-  ],
-  "stanceQuote": ["Veränderung über", "Stärken", "statt über Druck."],
-  "stance": [
-    ["Erst schauen, was trägt", "Viele Veränderungsprojekte beginnen mit der Suche nach Widerständen. Ich beginne mit der Frage, was schon funktioniert, und baue darauf auf. Das ist psychologisch fundiert und in der Praxis erprobt."],
-    ["Dann ehrlich hinschauen", "Stärkenorientiert heißt nicht, Probleme wegzulächeln. Unklare Rollen, Konflikte und Verluste gehören auf den Tisch – klar benannt und lösungsorientiert bearbeitet."]
-  ],
-  "toolsEyebrow": "Werkzeugkasten",
-  "toolsTitle": "Was ich dafür mitbringe.",
-  "toolsLead": "Methoden, die ich je nach Lage kombiniere.",
-  "tools": [
-    ["Rollenklärung", "Rollen-Steckbriefe, Entscheidungsmatrix, Zuständigkeiten an Schnittstellen."],
-    ["Teamentwicklung und Teamcoaching", "Vom Nebeneinander zum Miteinander – mit Workshops, die im Alltag nachwirken."],
-    ["Moderation und Strategieworkshops", "Klausuren, Strategietage und Großgruppen, zum Beispiel Mitarbeiterversammlungen nach einer Übernahme."],
-    ["Konfliktklärung und Mediation", "Ausgebildete Wirtschaftsmediatorin – wenn sich Fronten verhärtet haben."],
-    ["Positive Leadership", "Stärkenorientierte Führung, zertifiziert nach PERMA-Lead®."],
-    ["Coaching und Onboarding", "Begleitung einzelner Führungskräfte und neuer Führungskräfte als Teil des Prozesses."]
-  ],
-  "personEyebrow": "Über mich",
-  "personTitle": "Erfahrung von innen.",
-  "personText": [
-    "Über 20 Jahre Personalarbeit, zuletzt in einem international tätigen Anlagenbau-Konzern verantwortlich für die Integration nach Firmenübernahmen und für Change Management. Ich kenne Übernahmen also nicht aus dem Lehrbuch, sondern von innen.",
-    "Seit 2013 bin ich Beraterin, Trainerin und Coach. Diplom-Psychologin, Changemanagerin, zertifizierte PERMA-Lead®-Beraterin, Wirtschaftsmediatorin."
-  ],
-  "regionEyebrow": "Wo ich arbeite",
-  "regionTitle": "Vor Ort zwischen Tegernsee, München und Rosenheim.",
-  "regionLead": "Veränderung begleitet man am besten persönlich. Ich komme zu Ihnen in den Betrieb.",
-  "regionLinks": [
-    ["Oberland", "/organisationsentwicklung-oberland/"],
-    ["München", "/organisationsentwicklung-muenchen/"],
-    ["Rosenheim", "/organisationsentwicklung-rosenheim/"]
-  ],
-  "regionPills": ["Otterfing", "Holzkirchen", "Miesbach", "Tegernsee", "Bad Tölz"],
-  "faq": [
-    ["Wann sollten wir Sie bei einer Übernahme dazuholen?", "So früh wie möglich – idealerweise, bevor die Belegschaft informiert wird. Die ersten Wochen prägen, ob Vertrauen entsteht oder verloren geht. Aber auch Monate später lohnt es sich, wenn es hakt."],
-    ["Arbeiten Sie auch ohne Übernahme?", "Ja. Umstrukturierungen, neue Führung, die Einführung von KI oder digitalen Systemen oder ein Team, das nicht zusammenfindet – überall dort, wo sich Rollen und Zusammenarbeit verändern."],
-    ["Wie läuft der Einstieg ab?", "Mit einem kostenfreien Erstgespräch. Sie schildern Ihre Lage, ich sage ehrlich, ob und wie ich helfen kann. Danach bekommen Sie ein klares Angebot. Wer klein einsteigen möchte, beginnt mit dem Integrations-Check."],
-    ["Wie groß müssen die Unternehmen sein?", "Ich arbeite mit Familienbetrieben, Mittelstand und Konzernbereichen. Entscheidend ist nicht die Größe, sondern dass Sie die Veränderung bewusst gestalten wollen."]
-  ],
-  "ctaTitle": "Steht bei Ihnen eine Veränderung an?",
-  "ctaText": "Lassen Sie uns sprechen – kostenfrei und unverbindlich. Sie schildern Ihre Lage, ich sage Ihnen ehrlich, was ich für sinnvoll halte."
+  "checkTitle": "Integrations-Check",
+  "checkText": "Ein Einstieg, um nach einer Übernahme oder Nachfolge zu klären, wo Rollen und Zusammenarbeit haken und welche Schritte zuerst helfen.",
+  "ctaTitle": "Was verändert sich bei Ihnen?",
+  "ctaText": "Sie schildern Ihre Situation. Gemeinsam klären wir, wo ich Sie unterstützen kann und welcher erste Schritt sinnvoll ist."
 }

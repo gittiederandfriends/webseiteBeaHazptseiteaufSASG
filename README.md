@@ -8,6 +8,7 @@ Astro-Projekt, statisch gebaut. **Alle Texte stehen in Dateien**, nie im Code. S
 |---|---|---|
 | Inhaltsseiten (Angebote, Region, Über Bea, Fragen, Kontakt, Impressum, Datenschutz) | `src/content/seiten/*.md` | Markdown mit Kopfdaten (Titel, Beschreibung, H1, FAQ, Quellen) |
 | Ratgeber-Artikel | `src/content/seiten/ratgeber/*.md` | wie oben, `kind: ratgeber` |
+| Netzwerkprofile | `src/data/netzwerk.json` | JSON |
 | Startseite | `src/data/start.json` | JSON |
 | Menü und Fußzeilen-Links | `src/data/navigation.json` | JSON |
 | Feste Beschriftungen (Buttons, Überschriften, 404, Ratgeber-Übersicht) | `src/data/texte.json` | JSON |
@@ -19,7 +20,7 @@ Das Aussehen steht in `src/styles/site.css`, die Vorlagen in `src/layouts/` und 
 ## Übergangsdomain und Livegang
 
 - `siteUrl` in `src/data/site.json` ist die Adresse der Seite (Canonical, Sitemap, Schema).
-- Solange `preview` in `site.json` auf `true` steht, sind alle Seiten auf `noindex`, `robots.txt` sperrt alles, und oben erscheint das Entwurfs-Band.
+- Solange `preview` in `site.json` auf `true` steht, sind alle Seiten auf `noindex`, `robots.txt` sperrt alles, und der Build bleibt für die Übergangsdomain konfiguriert.
 - **Livegang:** `siteUrl` auf die echte Domain setzen, `preview` auf `false`, Seite `src/content/seiten/intern/freigabe.md` entfernen.
 
 ## Veröffentlichen

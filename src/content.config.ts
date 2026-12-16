@@ -9,6 +9,7 @@ const seiten = defineCollection({
     description: z.string(),           // Beschreibung für Google (140 bis 155 Zeichen)
     h1: z.string(),
     eyebrow: z.string().optional(),
+    claim: z.string().optional(),
     lead: z.string().optional(),       // Antwort-zuerst-Absatz
     kind: z.enum(['hub', 'angebot', 'ort', 'ratgeber', 'info', 'recht']).default('info'),
     updated: z.string().default('2026-12-16'),

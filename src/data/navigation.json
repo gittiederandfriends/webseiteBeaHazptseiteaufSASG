@@ -1,24 +1,40 @@
 {
   "angebote": [
     {
-      "url": "/uebernahme-nachfolge/",
-      "title": "Zusammenwachsen nach Übernahme und Nachfolge",
-      "text": "Rollen klären, Teams verbinden"
-    },
-    {
+      "icon": "change",
       "url": "/fuehren-in-veraenderung/",
-      "title": "Führen, wenn sich alles ändert",
-      "text": "Umstrukturierung, Digitalisierung, neue Führung"
+      "title": "Change Management",
+      "text": "Veränderungen verständlich machen und gemeinsam umsetzen."
     },
     {
+      "icon": "coaching",
       "url": "/fuehrungskraefte-begleiten/",
-      "title": "Führungskräfte in Veränderung begleiten",
-      "text": "Coaching im Prozess"
+      "title": "Führungskräfte-Coaching",
+      "text": "In einer neuen Rolle Orientierung finden und klar entscheiden."
     },
     {
-      "url": "/integrations-check/",
-      "title": "Integrations-Check",
-      "text": "Festpreis-Einstieg in drei Wochen"
+      "icon": "nachfolge",
+      "url": "/unternehmensnachfolge/",
+      "title": "Unternehmensnachfolge",
+      "text": "Die Übergabe gestalten und das Team durch den Wechsel führen."
+    },
+    {
+      "icon": "team",
+      "url": "/teamentwicklung/",
+      "title": "Teamentwicklung",
+      "text": "Konflikte klären und eine offene Zusammenarbeit fördern."
+    },
+    {
+      "icon": "integration",
+      "url": "/uebernahme-nachfolge/",
+      "title": "Integration nach Übernahme",
+      "text": "Rollen und Abläufe klären, damit zwei Belegschaften zusammenwachsen."
+    },
+    {
+      "icon": "resilienz",
+      "url": "/resilienz-im-betrieb/",
+      "title": "Resilienz im Betrieb",
+      "text": "Belastung im Arbeitsalltag erkennen und Spielräume schaffen."
     }
   ],
   "regionen": [
@@ -46,10 +62,6 @@
     {
       "url": "/ueber-bea/",
       "title": "Über Bea"
-    },
-    {
-      "url": "/haeufige-fragen/",
-      "title": "Fragen"
     }
   ],
   "button": {
@@ -68,6 +80,10 @@
     {
       "url": "/haeufige-fragen/",
       "title": "Häufige Fragen"
+    },
+    {
+      "url": "/integrations-check/",
+      "title": "Integrations-Check"
     }
   ],
   "footerRecht": [
