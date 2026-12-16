@@ -1,9 +1,9 @@
 {
   "title": "Organisationsberatung in Bayern | eder & friends",
   "description": "Bea Eder begleitet Unternehmer, Führungskräfte und Teams in Bayern bei Veränderung, Übernahme und Nachfolge.",
-  "eyebrow": "Organisationsberatung für Unternehmer und Führungskräfte",
-  "h1": "Ich begleite Führungskräfte und ihre Teams durch Veränderungen.",
-  "lead": "Bei einer Übernahme, einer Nachfolge oder einer Neuaufstellung helfe ich Ihnen, Rollen zu klären und die Zusammenarbeit im Alltag zu gestalten.",
+  "eyebrow": "Organisationsberatung und Coaching",
+  "h1": "Unternehmer und Führungskräfte in Veränderungsprozessen",
+  "lead": "Ich begleite Geschäftsführung, Nachfolger und Führungsteams, wenn sich Strukturen, Rollen und Zusammenarbeit ändern: bei Übernahme und Nachfolge, Umbau, neuen Systemen oder Konflikten. Mit klaren Rollen und mit Blick auf die Stärken.",
   "offersTitle": "Mein Angebot",
   "aboutTitle": "Bea Eder",
   "about": "Als Diplom-Psychologin, Organisationsberaterin und Changemanagerin verbinde ich den Blick auf Strukturen mit dem, was Führungskräfte und Teams im Alltag brauchen.",
@@ -30,5 +30,24 @@
   "checkTitle": "Integrations-Check",
   "checkText": "Ein Einstieg, um nach einer Übernahme oder Nachfolge zu klären, wo Rollen und Zusammenarbeit haken und welche Schritte zuerst helfen.",
   "ctaTitle": "Was verändert sich bei Ihnen?",
-  "ctaText": "Sie schildern Ihre Situation. Gemeinsam klären wir, wo ich Sie unterstützen kann und welcher erste Schritt sinnvoll ist."
+  "ctaText": "Sie schildern Ihre Situation. Gemeinsam klären wir, wo ich Sie unterstützen kann und welcher erste Schritt sinnvoll ist.",
+  "claim": "Damit aus Veränderung ein gemeinsamer Alltag wird.",
+  "trust": [
+    [
+      "Bea Eder",
+      "Diplom-Psychologin und Changemanagerin"
+    ],
+    [
+      "Über 20 Jahre",
+      "Personalarbeit, zuletzt Integration nach Firmenübernahmen"
+    ],
+    [
+      "Seit 2013",
+      "Beraterin, Trainerin und Coach"
+    ],
+    [
+      "Bayernweit",
+      "vor Ort im Betrieb, ergänzend online"
+    ]
+  ]
 }

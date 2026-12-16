@@ -25,7 +25,7 @@
   "ratgeberName": "Ratgeber",
   "ratgeberMeta": "Von Bea Eder · Stand {datum} · etwa {minuten} Minuten Lesezeit",
   "startHeroButton1": "Erstgespräch vereinbaren",
-  "startHeroButton2": "Mein Angebot",
+  "startHeroButton2": "Leistungen ansehen",
   "startMehrDazu": "Mehr dazu →",
   "startFuer": "Für",
   "startHaltung": "Meine Haltung",
@@ -50,5 +50,7 @@
     "description": "Diese Seite gibt es nicht.",
     "h1": "Diese Seite gibt es nicht.",
     "text": "Vielleicht hilft Ihnen die [Startseite](/) oder der [Ratgeber](/ratgeber/) weiter."
-  }
+  },
+  "brandClaim": "Veränderung begleiten · Teams stärken",
+  "v5Contact": "Vertrauliches Erstgespräch"
 }

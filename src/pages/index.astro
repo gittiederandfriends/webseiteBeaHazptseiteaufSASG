@@ -7,21 +7,24 @@ import network from '../data/netzwerk.json';
 import t from '../data/texte.json';
 ---
 <Base title={s.title} description={s.description} path="/">
-  <section class="hero">
-    <div class="wrap home-hero">
-      <div>
-        <p class="eyebrow">{s.eyebrow}</p>
-        <h1>{s.h1}</h1>
-        <p class="lead">{s.lead}</p>
-        <div class="actions">
-          <a class="btn" href={site.bookingUrl}>{t.startHeroButton1}</a>
-          <a class="btn btn-ghost" href="#angebot">{t.startHeroButton2}</a>
+  <section class="hero v5-hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">{s.eyebrow}</p>
+          <h1>{s.h1}</h1>
+          <p class="claimline">{s.claim}</p>
+          <p class="lead">{s.lead}</p>
+          <div class="actions">
+            <a class="btn" href={site.bookingUrl}>{t.v5Contact}</a>
+            <a class="btn btn-ghost" href="#angebot">{t.startHeroButton2}</a>
+          </div>
         </div>
+        <img class="hero-img" src="/img/bea-freigestellt.png" alt={t.startPersonBildAlt} fetchpriority="high" />
       </div>
-      <figure class="hero-portrait">
-        <img src="/img/bea-freigestellt.png" alt={t.startPersonBildAlt} fetchpriority="high" />
-        <figcaption><strong>{site.owner}</strong><span>{site.jobTitle}</span></figcaption>
-      </figure>
+      <ul class="trust">
+        {s.trust.map(([heading, detail]) => <li><b>{heading}</b><span>{detail}</span></li>)}
+      </ul>
     </div>
   </section>
 
@@ -45,7 +48,7 @@ import t from '../data/texte.json';
       <h2 class="section-title">{s.aboutTitle}</h2>
       <p>{s.about}</p>
       <p class="region-text">{s.region}</p>
-      <a href="/ueber-bea/">{t.startPersonLink}</a>
+      <a href="/ueber-bea/">{t.startPersonLink}</a> · <a href="#netzwerk">Netzwerk kennenlernen</a>
     </div>
   </section>
 

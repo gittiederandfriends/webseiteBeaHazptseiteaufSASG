@@ -53,16 +53,29 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
 </head>
 <body>
   <a class="skip" href="#inhalt">{t.skipLink}</a>
-  <header class="top">
+  <header class:list={["top", { "v5-header": path === "/" }]}>
     <div class="wrap nav">
-      <a class="brand" href="/">{site.brandTop}<span class="amp"> &amp; </span>{site.brandBottom}</a>
+      {path === '/' ? (
+        <a class="brand" href="/">
+          <span class="wordmark">{site.brandTop}<span class="amp">&amp;</span>{site.brandBottom}</span>
+          <span class="brand-claim">{t.brandClaim}</span>
+        </a>
+      ) : (
+        <a class="brand" href="/">{site.brandTop}<span class="amp"> &amp; </span>{site.brandBottom}</a>
+      )}
       <input type="checkbox" id="mt" class="menu-toggle" aria-label="Menü" />
       <label for="mt" class="menu-btn">{t.menueButton}</label>
       <nav class="nav-links" aria-label="Hauptmenü">
         <a href="/#angebot">{t.navAngebote}</a>
         {nav.hauptmenue.map((n) => <a href={n.url}>{n.title}</a>)}
-        <a href="/#netzwerk">Netzwerk</a>
-        <a class="btn" href={nav.button.url}>{nav.button.title}</a>
+        {path === '/' ? (
+          <a class="nav-phone" href={`tel:${site.phoneLink}`}>{site.phone}</a>
+        ) : (
+          <a href="/#netzwerk">Netzwerk</a>
+        )}
+        <a class="btn" href={path === '/' ? site.bookingUrl : nav.button.url}>
+          {path === '/' ? t.v5Contact : nav.button.title}
+        </a>
       </nav>
     </div>
   </header>
