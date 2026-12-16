@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+const items = (await getCollection('seiten')).filter((e) => e.data.kind === 'ratgeber').sort((a, b) => a.id.localeCompare(b.id));
+---
+<Base title="Ratgeber: Veränderung, Übernahme, Nachfolge | eder & friends" description="Ratgeber für Geschäftsführung und Führungskräfte: psychologische Sicherheit, erste 100 Tage nach Übernahme, Nachfolge, Rollenklärung und Selbstführung." path="/ratgeber/" crumbs={[{ name: 'Start', url: '/' }, { name: 'Ratgeber', url: '/ratgeber/' }]}>
+  <div class="wrap">
+    <nav class="crumbs"><a href="/">Start</a><span>›</span><span style="margin:0">Ratgeber</span></nav>
+    <header class="page-head"><p class="eyebrow">Ratgeber</p><h1>Praxiswissen für Veränderung und Führung.</h1>
+      <p class="lead">Kurz erklärt, mit Quellen und Werkzeugen, die Sie am nächsten Tag einsetzen können.</p></header>
+    <div class="related-grid" style="padding-bottom:70px">
+      {items.map((r) => <a class="card" href={`/${r.id}/`} style="text-decoration:none;color:inherit"><div class="q">{r.data.h1}</div><p>{r.data.description}</p><span class="more" style="display:inline-block;margin-top:12px;font-size:15px;color:var(--accent-dark)">Lesen →</span></a>)}
+    </div>
+  </div>
+</Base>

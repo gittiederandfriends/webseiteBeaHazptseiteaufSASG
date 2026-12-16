@@ -1,0 +1,70 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+
+export async function getStaticPaths() {
+  const all = await getCollection('seiten');
+  return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const all = await getCollection('seiten');
+const byId = Object.fromEntries(all.map((e) => [e.id, e]));
+const related = d.related.map((id) => byId[id]).filter(Boolean);
+const words = (entry.body || '').split(/\s+/).length;
+const minutes = d.readingMinutes ?? Math.max(2, Math.round(words / 200));
+const path = `/${entry.id}/`;
+const base = Astro.site ? Astro.site.toString().replace(/\/$/, '') : '';
+
+const crumbs = [{ name: 'Start', url: '/' }];
+if (d.kind === 'ratgeber') crumbs.push({ name: 'Ratgeber', url: '/ratgeber/' });
+crumbs.push({ name: d.h1.length > 48 ? d.title.split('|')[0].trim() : d.h1, url: path });
+
+const schema: any[] = [];
+if (d.faq.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+if (d.kind === 'ratgeber') schema.push({ '@context': 'https://schema.org', '@type': 'Article', headline: d.h1, description: d.description,
+  datePublished: d.updated, dateModified: d.updated, inLanguage: 'de', mainEntityOfPage: base + path,
+  author: { '@type': 'Person', name: site.owner, url: base + '/ueber-bea/' }, publisher: { '@id': base + '/#organisation' } });
+if (['hub', 'angebot'].includes(d.kind)) schema.push({ '@context': 'https://schema.org', '@type': 'Service', name: d.h1, description: d.description,
+  provider: { '@id': base + '/#organisation' }, areaServed: 'Oberbayern', url: base + path });
+const cta = d.cta ?? { title: 'Steht bei Ihnen eine Veränderung an?', text: 'Wir sprechen kostenfrei und unverbindlich darüber. Sie schildern Ihre Lage, ich sage Ihnen ehrlich, was ich für sinnvoll halte.', button: 'Erstgespräch vereinbaren' };
+---
+<Base title={d.title} description={d.description} path={path} schema={schema} noindex={d.noindex} crumbs={crumbs} ogType={d.kind === 'ratgeber' ? 'article' : 'website'}>
+  <div class="wrap narrow">
+    <nav class="crumbs" aria-label="Brotkrumen">{crumbs.map((c, i) => (<>{i > 0 && <span>›</span>}{i < crumbs.length - 1 ? <a href={c.url}>{c.name}</a> : <span style="margin:0">{c.name}</span>}</>))}</nav>
+    <header class="page-head">
+      {d.eyebrow && <p class="eyebrow">{d.eyebrow}</p>}
+      <h1>{d.h1}</h1>
+      {d.lead && <p class="lead">{d.lead}</p>}
+      {d.kind === 'ratgeber' && <p class="meta">Von Bea Eder · Stand {d.updated.split('-').reverse().join('.')} · etwa {minutes} Minuten Lesezeit</p>}
+    </header>
+    <article class="prose"><Content />
+      {d.sources.length > 0 && (
+        <aside class="sources"><h2>Quellen und Hinweise</h2>
+          <ul>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.text}</a> : s.text}</li>)}</ul>
+        </aside>
+      )}
+    </article>
+    {d.faq.length > 0 && (
+      <section class="faq" style="padding-bottom:50px"><h2 style="font-size:30px;margin-bottom:18px">Häufige Fragen</h2>
+        {d.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </section>
+    )}
+  </div>
+  {related.length > 0 && (
+    <div class="wrap related"><h2>Weiterlesen</h2>
+      <div class="related-grid">{related.map((r) => <a class="card" href={`/${r.id}/`}><div class="t">{r.data.h1}</div><div class="d">{r.data.description}</div></a>)}</div>
+    </div>
+  )}
+  {!d.noindex && d.kind !== 'recht' && entry.id !== 'kontakt' && (
+    <section class="cta"><div class="wrap">
+      <p class="section-eyebrow">Erstgespräch</p>
+      <h2 class="section-title">{cta.title}</h2>
+      <p class="section-lead">{cta.text}</p>
+      <div class="actions"><a class="btn" href="/kontakt/">{cta.button}</a><a class="btn btn-ghost" href={`tel:${site.phoneLink}`}>{site.phone}</a></div>
+    </div></section>
+  )}
+</Base>
