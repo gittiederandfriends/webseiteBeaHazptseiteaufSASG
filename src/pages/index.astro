@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import s from '../data/start.json';
 import site from '../data/site.json';
+import t from '../data/texte.json';
 const rat = (await getCollection('seiten')).filter((e) => e.data.kind === 'ratgeber').sort((a, b) => a.id.localeCompare(b.id)).slice(0, 3);
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: s.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
 ---
@@ -11,7 +12,7 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
     <p class="eyebrow">{s.eyebrow}</p>
     <h1>{s.h1a} <em>{s.h1b}</em></h1>
     <p class="lead">{s.lead}</p>
-    <div class="actions"><a class="btn" href="/kontakt/">Erstgespräch vereinbaren</a><a class="btn btn-ghost" href="/uebernahme-nachfolge/">Wie ich begleite</a></div>
+    <div class="actions"><a class="btn" href="/kontakt/">{t.startHeroButton1}</a><a class="btn btn-ghost" href="/uebernahme-nachfolge/">{t.startHeroButton2}</a></div>
     <div class="trust">{s.trust.map(([a, b]) => <span><b>{a}</b> {b}</span>)}</div>
   </div></section>
 
@@ -24,7 +25,7 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
     <p class="section-eyebrow">{s.offersEyebrow}</p><h2 class="section-title">{s.offersTitle}</h2><p class="section-lead">{s.offersLead}</p>
     <div class="grid2">{s.offers.map((o) => (
       <article class="offer"><div class="num">{o.num}</div><h3><a href={o.url} style="color:inherit;text-decoration:none">{o.title}</a></h3><p>{o.text}</p>
-        <ul>{o.items.map((i) => <li>{i}</li>)}</ul><p class="for"><strong>Für</strong> {o.for}</p><p style="margin-top:14px"><a href={o.url}>Mehr dazu →</a></p></article>))}</div>
+        <ul>{o.items.map((i) => <li>{i}</li>)}</ul><p class="for"><strong>{t.startFuer}</strong> {o.for}</p><p style="margin-top:14px"><a href={o.url}>{t.startMehrDazu}</a></p></article>))}</div>
     <div class="grid3" style="grid-template-columns:1fr 1fr;margin-top:26px">{s.extras.map(([t, d, u, b]) => <div class="card"><div class="q">{t}</div><p>{d}</p><a class="more" href={u}>{b} →</a></div>)}</div>
   </div></section>
 
@@ -34,7 +35,7 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
   </div></section>
 
   <section class="block stance"><div class="wrap">
-    <p class="section-eyebrow">Meine Haltung</p>
+    <p class="section-eyebrow">{t.startHaltung}</p>
     <blockquote>{s.stanceQuote[0]} <em>{s.stanceQuote[1]}</em> {s.stanceQuote[2]}</blockquote>
     <div class="stance-grid">{s.stance.map(([h, t]) => <div><h3>{h}</h3><p>{t}</p></div>)}</div>
   </div></section>
@@ -46,9 +47,9 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
 
   <section class="block alt" id="ueber-mich"><div class="wrap">
     <p class="section-eyebrow">{s.personEyebrow}</p><h2 class="section-title">{s.personTitle}</h2>
-    <div class="person" style="margin-top:30px"><img src="/img/bea.jpg" alt="Bea Eder, Diplom-Psychologin und Organisationsberaterin" width="150" height="150" />
-      <div><h3>Bea Eder</h3><div class="role">Inhaberin · Diplom-Psychologin · Changemanagerin</div>
-        {s.personText.map((p) => <p style="margin-bottom:10px;color:var(--ink-soft)">{p}</p>)}<a href="/ueber-bea/">Mehr über mich →</a></div></div>
+    <div class="person" style="margin-top:30px"><img src="/img/bea.jpg" alt={t.startPersonBildAlt} width="150" height="150" />
+      <div><h3>Bea Eder</h3><div class="role">{t.startPersonRolle}</div>
+        {s.personText.map((p) => <p style="margin-bottom:10px;color:var(--ink-soft)">{p}</p>)}<a href="/ueber-bea/">{t.startPersonLink}</a></div></div>
   </div></section>
 
   <section class="block center"><div class="wrap">
@@ -57,19 +58,19 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
   </div></section>
 
   <section class="block alt"><div class="wrap narrow" style="max-width:860px">
-    <p class="section-eyebrow">Ratgeber</p><h2 class="section-title">Wissen, das sofort hilft.</h2>
+    <p class="section-eyebrow">{t.ratgeberName}</p><h2 class="section-title">{t.startRatgeberTitel}</h2>
     <div class="related-grid" style="margin-top:24px">{rat.map((r) => <a class="card" href={`/${r.id}/`} style="text-decoration:none;color:inherit"><div class="q" style="font-size:19px">{r.data.h1}</div><p>{r.data.description}</p></a>)}</div>
-    <p style="margin-top:20px"><a href="/ratgeber/">Alle Ratgeber →</a></p>
+    <p style="margin-top:20px"><a href="/ratgeber/">{t.startRatgeberAlle}</a></p>
   </div></section>
 
   <section class="block faq"><div class="wrap narrow">
-    <p class="section-eyebrow">Häufige Fragen</p><h2 class="section-title">Was Sie vorab wissen wollen.</h2>
+    <p class="section-eyebrow">{t.startFaqEyebrow}</p><h2 class="section-title">{t.startFaqTitel}</h2>
     {s.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
-    <p style="margin-top:22px"><a href="/haeufige-fragen/">Alle Fragen →</a></p>
+    <p style="margin-top:22px"><a href="/haeufige-fragen/">{t.startFaqAlle}</a></p>
   </div></section>
 
   <section class="cta"><div class="wrap">
-    <p class="section-eyebrow">Erstgespräch</p><h2 class="section-title">{s.ctaTitle}</h2><p class="section-lead">{s.ctaText}</p>
-    <div class="actions"><a class="btn" href="/kontakt/">Erstgespräch vereinbaren</a><a class="btn btn-ghost" href={`tel:${site.phoneLink}`}>{site.phone}</a></div>
+    <p class="section-eyebrow">{t.ctaEyebrow}</p><h2 class="section-title">{s.ctaTitle}</h2><p class="section-lead">{s.ctaText}</p>
+    <div class="actions"><a class="btn" href="/kontakt/">{t.startHeroButton1}</a><a class="btn btn-ghost" href={`tel:${site.phoneLink}`}>{site.phone}</a></div>
   </div></section>
 </Base>

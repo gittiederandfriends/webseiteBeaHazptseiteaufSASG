@@ -3,10 +3,13 @@ import '@fontsource-variable/fraunces';
 import '@fontsource-variable/inter';
 import '../styles/site.css';
 import site from '../data/site.json';
+import nav from '../data/navigation.json';
+import t from '../data/texte.json';
 
 interface Crumb { name: string; url: string }
 interface Props { title: string; description: string; path: string; schema?: any[]; noindex?: boolean; crumbs?: Crumb[]; ogType?: string }
-const { title, description, path, schema = [], noindex = false, crumbs = [], ogType = 'website' } = Astro.props;
+const { title, description, path, schema = [], noindex: noindexProp = false, crumbs = [], ogType = 'website' } = Astro.props;
+const noindex = noindexProp || site.preview;
 const base = Astro.site ? Astro.site.toString().replace(/\/$/, '') : '';
 const canonical = base + path;
 
@@ -16,31 +19,18 @@ const org = {
   '@id': base + '/#organisation',
   name: site.name,
   url: base + '/',
-  telephone: '+49 174 9426507',
+  telephone: site.phoneLink,
   email: site.email,
-  founder: { '@type': 'Person', name: site.owner, jobTitle: 'Diplom-Psychologin, Organisationsberaterin, Changemanagerin' },
+  founder: { '@type': 'Person', name: site.owner, jobTitle: site.jobTitle },
   address: { '@type': 'PostalAddress', addressLocality: site.locality, addressRegion: 'Bayern', addressCountry: 'DE' },
-  areaServed: ['München', 'Landkreis Miesbach', 'Holzkirchen', 'Tegernsee', 'Bad Tölz', 'Rosenheim', 'Oberbayern'],
-  description: 'Organisationsberatung für Veränderung, Teamentwicklung sowie Übernahme und Nachfolge im bayerischen Oberland, in München und Rosenheim.',
+  areaServed: site.areaServed,
+  description: site.orgDescription,
 };
 const crumbLd = crumbs.length ? {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: base + c.url })),
 } : null;
 const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
-const nav = {
-  angebote: [
-    ['/uebernahme-nachfolge/', 'Zusammenwachsen nach Übernahme und Nachfolge', 'Rollen klären, Teams verbinden'],
-    ['/fuehren-in-veraenderung/', 'Führen, wenn sich alles ändert', 'Umstrukturierung, Digitalisierung, neue Führung'],
-    ['/fuehrungskraefte-begleiten/', 'Führungskräfte in Veränderung begleiten', 'Coaching im Prozess'],
-    ['/integrations-check/', 'Integrations-Check', 'Festpreis-Einstieg in drei Wochen'],
-  ],
-  regionen: [
-    ['/organisationsentwicklung-oberland/', 'Oberland', 'Otterfing, Holzkirchen, Miesbach, Tegernsee, Bad Tölz'],
-    ['/organisationsentwicklung-muenchen/', 'München', ''],
-    ['/organisationsentwicklung-rosenheim/', 'Rosenheim', ''],
-  ],
-};
 ---
 <!doctype html>
 <html lang="de">
@@ -62,26 +52,24 @@ const nav = {
   {all.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head>
 <body>
-  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <a class="skip" href="#inhalt">{t.skipLink}</a>
   {site.preview && (
-    <div class="preview"><strong>ENTWURF · VORSCHAU {site.previewDate}</strong> · Texte zur Prüfung durch Bea, Fotos sind Platzhalter · <a href="/intern/freigabe/">Offene Punkte</a></div>
+    <div class="preview"><strong>{t.vorschauKopf} {site.previewDate}</strong> · {site.previewText} · <a href="/intern/freigabe/">{t.vorschauLink}</a></div>
   )}
   <header class="top">
     <div class="wrap nav">
-      <a class="brand" href="/">eder<span class="amp"> &amp; </span>friends</a>
+      <a class="brand" href="/">{site.brandTop}<span class="amp"> &amp; </span>{site.brandBottom}</a>
       <input type="checkbox" id="mt" class="menu-toggle" aria-label="Menü" />
-      <label for="mt" class="menu-btn">Menü</label>
+      <label for="mt" class="menu-btn">{t.menueButton}</label>
       <nav class="nav-links" aria-label="Hauptmenü">
-        <details class="dd"><summary>Angebote</summary>
-          <div class="menu">{nav.angebote.map(([u, t, d]) => <a href={u}>{t}<small>{d}</small></a>)}</div>
+        <details class="dd"><summary>{t.navAngebote}</summary>
+          <div class="menu">{nav.angebote.map((n) => <a href={n.url}>{n.title}<small>{n.text}</small></a>)}</div>
         </details>
-        <details class="dd"><summary>Region</summary>
-          <div class="menu">{nav.regionen.map(([u, t, d]) => <a href={u}>{t}{d && <small>{d}</small>}</a>)}</div>
+        <details class="dd"><summary>{t.navRegion}</summary>
+          <div class="menu">{nav.regionen.map((n) => <a href={n.url}>{n.title}{n.text && <small>{n.text}</small>}</a>)}</div>
         </details>
-        <a href="/ratgeber/">Ratgeber</a>
-        <a href="/ueber-bea/">Über Bea</a>
-        <a href="/haeufige-fragen/">Fragen</a>
-        <a class="btn" href="/kontakt/">Erstgespräch</a>
+        {nav.hauptmenue.map((n) => <a href={n.url}>{n.title}</a>)}
+        <a class="btn" href={nav.button.url}>{nav.button.title}</a>
       </nav>
     </div>
   </header>
@@ -90,16 +78,16 @@ const nav = {
     <div class="wrap">
       <div class="foot-grid">
         <div>
-          <a class="brand" href="/">eder<span class="amp"> &amp; </span>friends</a>
-          <p style="margin-top:10px;max-width:34ch">Veränderung über Stärken statt über Druck. Organisationsberatung von Bea Eder, Diplom-Psychologin, in {site.locality}.</p>
+          <a class="brand" href="/">{site.brandTop}<span class="amp"> &amp; </span>{site.brandBottom}</a>
+          <p style="margin-top:10px;max-width:34ch">{t.footerText.replace('{ort}', site.locality)}</p>
           <p style="margin-top:10px"><a href={`tel:${site.phoneLink}`}>{site.phone}</a><br /><a href={`mailto:${site.email}`}>{site.email}</a></p>
         </div>
-        <div><h4>Angebote</h4><ul>{nav.angebote.map(([u, t]) => <li><a href={u}>{t}</a></li>)}</ul></div>
-        <div><h4>Region</h4><ul>{nav.regionen.map(([u, t]) => <li><a href={u}>{t}</a></li>)}</ul>
-          <h4 style="margin-top:18px">Mehr</h4><ul><li><a href="/ratgeber/">Ratgeber</a></li><li><a href="/ueber-bea/">Über Bea</a></li><li><a href="/haeufige-fragen/">Häufige Fragen</a></li></ul></div>
-        <div><h4>Rechtliches</h4><ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></div>
+        <div><h4>{t.footerAngebote}</h4><ul>{nav.angebote.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
+        <div><h4>{t.footerRegion}</h4><ul>{nav.regionen.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul>
+          <h4 style="margin-top:18px">{t.footerMehrTitel}</h4><ul>{nav.footerMehr.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
+        <div><h4>{t.footerRechtTitel}</h4><ul>{nav.footerRecht.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
       </div>
-      <p class="copy">© {new Date().getFullYear()} eder &amp; friends · {site.locality}, Oberbayern</p>
+      <p class="copy">© {new Date().getFullYear()} {t.copyright.replace('{ort}', site.locality)}</p>
     </div>
   </footer>
   <script>

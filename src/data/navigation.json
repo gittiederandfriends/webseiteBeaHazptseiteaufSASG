@@ -1,0 +1,87 @@
+{
+  "angebote": [
+    {
+      "url": "/uebernahme-nachfolge/",
+      "title": "Zusammenwachsen nach Übernahme und Nachfolge",
+      "text": "Rollen klären, Teams verbinden"
+    },
+    {
+      "url": "/fuehren-in-veraenderung/",
+      "title": "Führen, wenn sich alles ändert",
+      "text": "Umstrukturierung, Digitalisierung, neue Führung"
+    },
+    {
+      "url": "/fuehrungskraefte-begleiten/",
+      "title": "Führungskräfte in Veränderung begleiten",
+      "text": "Coaching im Prozess"
+    },
+    {
+      "url": "/integrations-check/",
+      "title": "Integrations-Check",
+      "text": "Festpreis-Einstieg in drei Wochen"
+    }
+  ],
+  "regionen": [
+    {
+      "url": "/organisationsentwicklung-oberland/",
+      "title": "Oberland",
+      "text": "Otterfing, Holzkirchen, Miesbach, Tegernsee, Bad Tölz"
+    },
+    {
+      "url": "/organisationsentwicklung-muenchen/",
+      "title": "München",
+      "text": ""
+    },
+    {
+      "url": "/organisationsentwicklung-rosenheim/",
+      "title": "Rosenheim",
+      "text": ""
+    }
+  ],
+  "hauptmenue": [
+    {
+      "url": "/ratgeber/",
+      "title": "Ratgeber"
+    },
+    {
+      "url": "/ueber-bea/",
+      "title": "Über Bea"
+    },
+    {
+      "url": "/haeufige-fragen/",
+      "title": "Fragen"
+    }
+  ],
+  "button": {
+    "url": "/kontakt/",
+    "title": "Erstgespräch"
+  },
+  "footerMehr": [
+    {
+      "url": "/ratgeber/",
+      "title": "Ratgeber"
+    },
+    {
+      "url": "/ueber-bea/",
+      "title": "Über Bea"
+    },
+    {
+      "url": "/haeufige-fragen/",
+      "title": "Häufige Fragen"
+    }
+  ],
+  "footerRecht": [
+    {
+      "url": "/impressum/",
+      "title": "Impressum"
+    },
+    {
+      "url": "/datenschutz/",
+      "title": "Datenschutz"
+    },
+    {
+      "url": "/kontakt/",
+      "title": "Kontakt"
+    }
+  ]
+}

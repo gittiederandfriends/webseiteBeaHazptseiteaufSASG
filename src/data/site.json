@@ -1,12 +1,27 @@
 {
   "name": "eder & friends",
   "owner": "Bea Eder",
+  "siteUrl": "https://ederandfriends.com.w0216f33.kasserver.com",
+  "brandTop": "eder",
+  "brandBottom": "friends",
   "phone": "0174 9426507",
   "phoneLink": "+491749426507",
   "email": "bea.eder@ederandfriends.com",
   "locality": "Otterfing",
   "region": "Oberbayern",
   "bookingUrl": "/kontakt/#termin",
+  "jobTitle": "Diplom-Psychologin, Organisationsberaterin, Changemanagerin",
+  "orgDescription": "Organisationsberatung für Veränderung, Teamentwicklung sowie Übernahme und Nachfolge im bayerischen Oberland, in München und Rosenheim.",
+  "areaServed": [
+    "München",
+    "Landkreis Miesbach",
+    "Holzkirchen",
+    "Tegernsee",
+    "Bad Tölz",
+    "Rosenheim",
+    "Oberbayern"
+  ],
   "preview": true,
-  "previewDate": "16.12.2026"
+  "previewDate": "16.12.2026",
+  "previewText": "Texte zur Prüfung durch Bea, Fotos sind Platzhalter"
 }

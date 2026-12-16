@@ -1,6 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import t from '../data/texte.json';
+const f = t.fehler404;
+// Links im Text in der Form [Wort](/pfad/) werden zu echten Links.
+const text = f.text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
 ---
-<Base title="Seite nicht gefunden | eder & friends" description="Diese Seite gibt es nicht." path="/404/" noindex>
-  <div class="wrap narrow"><header class="page-head"><h1>Diese Seite gibt es nicht.</h1><p class="lead">Vielleicht hilft Ihnen die <a href="/">Startseite</a> oder der <a href="/ratgeber/">Ratgeber</a> weiter.</p></header></div>
+<Base title={f.title} description={f.description} path="/404/" noindex>
+  <div class="wrap narrow"><header class="page-head"><h1>{f.h1}</h1><p class="lead" set:html={text}></p></header></div>
 </Base>
