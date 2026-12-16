@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import network from '../data/netzwerk.json';
+import site from '../data/site.json';
+import t from '../data/texte.json';
+---
+<Base title={`friends | ${site.name}`} description={network.description} path="/friends/">
+  <div class="wrap narrow">
+    <header class="page-head">
+      <p class="eyebrow">friends</p>
+      <h1>{network.title}</h1>
+      <p class="lead">{network.intro}</p>
+    </header>
+    <div class="network-list">
+      {network.people.map((person) => (
+        <article class="network-profile">
+          {'photo' in person && <img src={person.photo} alt={person.name} width="150" height="150" />}
+          <div>
+            <h2>{person.name}</h2>
+            {'role' in person && <p class="network-role">{person.role}</p>}
+            {'bio' in person && <p>{person.bio}</p>}
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="network-contact"><a class="btn" href={site.bookingUrl}>{t.v5Contact}</a></p>
+  </div>
+</Base>

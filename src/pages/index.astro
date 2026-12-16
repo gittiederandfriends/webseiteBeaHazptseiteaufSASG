@@ -3,7 +3,6 @@ import Base from '../layouts/Base.astro';
 import s from '../data/start.json';
 import site from '../data/site.json';
 import nav from '../data/navigation.json';
-import network from '../data/netzwerk.json';
 import t from '../data/texte.json';
 ---
 <Base title={s.title} description={s.description} path="/">
@@ -48,7 +47,7 @@ import t from '../data/texte.json';
       <h2 class="section-title">{s.aboutTitle}</h2>
       <p>{s.about}</p>
       <p class="region-text">{s.region}</p>
-      <a href="/ueber-bea/">{t.startPersonLink}</a> · <a href="#netzwerk">Netzwerk kennenlernen</a>
+      <a href="/ueber-bea/">{t.startPersonLink}</a> · <a href="/friends/">Netzwerk kennenlernen</a>
     </div>
   </section>
 
@@ -70,21 +69,6 @@ import t from '../data/texte.json';
         <div><h3>{s.checkTitle}</h3><p>{s.checkText}</p></div>
         <a class="btn btn-ghost" href="/integrations-check/">{t.startMehrDazu}</a>
       </aside>
-    </div>
-  </section>
-
-  <section class="block" id="netzwerk">
-    <div class="wrap narrow">
-      <h2 class="section-title">{network.title}</h2>
-      <p class="network-intro">{network.intro}</p>
-      <div class="network-list">
-        {network.people.map((person) => (
-          <article class="person">
-            <img src={person.photo} alt="" width="150" height="150" loading="lazy" />
-            <div><h3>{person.name}</h3><p class="role">{person.role}</p><p>{person.bio}</p></div>
-          </article>
-        ))}
-      </div>
     </div>
   </section>
 

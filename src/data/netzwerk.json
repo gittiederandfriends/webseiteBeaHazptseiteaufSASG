@@ -7,6 +7,19 @@
       "role": "Beratung, Training und Coaching",
       "photo": "/img/andrea.jpg",
       "bio": "Andrea verbindet einen mathematischen Hintergrund mit langjähriger Führungserfahrung. Seit 2014 begleitet sie Menschen und Organisationen in Veränderung. Ihre Schwerpunkte sind Positive Psychologie und Neurobiologie."
+    },
+    {
+      "name": "Simon Eder",
+      "role": "Teambuilding auf dem Segelboot",
+      "bio": "Simon bringt 30 Jahre Erfahrung als Unternehmer mit. Er weiß aus der Praxis, wie man ein Team führt. Beim Teambuilding auf dem Segelboot erleben Teams, wie klare Rollen, gute Abstimmung und Verantwortung die Zusammenarbeit an Bord und im Betrieb verbessern."
+    },
+    {
+      "name": "Josef Mailwald"
+    },
+    {
+      "name": "Dr. Agela Schmidt",
+      "role": "Fachärztin für Psychiatrie"
     }
-  ]
+  ],
+  "description": "Die Menschen im Netzwerk von eder & friends und ihre Erfahrung in Beratung, Führung und Teamentwicklung."
 }

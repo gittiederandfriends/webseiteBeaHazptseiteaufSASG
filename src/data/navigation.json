@@ -62,6 +62,10 @@
     {
       "url": "/ueber-bea/",
       "title": "Über Bea"
+    },
+    {
+      "url": "/friends/",
+      "title": "friends"
     }
   ],
   "button": {
@@ -84,6 +88,10 @@
     {
       "url": "/integrations-check/",
       "title": "Integrations-Check"
+    },
+    {
+      "url": "/friends/",
+      "title": "friends"
     }
   ],
   "footerRecht": [

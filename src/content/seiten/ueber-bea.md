@@ -55,7 +55,7 @@ Nach dem VIA-Modell der Charakterstärken: Fairness und Vergebungsbereitschaft, 
 
 ## Netzwerk
 
-Je nach Projekt arbeite ich mit Partnerinnen und Partnern zusammen. [Das Netzwerk kennenlernen](/#netzwerk).
+Je nach Projekt arbeite ich mit Partnerinnen und Partnern zusammen. [Das Netzwerk kennenlernen](/friends/).
 
 ## Kontakt
 
