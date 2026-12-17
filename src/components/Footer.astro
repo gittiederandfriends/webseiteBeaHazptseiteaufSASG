@@ -1,0 +1,22 @@
+---
+import Brand from './Brand.astro';
+import site from '../data/site.json';
+import nav from '../data/navigation.json';
+import t from '../data/texte.json';
+---
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <Brand />
+          <p class="foot-description">{t.footerText.replace('{ort}', site.locality)}</p>
+          <p class="foot-contact"><a href={`tel:${site.phoneLink}`}>{site.phone}</a><br /><a href={`mailto:${site.email}`}>{site.email}</a></p>
+        </div>
+        <div><h4>{t.footerAngebote}</h4><ul>{nav.angebote.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
+        <div><h4>{t.footerRegion}</h4><ul>{nav.regionen.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul>
+          <h4 class="foot-more">{t.footerMehrTitel}</h4><ul>{nav.footerMehr.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
+        <div><h4>{t.footerRechtTitel}</h4><ul>{nav.footerRecht.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
+      </div>
+      <p class="copy">© {new Date().getFullYear()} {t.copyright.replace('{ort}', site.locality)}</p>
+    </div>
+  </footer>

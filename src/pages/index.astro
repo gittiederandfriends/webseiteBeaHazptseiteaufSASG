@@ -47,22 +47,22 @@ import t from '../data/texte.json';
       <h2 class="section-title">{s.aboutTitle}</h2>
       <p>{s.about}</p>
       <p class="region-text">{s.region}</p>
-      <a href="/ueber-bea/">{t.startPersonLink}</a> · <a href="/friends/">Netzwerk kennenlernen</a>
+      <a href="/ueber-bea/">{t.startPersonLink}</a> · <a href="/friends/">{s.networkLink}</a>
     </div>
   </section>
 
   <section class="block alt" id="anlaesse">
     <div class="wrap">
-      <h2 class="section-title">Aus zwei Firmen <em>ein Team.</em></h2>
+      <h2 class="section-title">{s.occasionHeading} <em>{s.occasionHeadingEmphasis}</em></h2>
       <p class="occasion-heading">{s.occasionTitle}</p>
       <p class="section-lead">{s.occasionLead}</p>
       <div class="grid3 icon-grid center">
         {s.occasions.map((occasion) => (
-          <div class="occasion">
+          <a class="offer-link" href={occasion.url}>
             <span class="icon-circle"><img src={`/img/leistungen/${occasion.icon}.svg`} alt="" width="96" height="96" loading="lazy" /></span>
             <h3>{occasion.title}</h3>
             <p>{occasion.text}</p>
-          </div>
+          </a>
         ))}
       </div>
       <aside class="home-check">

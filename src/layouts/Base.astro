@@ -2,6 +2,8 @@
 import '@fontsource-variable/fraunces';
 import '@fontsource-variable/inter';
 import '../styles/site.css';
+import Brand from '../components/Brand.astro';
+import Footer from '../components/Footer.astro';
 import site from '../data/site.json';
 import nav from '../data/navigation.json';
 import t from '../data/texte.json';
@@ -56,10 +58,7 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
   <a class="skip" href="#inhalt">{t.skipLink}</a>
   <header class="top v5-header">
     <div class="wrap nav">
-      <a class="brand" href="/">
-        <span class="wordmark">{site.brandTop}<span class="amp">&amp;</span>{site.brandBottom}</span>
-        <span class="brand-claim">{t.brandClaim}</span>
-      </a>
+      <Brand />
       <input type="checkbox" id="mt" class="menu-toggle" aria-label="Menü" />
       <label for="mt" class="menu-btn">{t.menueButton}</label>
       <nav class="nav-links" aria-label="Hauptmenü">
@@ -70,21 +69,6 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
     </div>
   </header>
   <main id="inhalt"><slot /></main>
-  <footer class="foot">
-    <div class="wrap">
-      <div class="foot-grid">
-        <div>
-          <a class="brand" href="/">{site.brandTop}<span class="amp"> &amp; </span>{site.brandBottom}</a>
-          <p style="margin-top:10px;max-width:34ch">{t.footerText.replace('{ort}', site.locality)}</p>
-          <p style="margin-top:10px"><a href={`tel:${site.phoneLink}`}>{site.phone}</a><br /><a href={`mailto:${site.email}`}>{site.email}</a></p>
-        </div>
-        <div><h4>{t.footerAngebote}</h4><ul>{nav.angebote.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
-        <div><h4>{t.footerRegion} Bayern</h4><ul>{nav.regionen.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul>
-          <h4 style="margin-top:18px">{t.footerMehrTitel}</h4><ul>{nav.footerMehr.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
-        <div><h4>{t.footerRechtTitel}</h4><ul>{nav.footerRecht.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
-      </div>
-      <p class="copy">© {new Date().getFullYear()} {t.copyright.replace('{ort}', site.locality)}</p>
-    </div>
-  </footer>
+  <Footer />
 </body>
 </html>

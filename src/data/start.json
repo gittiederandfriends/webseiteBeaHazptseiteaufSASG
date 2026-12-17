@@ -8,21 +8,27 @@
   "aboutTitle": "Bea Eder",
   "about": "Als Diplom-Psychologin, Organisationsberaterin und Changemanagerin verbinde ich den Blick auf Strukturen mit dem, was Führungskräfte und Teams im Alltag brauchen.",
   "region": "Mein Standort ist Otterfing. Ich begleite Unternehmen vor Ort in ganz Bayern.",
+  "networkLink": "Netzwerk kennenlernen",
+  "occasionHeading": "Aus zwei Firmen",
+  "occasionHeadingEmphasis": "ein Team.",
   "occasionTitle": "Auf dem Papier ist alles geregelt. Im Alltag nicht.",
   "occasionLead": "Wenn Verantwortlichkeiten wechseln, braucht das Team Klarheit darüber, wer entscheidet, was sich ändert und wie die Zusammenarbeit künftig aussieht.",
   "occasions": [
     {
       "icon": "uebernahme",
+      "url": "/firmenuebernahme/",
       "title": "Firmenübernahme",
       "text": "Zwei Belegschaften finden gemeinsame Rollen und Arbeitsweisen."
     },
     {
       "icon": "generation",
+      "url": "/unternehmensnachfolge/",
       "title": "Nachfolge",
       "text": "Die bisherige und die neue Führung gestalten die Übergabe mit dem Team."
     },
     {
       "icon": "umbau",
+      "url": "/organisationsumbau/",
       "title": "Umbau",
       "text": "Das Team klärt, wie Aufgaben und Entscheidungen künftig verteilt sind."
     }
