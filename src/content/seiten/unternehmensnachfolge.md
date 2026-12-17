@@ -18,3 +18,23 @@ Wer entscheidet heute, und wer übernimmt diese Verantwortung künftig? Gemeinsa
 - Das Team früh informieren und Rückfragen aufnehmen.
 
 Im Erstgespräch schauen wir, welche dieser Aufgaben für Ihre Übergabe zuerst ansteht.
+
+## Meine Nachfolgeberatung in vier Schritten
+
+Im Erstgespräch klären wir, wo Ihre Übergabe steht und wer einbezogen werden sollte. Der Ablauf richtet sich danach, was bereits entschieden ist und wo die bisherige und die künftige Führung noch Klärung brauchen.
+
+### 1. Erwartungen und offene Fragen klären
+
+Wir besprechen, was die bisherige Führung abgeben möchte und welche Verantwortung die Nachfolgerin oder der Nachfolger übernehmen will. Dabei halten wir fest, wo Einigkeit besteht, welche Erwartungen auseinandergehen und was das Team für die anstehende Veränderung braucht.
+
+### 2. Die künftige Zusammenarbeit entwerfen
+
+Wir klären, wie die Führung nach der Übergabe arbeiten soll: Wer trifft welche Entscheidungen? Wer ist für das Team ansprechbar? Welche Aufgaben übernimmt die bisherige Führung in der Übergangszeit? Daraus entstehen konkrete Rollen und Zuständigkeiten.
+
+### 3. Die Übergabe planen und kommunizieren
+
+Wir legen fest, welche Verantwortung wann übergeht und wer das Team und weitere Beteiligte informiert. Offene rechtliche oder steuerliche Fragen halten wir für die zuständigen Fachleute fest. So wissen alle Beteiligten, was als Nächstes ansteht.
+
+### 4. Die neuen Abläufe im Alltag erproben
+
+Nach den ersten Übergabeschritten prüfen wir gemeinsam, ob Entscheidungen dort getroffen werden, wo sie künftig liegen sollen. Wir greifen Rückmeldungen aus dem Team auf und passen die Vereinbarungen an, wenn Zuständigkeiten oder Abläufe noch unklar sind.
