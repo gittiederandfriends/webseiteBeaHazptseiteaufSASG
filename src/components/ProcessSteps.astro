@@ -22,6 +22,9 @@ const icons = ['coaching', 'umbau', 'nachfolge', 'generation'];
       ))}
     </ol>
     <div class="route" aria-hidden="true">
+      <svg class="route-line" viewBox="0 0 208 240" preserveAspectRatio="none" focusable="false">
+        <path d="M 75 13 Q 59 22 59 30 C 59 62 149 58 149 90 S 59 118 59 150 S 149 178 149 210 Q 149 218 133 227" />
+      </svg>
       {icons.map((icon) => (
         <div class="station">
           <span class="station-icon">
@@ -65,56 +68,33 @@ const icons = ['coaching', 'umbau', 'nachfolge', 'generation'];
   .step-number { color: var(--ink-soft); }
   details p { padding: 0 16px 16px; }
   .route { position: relative; display: grid; width: min(100%, 208px); margin-inline: auto; }
-  .route::before {
-    content: "";
-    position: absolute;
-    inset: 30px calc(50% - 1px);
-    background: var(--accent);
+  .route-line { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .route-line path {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 10;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
   }
   .station {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: center;
     min-height: 60px;
     position: relative;
   }
-  .station::before {
-    content: "";
-    position: absolute;
-    top: calc(50% - 4px);
-    left: calc(50% - 4px);
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--accent);
-  }
   .station-icon {
-    position: relative;
     display: grid;
     place-items: center;
-    justify-self: end;
+    justify-self: center;
     width: 54px;
     aspect-ratio: 1;
-    margin-right: 14px;
     background: var(--paper);
-    border: 1px solid var(--brand-gold);
+    border: 2px solid var(--brand-gold);
     border-radius: 50%;
   }
-  .station:nth-child(even) .station-icon {
-    grid-column: 2;
-    justify-self: start;
-    margin-right: 0;
-    margin-left: 14px;
-  }
-  .station-icon::after {
-    content: "";
-    position: absolute;
-    top: calc(50% - .5px);
-    left: 100%;
-    width: 14px;
-    border-top: 1px solid var(--accent);
-  }
-  .station:nth-child(even) .station-icon::after { left: auto; right: 100%; }
+  .station:nth-child(odd) .station-icon { transform: translateX(7px); }
+  .station:nth-child(even) .station-icon { grid-column: 2; transform: translateX(-7px); }
   @media (max-width: 640px) {
     .process-grid { grid-template-columns: 1fr; }
     .route { grid-row: 1; }
