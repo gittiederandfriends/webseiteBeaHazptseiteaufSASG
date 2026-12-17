@@ -17,6 +17,11 @@ const seiten = defineCollection({
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     sources: z.array(z.object({ text: z.string(), url: z.string().optional() })).default([]),
     cta: z.object({ title: z.string(), text: z.string(), button: z.string().default('Erstgespräch vereinbaren') }).optional(),
+    process: z.object({
+      title: z.string(),
+      intro: z.string(),
+      steps: z.array(z.object({ title: z.string(), text: z.string(), icon: z.string() })).min(1),
+    }).optional(),
     noindex: z.boolean().default(false),
     readingMinutes: z.number().optional(),
   }),

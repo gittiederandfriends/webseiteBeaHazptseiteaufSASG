@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import ProcessSteps from '../components/ProcessSteps.astro';
 import site from '../data/site.json';
 import t from '../data/texte.json';
 
@@ -50,6 +51,7 @@ const cta = d.cta ?? t.ctaDefault;
         </aside>
       )}
     </article>
+    {d.process && <ProcessSteps {...d.process} />}
     {d.faq.length > 0 && (
       <section class="faq" style="padding-bottom:50px"><h2 style="font-size:30px;margin-bottom:18px">{t.seiteFaq}</h2>
         {d.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
