@@ -20,7 +20,7 @@ const seiten = defineCollection({
     process: z.object({
       title: z.string(),
       intro: z.string(),
-      steps: z.array(z.object({ title: z.string(), text: z.string(), icon: z.string() })).min(1),
+      steps: z.array(z.object({ title: z.string(), text: z.string() })).length(4),
     }).optional(),
     noindex: z.boolean().default(false),
     readingMinutes: z.number().optional(),

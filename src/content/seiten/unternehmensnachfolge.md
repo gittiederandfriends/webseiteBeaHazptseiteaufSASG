@@ -9,22 +9,18 @@ process:
   title: "Meine Nachfolgeberatung in vier Schritten"
   intro: "Im Erstgespräch klären wir, wo Ihre Übergabe steht und wer einbezogen werden sollte. Der Ablauf richtet sich danach, was bereits entschieden ist und wo die bisherige und die künftige Führung noch Klärung brauchen."
   steps:
-    - title: "Erwartungen und offene Fragen klären"
-      icon: coaching
+    - title: Standortbestimmung
       text: >-
-        Wir besprechen, was die bisherige Führung abgeben möchte und welche Verantwortung die Nachfolgerin oder der Nachfolger übernehmen will. Dabei halten wir fest, wo Einigkeit besteht, welche Erwartungen auseinandergehen und was das Team für die anstehende Veränderung braucht.
-    - title: "Die künftige Zusammenarbeit entwerfen"
-      icon: umbau
+        Wir betrachten die Ausgangslage aus drei Perspektiven: die beteiligten Personen, die Familie und das Unternehmen. Was möchten die Übergebenden künftig abgeben oder weiter beitragen? Welche Ziele, Kompetenzen und Entwicklungsbedarfe haben die Nachfolgenden? Wir halten fest, welche Werte und Ziele sie teilen, wo ihre Vorstellungen auseinandergehen und welche Fragen zu Eigentum oder Altersvorsorge mit Fachleuten geklärt werden müssen.
+    - title: Nachfolgekonzept
       text: >-
-        Wir klären, wie die Führung nach der Übergabe arbeiten soll: Wer trifft welche Entscheidungen? Wer ist für das Team ansprechbar? Welche Aufgaben übernimmt die bisherige Führung in der Übergangszeit? Daraus entstehen konkrete Rollen und Zuständigkeiten.
-    - title: "Die Übergabe planen und kommunizieren"
-      icon: nachfolge
+        Aus der Standortbestimmung entwickeln wir ein gemeinsames Zukunftsbild für Führung, Eigentum und Zusammenarbeit. Wir vergleichen mögliche Übergabemodelle und prüfen, was sie für die Unternehmensstruktur, die Familie und das Team bedeuten. Dazu gehört auch, welche Kompetenzen schon vorhanden sind und wie sich die Nachfolgenden auf ihre künftige Rolle vorbereiten.
+    - title: Nachfolgeregelung
       text: >-
-        Wir legen fest, welche Verantwortung wann übergeht und wer das Team und weitere Beteiligte informiert. Offene rechtliche oder steuerliche Fragen halten wir für die zuständigen Fachleute fest. So wissen alle Beteiligten, was als Nächstes ansteht.
-    - title: "Die neuen Abläufe im Alltag erproben"
-      icon: generation
+        Wir übersetzen das Konzept in einen Meilensteinplan. Darin halten wir fest, wer welche Aufgaben und Entscheidungsbefugnisse übernimmt, wann Verantwortung übergeht und wie das Team informiert wird. Bei Fragen zu Anteilsübertragung, Verträgen und Steuern stimmen sich die Beteiligten mit ihren Rechts- und Steuerberatungen ab. Für Entscheidungen und Konflikte in der Übergangszeit vereinbaren wir klare Regeln.
+    - title: Umsetzung
       text: >-
-        Nach den ersten Übergabeschritten prüfen wir gemeinsam, ob Entscheidungen dort getroffen werden, wo sie künftig liegen sollen. Wir greifen Rückmeldungen aus dem Team auf und passen die Vereinbarungen an, wenn Zuständigkeiten oder Abläufe noch unklar sind.
+        Die Beteiligten setzen die vereinbarten Schritte um und erproben die neuen Rollen, Kommunikationswege und Entscheidungsabläufe im Betrieb. Wir binden Führungskräfte, Team und bei Bedarf Fachleute zu den passenden Zeitpunkten ein. An den Meilensteinen prüfen wir gemeinsam, was funktioniert, wo Zuständigkeiten noch unklar sind und welche Vereinbarungen angepasst werden müssen.
 ---
 
 ## Führung und Verantwortung übergeben

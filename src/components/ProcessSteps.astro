@@ -2,55 +2,82 @@
 interface Props {
   title: string;
   intro: string;
-  steps: { title: string; text: string; icon: string }[];
+  steps: { title: string; text: string }[];
 }
 const { title, intro, steps } = Astro.props;
+const road = 'M 31 327 C 110 267 190 354 262 309 S 228 240 151 230 S 56 174 114 151 S 275 177 294 126 S 217 88 228 55 Q 233 33 303 30';
+const stations = [[67, 281], [267, 269], [113, 117], [299, 55]];
 ---
 <section class="process" aria-labelledby="meine-nachfolgeberatung-in-vier-schritten">
   <h2 id="meine-nachfolgeberatung-in-vier-schritten">{title}</h2>
   <p>{intro}</p>
-  <ol>
-    {steps.map((step, index) => (
-      <li>
-        <div>
-          <h3>{index + 1}. {step.title}</h3>
-          <p>{step.text}</p>
-        </div>
-        <span class="station" aria-hidden="true">
-          <img src={`/img/leistungen/${step.icon}.svg`} alt="" width="68" height="68" loading="lazy" />
-        </span>
-      </li>
-    ))}
-  </ol>
+  <div class="process-grid">
+    <ol>
+      {steps.map((step, index) => (
+        <li>
+          <details>
+            <summary><span class="step-number">{index + 1}.</span> {step.title}</summary>
+            <p>{step.text}</p>
+          </details>
+        </li>
+      ))}
+    </ol>
+    <svg class="route" viewBox="0 0 330 360" aria-hidden="true" focusable="false">
+      <path class="road-edge" d={road} />
+      <path class="road" d={road} />
+      <path class="road-center" d={road} />
+      {stations.map(([x, y], i) => (
+        <g transform={`translate(${x} ${y})`}>
+          <path class="pin-tail" d={i === 3 ? 'M -7 -12 H 7 L 0 -25 Z' : 'M -7 12 H 7 L 0 25 Z'} />
+          <circle class="pin" r="16" />
+          <text y="1">{i + 1}</text>
+        </g>
+      ))}
+    </svg>
+  </div>
 </section>
 <style>
   .process { margin-bottom: 48px; }
   h2 { font-size: clamp(26px, 3vw, 34px); margin-bottom: 14px; scroll-margin-top: 110px; }
-  ol { --station-size: 104px; --step-gap: 24px; list-style: none; margin-top: 24px; }
-  li { display: grid; grid-template-columns: minmax(0, 1fr) var(--station-size); align-items: start; gap: clamp(12px, 4vw, 40px); position: relative; }
-  li:not(:last-child) { padding-bottom: var(--step-gap); }
-  li:not(:last-child)::after {
-    content: "";
-    position: absolute;
-    top: var(--station-size);
-    bottom: 0;
-    right: calc(var(--station-size) / 2);
-    border-right: 2px dashed var(--accent);
-  }
-  h3 { font-size: 22px; margin-bottom: 8px; }
-  .station {
+  .process-grid {
     display: grid;
-    place-items: center;
-    width: var(--station-size);
-    aspect-ratio: 1;
-    border-radius: 50%;
-    border: 2px solid var(--brand-gold);
-    background: var(--paper);
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: clamp(16px, 4vw, 32px);
+    align-items: start;
+    margin-top: 24px;
   }
-  li:last-child .station { background: var(--brand-surface); border-color: var(--accent); }
-  @media (max-width: 600px) {
-    ol { --station-size: 48px; }
-    .station img { width: 34px; height: 34px; }
-    h3 { font-size: 19px; }
+  ol { list-style: none; display: grid; gap: 10px; }
+  details {
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--ink-soft) 9%, var(--paper));
+  }
+  summary {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 14px 16px;
+    cursor: pointer;
+    list-style: none;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; margin-left: auto; }
+  details[open] summary::after { content: '−'; }
+  summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .step-number { color: var(--ink-soft); }
+  details p { padding: 0 16px 16px; }
+  .route { display: block; width: 100%; max-width: 290px; margin-inline: auto; }
+  .route > path { fill: none; stroke-linecap: round; }
+  .road-edge { stroke: var(--brand-gold); stroke-width: 38; }
+  .road { stroke: var(--accent); stroke-width: 32; }
+  .road-center { stroke: var(--paper); stroke-width: 2; stroke-dasharray: 8 9; }
+  .pin-tail { fill: var(--brand-gold); }
+  .pin { fill: var(--paper); stroke: var(--brand-gold); stroke-width: 2; }
+  .route text { fill: var(--accent); font-size: 15px; font-weight: 700; text-anchor: middle; dominant-baseline: middle; }
+  @media (max-width: 640px) {
+    .process-grid { grid-template-columns: 1fr; }
+    .route { grid-row: 1; max-width: 230px; }
   }
 </style>
