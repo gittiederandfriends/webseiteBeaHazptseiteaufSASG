@@ -1,5 +1,13 @@
 import { stat, readFile, writeFile } from 'node:fs/promises';
 
+// Die Vorschaukopie darf nicht live gehen (keine noindex-Auszeichnung, wäre eine Dublette).
+// Sie wird nur erzeugt, solange "preview" in src/data/site.json true ist.
+const site = JSON.parse(await readFile(new URL('../src/data/site.json', import.meta.url), 'utf8'));
+if (!site.preview) {
+  console.log('Livebuild: vorschau-resilienz.html wird nicht erzeugt.');
+  process.exit(0);
+}
+
 const dist = new URL('../dist/', import.meta.url);
 const source = await readFile(new URL('resilienz-im-betrieb/index.html', dist), 'utf8');
 const internalUrl = /\b(href|src)="\/(?!\/)([^"#]*)(#[^"]*)?"/g;

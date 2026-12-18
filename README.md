@@ -21,7 +21,7 @@ Das Aussehen steht in `src/styles/site.css`, die Vorlagen in `src/layouts/` und 
 
 - `siteUrl` in `src/data/site.json` ist die Adresse der Seite (Canonical, Sitemap, Schema).
 - Solange `preview` in `site.json` auf `true` steht, sind alle Seiten auf `noindex`, `robots.txt` sperrt alles, und der Build bleibt für die Übergangsdomain konfiguriert.
-- **Livegang:** `siteUrl` auf die echte Domain setzen, `preview` auf `false`, Seite `src/content/seiten/intern/freigabe.md` entfernen.
+- **Livegang (erledigt am 18.12.2026):** `siteUrl` steht auf der echten Domain, `preview` ist `false`, die interne Seite `freigabe.md` ist entfernt. Die offenen Punkte stehen jetzt außerhalb des Repos in `60_offene-punkte_homepage.md`.
 
 ## Weiterleitungen von der alten WordPress-Seite
 

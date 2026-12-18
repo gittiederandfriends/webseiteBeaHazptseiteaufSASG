@@ -1,7 +1,7 @@
 {
   "name": "eder & friends",
   "owner": "Bea Eder",
-  "siteUrl": "https://ederandfriends.com.w0216f33.kasserver.com",
+  "siteUrl": "https://ederandfriends.com",
   "brandTop": "eder",
   "brandBottom": "friends",
   "phone": "0174 9426507",
@@ -15,7 +15,7 @@
   "areaServed": [
     "Bayern"
   ],
-  "preview": true,
+  "preview": false,
   "previewDate": "16.12.2026",
   "previewText": "Texte zur Prüfung durch Bea, Fotos sind Platzhalter"
 }

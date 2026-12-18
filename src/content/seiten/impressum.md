@@ -18,10 +18,6 @@ Erlenweg 8<br />
 Telefon: 0174 9426507  
 E-Mail: bea.eder@ederandfriends.com
 
-## Umsatzsteuer-Identifikationsnummer
-
-[falls vorhanden: USt-IdNr. nach § 27a UStG]
-
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
 Bea Eder, Anschrift wie oben.
