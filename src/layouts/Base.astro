@@ -38,7 +38,6 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
 <html lang="de">
 <head>
   <meta charset="utf-8" />
-  <base target="_blank" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content={description} />
@@ -56,7 +55,7 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
   {all.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head>
 <body>
-  <a class="skip" href="#inhalt" target="_self">{t.skipLink}</a>
+  <a class="skip" href="#inhalt">{t.skipLink}</a>
   <header class="top v5-header">
     <div class="wrap nav">
       <Brand />
@@ -71,5 +70,13 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
   </header>
   <main id="inhalt"><slot /></main>
   <Footer />
+  <script>
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('a[href]')) {
+      if ((link.protocol === 'https:' || link.protocol === 'http:') && link.origin !== location.origin) {
+        link.target = '_blank';
+        link.relList.add('noopener');
+      }
+    }
+  </script>
 </body>
 </html>

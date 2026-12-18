@@ -20,7 +20,13 @@ cta:
 
 ## Termin vereinbaren
 
-Rufen Sie mich an oder schreiben Sie mir eine E-Mail, um einen Termin für Ihr Erstgespräch zu vereinbaren.
+Rufen Sie mich an oder schreiben Sie mir eine E-Mail, wenn Sie ein vertrauliches Erstgespräch vereinbaren möchten. Ob es um Unternehmensnachfolge, die Integration nach einer Übernahme oder Veränderungen im Führungsteam geht: Wir besprechen Ihre aktuelle Situation und klären, welche Unterstützung sinnvoll ist.
+
+- **München:** Für Unternehmen und Führungsteams in München komme ich nach Absprache zu Ihnen in den Betrieb. Wir können das Erstgespräch auch telefonisch führen.
+- **Rosenheim:** In Rosenheim und im Umland sind Termine bei Ihnen vor Ort möglich. Das bietet sich an, wenn mehrere Personen aus Geschäftsführung oder Team teilnehmen.
+- **Otterfing:** Mein Standort liegt in Otterfing im Landkreis Miesbach, nahe Holzkirchen. Wenn Sie aus dem bayerischen Oberland kommen, können wir nach Absprache auch ein persönliches Gespräch bei mir in Otterfing vereinbaren.
+
+Schreiben Sie mir kurz, worum es geht, welcher Ort für Sie passt und wann ich Sie am besten erreiche.
 
 ## Was Sie für das Erstgespräch mitbringen
 

@@ -39,7 +39,7 @@ const cta = d.cta ?? t.ctaDefault;
     <nav class="crumbs" aria-label={t.brotkrumen}>{crumbs.map((c, i) => (<>{i > 0 && <span>›</span>}{i < crumbs.length - 1 ? <a href={c.url}>{c.name}</a> : <span style="margin:0">{c.name}</span>}</>))}</nav>
     <header class="page-head">
       {d.eyebrow && <p class="eyebrow">{d.eyebrow}</p>}
-      <h1>{d.h1}</h1>
+      <h1 id={entry.id === 'kontakt' ? 'kontakt-und-erstgespraech' : undefined}>{d.h1}</h1>
       {d.claim && <p class="page-claim">{d.claim}</p>}
       {d.lead && <p class="lead">{d.lead}</p>}
       {d.kind === 'ratgeber' && <p class="meta">{t.ratgeberMeta.replace('{datum}', d.updated.split('-').reverse().join('.')).replace('{minuten}', String(minutes))}</p>}
@@ -72,3 +72,7 @@ const cta = d.cta ?? t.ctaDefault;
     </div></section>
   )}
 </Base>
+
+<style>
+  #kontakt-und-erstgespraech { scroll-margin-top: 110px; }
+</style>
