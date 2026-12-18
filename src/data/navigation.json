@@ -40,17 +40,22 @@
   "regionen": [
     {
       "url": "/organisationsentwicklung-oberland/",
-      "title": "Oberland",
+      "title": "Beratung im Oberland",
       "text": "Otterfing, Holzkirchen, Miesbach, Tegernsee, Bad Tölz"
     },
     {
       "url": "/organisationsentwicklung-muenchen/",
-      "title": "München",
+      "title": "Beratung in München",
       "text": ""
     },
     {
       "url": "/organisationsentwicklung-rosenheim/",
-      "title": "Rosenheim",
+      "title": "Beratung in Rosenheim",
+      "text": ""
+    },
+    {
+      "url": "/kontakt/",
+      "title": "Weitere Orte",
       "text": ""
     }
   ],
