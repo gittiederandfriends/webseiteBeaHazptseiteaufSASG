@@ -15,6 +15,9 @@ h1,h2,h3,h4,h5,h6 {
   color: var(--accent-dark);
   overflow-wrap: anywhere;
 }
+/* Hierarchie: H1 46px > H2 36px > H3 28px (Desktop), mobil jeweils kleiner */
+h2 { font-size: clamp(26px, 3vw, 36px); }
+h3, h4, h5, h6 { font-size: clamp(21px, 2.4vw, 28px); }
 a{color:var(--terra)}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--paper);padding:8px 12px;z-index:50}
 
