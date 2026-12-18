@@ -61,7 +61,7 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
     <div class="wrap nav">
       <Brand />
       <input type="checkbox" id="mt" class="menu-toggle" aria-label="Menü" />
-      <label for="mt" class="menu-btn">{t.menueButton}</label>
+      <label for="mt" class="menu-btn" aria-label={t.menueButton}><span class="burger" aria-hidden="true"></span></label>
       <nav class="nav-links" aria-label="Hauptmenü">
         <a href="/#angebot">{t.navAngebote}</a>
         {nav.hauptmenue.map((n) => <a href={n.url} aria-current={path === n.url ? 'page' : undefined}>{n.title}</a>)}
