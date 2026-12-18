@@ -23,6 +23,9 @@ header.top{padding:16px 0;position:sticky;top:0;background:var(--bg);backdrop-fi
 .page-head{padding:36px 0 30px}
 .page-head h1{margin-bottom:22px}
 .page-head .lead{font-size:21px;color:var(--ink-soft)}
+.page-portrait{float:right;width:160px;height:160px;margin:0 0 16px 28px;border-radius:50%;object-fit:cover;background:var(--bg-card)}
+.page-head::after{content:"";display:block;clear:both}
+@media (max-width:560px){.page-portrait{width:96px;height:96px;margin-left:16px}}
 .meta{font-size:14px;color:var(--ink-soft);margin-top:18px}
 
 /* Fließtext */

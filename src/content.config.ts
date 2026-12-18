@@ -12,6 +12,7 @@ const seiten = defineCollection({
     claim: z.string().optional(),
     lead: z.string().optional(),       // Antwort-zuerst-Absatz
     kind: z.enum(['hub', 'angebot', 'ort', 'ratgeber', 'info', 'recht']).default('info'),
+    portrait: z.object({ src: z.string(), alt: z.string() }).optional(), // Foto rechts neben der Überschrift
     updated: z.string().default('2026-12-16'),
     related: z.array(z.string()).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),

@@ -5,6 +5,9 @@ h1: "Bea Eder – Diplom-Psychologin, Changemanagerin, Beraterin"
 eyebrow: "Über mich"
 lead: "Veränderung kenne ich nicht nur aus Seminaren. Ich habe sie über 20 Jahre in der Personalarbeit von innen begleitet und zuletzt die Integration nach Firmenübernahmen in einem Anlagenbau-Konzern verantwortet. Heute bringe ich diese Erfahrung mit eder & friends zu Unternehmen in ganz Bayern."
 kind: info
+portrait:
+  src: "/img/bea.jpg"
+  alt: "Bea Eder, Diplom-Psychologin"
 related: ["uebernahme-nachfolge", "fuehrungskraefte-begleiten", "ratgeber/staerkenorientiert-fuehren"]
 faq:
   - q: "Welche Ausbildung haben Sie?"
@@ -12,8 +15,6 @@ faq:
   - q: "Seit wann sind Sie selbstständig?"
     a: "eder & friends gibt es seit 2013. Ab Februar 2027 arbeite ich ausschließlich selbstständig."
 ---
-
-<img src="/img/bea.jpg" alt="Bea Eder, Diplom-Psychologin" width="160" height="160" style="float:right;margin:0 0 16px 24px;border-radius:50%;object-fit:cover" />
 
 ## Mein Weg
 

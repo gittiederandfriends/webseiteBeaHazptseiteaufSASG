@@ -29,6 +29,13 @@ noindex: true
 | 15 | **Gewohnheiten** | Anrede „Sie“, „ich“-Form | Passt der Ton? |
 | 16 | **Signal** | Link `signal.me/#p/+491749426507` auf der Kontaktseite, Absatz in der Datenschutzerklärung | Nutzt Bea Signal mit dieser Nummer? In Signal unter Einstellungen → Datenschutz → Telefonnummer: „Wer kann mich finden“ muss auf „Alle“ stehen, sonst läuft der Link ins Leere. Alternativ Benutzernamen-Link anlegen. |
 
+## Offene Aufgaben Homepage (Netzwerkseite „friends“)
+
+| Nr. | Thema | Stand | Aufgabe |
+|---|---|---|---|
+| A | **Dr. Angela Schmidt, Fachärztin für Psychiatrie** | Am 18.12.2026 vorläufig von der Seite genommen (stand ohne Foto und Text in `src/data/netzwerk.json`) | Schreibweise des Vornamens prüfen („Angela“, im Entwurf stand „Agela“). Bea klärt Einwilligung, Kurztext, Foto, Website. Dann wieder aufnehmen. |
+| B | **Josef Maiwald** | Am 18.12.2026 von der Seite genommen (stand nur mit Namen und falsch geschrieben als „Mailwald“ in `src/data/netzwerk.json`) | Schreibweise „Maiwald“ übernehmen. Rolle, Kurztext, Foto, Website und Einwilligung klären, dann wieder aufnehmen. |
+
 ## Prüfpunkte vor Livegang
 
 - **Quellen:** Alle Literaturangaben und Links im Ratgeber noch einmal öffnen und prüfen (DOIs, Titel, Jahreszahlen).

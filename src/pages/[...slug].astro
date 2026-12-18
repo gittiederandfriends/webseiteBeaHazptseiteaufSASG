@@ -44,6 +44,7 @@ const leadHtml = d.lead
   <div class="wrap">
     <nav class="crumbs" aria-label={t.brotkrumen}>{crumbs.map((c, i) => (<>{i > 0 && <span>›</span>}{i < crumbs.length - 1 ? <a href={c.url}>{c.name}</a> : <span style="margin:0">{c.name}</span>}</>))}</nav>
     <header class="page-head">
+      {d.portrait && <img class="page-portrait" src={d.portrait.src} alt={d.portrait.alt} width="160" height="160" />}
       {d.eyebrow && <p class="eyebrow">{d.eyebrow}</p>}
       <h1 id={entry.id === 'kontakt' ? 'kontakt-und-erstgespraech' : undefined}>{d.h1}</h1>
       {d.claim && <p class="page-claim">{d.claim}</p>}
