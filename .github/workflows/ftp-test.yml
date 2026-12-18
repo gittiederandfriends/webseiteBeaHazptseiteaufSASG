@@ -1,0 +1,91 @@
+name: FTP-Test (laedt nichts hoch)
+
+# Testet FTP-Zugang und Verzeichnis, ohne Daten zu uebertragen.
+# Startet bei jedem Push auf den Branch "ftp-test" (nicht auf main, es wird also kein Deploy ausgeloest).
+# Sind die Secrets noch leer, endet der Lauf gruen mit einem Hinweis.
+# Nach dem Eintragen der Secrets: Lauf oeffnen und "Re-run all jobs" waehlen.
+on:
+  push:
+    branches: [ftp-test]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+      FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+    steps:
+      - name: Stand der Secrets
+        run: |
+          if [ -z "$FTP_SERVER" ] || [ -z "$FTP_USERNAME" ] || [ -z "$FTP_PASSWORD" ]; then
+            echo "Es fehlen noch Secrets (FTP_SERVER, FTP_USERNAME, FTP_PASSWORD). Nichts getestet."
+            echo "Eintragen unter Settings > Secrets and variables > Actions, dann diesen Lauf mit 'Re-run all jobs' neu starten."
+          else
+            echo "Alle drei Secrets sind gesetzt. Test startet."
+          fi
+
+      - name: Checkout
+        if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Seite bauen
+        if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
+        run: |
+          npm ci
+          npm run build
+
+      - name: FTP-Verzeichnisse auflisten (nur lesen)
+        if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
+        run: |
+          set +e
+          liste() {
+            echo "=== Inhalt von $1 ==="
+            curl -sS --ssl-reqd --max-time 60 --list-only "ftp://${FTP_SERVER}$1" --user "${FTP_USERNAME}:${FTP_PASSWORD}"
+            rc=$?
+            if [ $rc -ne 0 ]; then
+              echo "--> Fehler (curl-Code $rc). Zweiter Versuch ohne Zertifikatspruefung:"
+              curl -sS -k --ssl-reqd --max-time 60 --list-only "ftp://${FTP_SERVER}$1" --user "${FTP_USERNAME}:${FTP_PASSWORD}"
+              if [ $? -eq 0 ]; then
+                echo "--> Es geht nur ohne Zertifikatspruefung: Zertifikat passt nicht zum Hostnamen. In deploy.yml 'security: loose' ergaenzen."
+              else
+                echo "--> Auch dann kein Zugriff: Server, Benutzer, Passwort oder Firewall pruefen."
+              fi
+            fi
+          }
+          liste /
+          liste /web/
+          echo "(Versteckte Dateien wie .htaccess zeigt diese Liste meist nicht.)"
+
+      - name: Probelauf Deploy nach "/" (dry-run, laedt nichts hoch)
+        if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
+        continue-on-error: true
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./dist/
+          server-dir: /
+          dry-run: true
+
+      - name: Probelauf Deploy nach "/web/" (dry-run, laedt nichts hoch)
+        if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
+        continue-on-error: true
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./dist/
+          server-dir: /web/
+          dry-run: true
