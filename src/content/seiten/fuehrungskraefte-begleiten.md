@@ -3,7 +3,7 @@ title: "Führungskräfte-Coaching in Bayern | eder & friends"
 description: "Coaching für Nachfolgerinnen, neue Führungskräfte und die Führung in der Mitte: Rolle klären, Selbstführung stärken, Team mitnehmen. Vertraulich, vor Ort."
 h1: "Führungskräfte-Coaching"
 eyebrow: "Coaching im Prozess"
-lead: "Wer in einer Veränderung führt, steht zwischen den Erwartungen von oben, den Sorgen des Teams und der eigenen Unsicherheit. Ich begleite Führungskräfte in genau dieser Lage: vertraulich, praxisnah und mit dem Blick auf ihre Stärken."
+lead: "Wer in einer Veränderung führt, steht zwischen den Erwartungen von oben, den Sorgen des Teams und der eigenen Unsicherheit. Ich begleite Führungskräfte in genau dieser Lage: vertraulich, praxisnah und mit dem Blick auf ihre Stärken. Hierzu nutze ich den wissenschaftsbasierten Führungsansatz [PERMA-Lead®](https://www.perma-lead.com)."
 claim: "Klar führen, wenn sich Rollen und Erwartungen ändern."
 kind: angebot
 related: ["ratgeber/selbstfuehrung-in-veraenderung", "ratgeber/staerkenorientiert-fuehren", "uebernahme-nachfolge", "fuehren-in-veraenderung"]

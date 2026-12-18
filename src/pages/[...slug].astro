@@ -33,6 +33,11 @@ if (d.kind === 'ratgeber') schema.push({ '@context': 'https://schema.org', '@typ
 if (['hub', 'angebot'].includes(d.kind)) schema.push({ '@context': 'https://schema.org', '@type': 'Service', name: d.h1, description: d.description,
   provider: { '@id': base + '/#organisation' }, areaServed: site.areaServed, url: base + path });
 const cta = d.cta ?? t.ctaDefault;
+// Einleitung: HTML wird maskiert, nur Links der Form [Text](https://… oder /seite/) werden zu <a>.
+const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const leadHtml = d.lead
+  ? escapeHtml(d.lead).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, '<a href="$2">$1</a>')
+  : '';
 ---
 <Base title={d.title} description={d.description} path={path} schema={schema} noindex={d.noindex} crumbs={crumbs} ogType={d.kind === 'ratgeber' ? 'article' : 'website'}>
   <div class="wrap">
@@ -41,7 +46,7 @@ const cta = d.cta ?? t.ctaDefault;
       {d.eyebrow && <p class="eyebrow">{d.eyebrow}</p>}
       <h1 id={entry.id === 'kontakt' ? 'kontakt-und-erstgespraech' : undefined}>{d.h1}</h1>
       {d.claim && <p class="page-claim">{d.claim}</p>}
-      {d.lead && <p class="lead">{d.lead}</p>}
+      {d.lead && <p class="lead" set:html={leadHtml} />}
       {d.kind === 'ratgeber' && <p class="meta">{t.ratgeberMeta.replace('{datum}', d.updated.split('-').reverse().join('.')).replace('{minuten}', String(minutes))}</p>}
     </header>
     <article class="prose"><Content />
