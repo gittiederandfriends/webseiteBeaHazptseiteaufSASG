@@ -18,7 +18,7 @@ faq:
 
 ## Mein Weg
 
-Ich habe Psychologie studiert (Diplom) und anschließend über 20 Jahre in der Personalarbeit gearbeitet: in der Markt- und Sozialforschung, in einer Kommunikationsagentur und zuletzt in einem international tätigen Anlagenbau-Konzern. Dort war ich für Personalentwicklung und für die Integration nach Firmenübernahmen und Change Management verantwortlich.
+Ich habe Psychologie studiert (Diplom) und anschließend über 20 Jahre im Personalbereich gearbeitet: in der Markt- und Sozialforschung, in einer Kommunikationsagentur und zuletzt in einem international tätigen Anlagenbau-Konzern. Ich war in unterschiedlichen Rollen tätig: als Referentin, als Generalistin, als Teamlead für Personalentwicklung, als Change Managerin und Projektverantwortliche in der Transformation. Die Themen reichten dabei von strategischer Ausrichtung bis Digitalisierung.
 
 Seit 2013 bin ich als Trainerin, Beraterin und Coach selbstständig tätig. Ich habe in dieser Zeit Führungskräfte, Teams und ganze Organisationen begleitet, in Workshops, Coachings, Trainings und Konfliktklärungen.
 
