@@ -1,6 +1,6 @@
 ---
 title: "Kontakt und Erstgespräch | eder & friends"
-description: "Erstgespräch mit Bea Eder per Telefon oder E-Mail vereinbaren. Diplom-Psychologin und Organisationsberaterin in Otterfing, tätig in ganz Bayern."
+description: "Erstgespräch mit Bea Eder per Telefon, E-Mail oder Signal vereinbaren. Diplom-Psychologin und Organisationsberaterin in Otterfing, tätig in ganz Bayern."
 h1: "Kontakt und Erstgespräch"
 eyebrow: "Sprechen wir darüber"
 lead: "Sie schildern Ihre Situation. Gemeinsam klären wir, wie ich Sie unterstützen kann und welcher erste Schritt sinnvoll ist."
@@ -16,11 +16,12 @@ cta:
 
 - **Telefon:** [0174 9426507](tel:+491749426507)
 - **E-Mail:** [bea.eder@ederandfriends.com](mailto:bea.eder@ederandfriends.com?subject=Erstgespr%C3%A4ch)
+- **Signal:** [Nachricht per Signal schreiben](https://signal.me/#p/+491749426507). Ende-zu-Ende-verschlüsselt, wenn Sie lieber schreiben als telefonieren.
 - **Ort:** Otterfing, Landkreis Miesbach. Ich komme zu Ihnen.
 
 ## Termin vereinbaren
 
-Rufen Sie mich an oder schreiben Sie mir eine E-Mail, wenn Sie ein vertrauliches Erstgespräch vereinbaren möchten. Ob es um Unternehmensnachfolge, die Integration nach einer Übernahme oder Veränderungen im Führungsteam geht: Wir besprechen Ihre aktuelle Situation und klären, welche Unterstützung sinnvoll ist.
+Rufen Sie mich an oder schreiben Sie mir eine E-Mail oder eine Signal-Nachricht, wenn Sie ein vertrauliches Erstgespräch vereinbaren möchten. Ob es um Unternehmensnachfolge, die Integration nach einer Übernahme oder Veränderungen im Führungsteam geht: Wir besprechen Ihre aktuelle Situation und klären, welche Unterstützung sinnvoll ist.
 
 - **München:** Für Unternehmen und Führungsteams in München komme ich nach Absprache zu Ihnen in den Betrieb. Wir können das Erstgespräch auch telefonisch führen.
 - **Rosenheim:** In Rosenheim und im Umland sind Termine bei Ihnen vor Ort möglich. Das bietet sich an, wenn mehrere Personen aus Geschäftsführung oder Team teilnehmen.

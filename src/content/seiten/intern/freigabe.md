@@ -27,6 +27,7 @@ noindex: true
 | 13 | **Rhythmus Coaching** | Bewusst offen formuliert | Typische Dauer und Rhythmus? Orte (beim Kunden, online, eigene Räume)? |
 | 14 | **Förderung (BAFA)** | Nicht genannt | Registrierung als Beraterin prüfen. Erst danach aufnehmen. |
 | 15 | **Gewohnheiten** | Anrede „Sie“, „ich“-Form | Passt der Ton? |
+| 16 | **Signal** | Link `signal.me/#p/+491749426507` auf der Kontaktseite, Absatz in der Datenschutzerklärung | Nutzt Bea Signal mit dieser Nummer? In Signal unter Einstellungen → Datenschutz → Telefonnummer: „Wer kann mich finden“ muss auf „Alle“ stehen, sonst läuft der Link ins Leere. Alternativ Benutzernamen-Link anlegen. |
 
 ## Prüfpunkte vor Livegang
 

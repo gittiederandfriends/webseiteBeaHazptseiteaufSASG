@@ -28,7 +28,9 @@ Beim Aufruf der Seite verarbeitet der Hoster technisch notwendige Daten (IP-Adre
 
 Wenn Sie mir schreiben oder anrufen, verarbeite ich Ihre Angaben zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b oder f DSGVO). Ich lösche sie, sobald sie dafür nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten bestehen.
 
-Termine werden per Telefon oder E-Mail vereinbart.
+Wenn Sie mir über Signal schreiben, läuft die Nachricht über den Messenger Signal (Signal Messenger, LLC, USA) und ist Ende-zu-Ende-verschlüsselt. Ich sehe Ihre Telefonnummer und den Namen, den Sie in Signal angegeben haben. Beim Klick auf den Signal-Link auf dieser Seite wird die Adresse signal.me aufgerufen, die Signal betreibt. Dort gelten die Datenschutzhinweise von Signal.
+
+Termine werden per Telefon, E-Mail oder Signal vereinbart.
 
 ## Ihre Rechte
 
