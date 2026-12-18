@@ -40,14 +40,15 @@ Das heißt für meine Arbeit: Ich schaue zuerst auf das, was Menschen und Teams 
 ## Aus- und Weiterbildungen
 
 - Diplom-Psychologin (LMU München, Schwerpunkt Arbeits- und Organisationspsychologie)
-- Changemanagerin (Abschluss 2025)
+- Changemanagerin (Competence on top)
+- Organisationsentwickler / Geschäftsmodellentwicklung (Competence on top)
+- Wirtschaftsmediation (Konstanzer Schule für Mediation)
+- Teamentwickler / Team Coach (Coachingakademie Berlin, Competence on top)
+- Moderation und Facilitation (Competence on top)
 - Zertifizierte PERMA-Lead®-Beraterin
 - Positive Psychologie und Systemische Beratung (Inntal Institut)
-- Wirtschaftsmediation (Konstanzer Schule für Mediation)
-- Teamcoaching
-- Moderation und Facilitation
-- Geschäftsmodellentwicklung
 - NLP-Master (Inntal Institut)
+- Projektmanagement Basis-Level (IPMA)
 
 ## Meine Stärken
 
