@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev --port 4321",
     "build": "astro build",
-    "postbuild": "node scripts/build-resilienz-preview.mjs && node scripts/build-htaccess.mjs",
+    "postbuild": "node scripts/build-resilienz-preview.mjs && node scripts/build-htaccess.mjs && node scripts/build-flache-sitemap.mjs",
     "pruefe-weiterleitungen": "node scripts/pruefe-weiterleitungen.mjs",
     "preview": "astro preview --port 4321"
   },
