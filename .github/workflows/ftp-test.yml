@@ -69,6 +69,25 @@ jobs:
           liste /web/
           echo "(Versteckte Dateien wie .htaccess zeigt diese Liste meist nicht.)"
 
+      - name: Detail-Liste der FTP-Ordner mit Groesse, Datum und versteckten Dateien (nur lesen)
+        if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
+        continue-on-error: true
+        run: |
+          set +e
+          detail() {
+            echo "##### $1 #####"
+            # -k: Zertifikat passt nicht zum Hostnamen (bekannt), -X "LIST -a": auch versteckte Dateien
+            curl -sS -k --ssl-reqd --max-time 90 -X "LIST -a" "ftp://${FTP_SERVER}$1" --user "${FTP_USERNAME}:${FTP_PASSWORD}" | head -n 200
+          }
+          detail /
+          detail /web/
+          detail /web/wp-content/
+          detail /web/wp-content/uploads/
+          detail /web/stats/
+          detail /private/
+          detail /backup/
+          detail /webdav/
+
       - name: Probelauf Deploy wie deploy.yml (Ziel aus Variable FTP_SERVER_DIR, dry-run)
         if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
         continue-on-error: true
