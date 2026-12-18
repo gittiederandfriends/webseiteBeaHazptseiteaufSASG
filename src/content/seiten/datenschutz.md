@@ -12,9 +12,9 @@ noindex: true
 
 Bea Eder, eder & friends, Erlenweg 8, 83624 Otterfing. Telefon 0174 9426507, E-Mail bea.eder@ederandfriends.com.
 
-## Cookies und Browserspeicher
+## Cookies und Schriftarten
 
-Diese Website verwendet derzeit keine Cookies für Statistik oder Werbung. Wenn Sie den Cookie-Hinweis schließen, speichert Ihr Browser diese Einstellung im lokalen Browserspeicher. Sie können den Hinweis über „Cookie-Hinweis“ in der Fußzeile erneut öffnen oder die gespeicherte Einstellung über die Einstellungen Ihres Browsers löschen. Die Schriften werden von dieser Website ausgeliefert.
+Diese Website verwendet derzeit keine Cookies für Statistik oder Werbung. Die Schriften werden von dieser Website ausgeliefert.
 
 ## Externe Links
 

@@ -53,7 +53,7 @@ import t from '../data/texte.json';
 
   <section class="block alt" id="anlaesse">
     <div class="wrap">
-      <h2 class="section-title">{s.occasionHeading} <em>{s.occasionHeadingEmphasis}</em></h2>
+      <h2 class="section-title">{s.occasionHeading} <em class="occasion-emphasis">{s.occasionHeadingEmphasis}</em></h2>
       <p class="occasion-heading">{s.occasionTitle}</p>
       <p class="section-lead">{s.occasionLead}</p>
       <div class="grid3 icon-grid center">
@@ -84,3 +84,7 @@ import t from '../data/texte.json';
     </div>
   </section>
 </Base>
+
+<style>
+  .occasion-emphasis { color: var(--terra); }
+</style>
