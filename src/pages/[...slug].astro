@@ -53,14 +53,14 @@ const cta = d.cta ?? t.ctaDefault;
     </article>
     {d.process && <ProcessSteps {...d.process} />}
     {d.faq.length > 0 && (
-      <section class="faq" style="padding-bottom:50px"><h2 style="font-size:30px;margin-bottom:18px">{t.seiteFaq}</h2>
+      <section class="faq faq-section"><h2>{t.seiteFaq}</h2>
         {d.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
       </section>
     )}
   </div>
   {related.length > 0 && (
     <div class="wrap related"><h2>{t.seiteWeiterlesen}</h2>
-      <div class="related-grid">{related.map((r) => <a class="card" href={`/${r.id}/`}><div class="t">{r.data.h1}</div><div class="d">{r.data.description}</div></a>)}</div>
+      <div class="related-grid">{related.map((r) => <a class="card" href={`/${r.id}/`}><h3 class="t">{r.data.h1}</h3><div class="d">{r.data.description}</div></a>)}</div>
     </div>
   )}
   {!d.noindex && d.kind !== 'recht' && entry.id !== 'kontakt' && (

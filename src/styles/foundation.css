@@ -1,0 +1,26 @@
+:root{
+  --bg:#F5F1EB; --bg-soft:#EFE9DD; --bg-card:#FBF8F2; --ink:#1d3447; --ink-soft:#455563;
+  --accent:#165a94; --accent-dark:var(--accent); --blue-deep:#123e65; --terra:#9a4f33; --gold:#e7c77f; --rule:#ded4c2; --warn:#8a5a14;
+  --brand-surface:#faf6ee; --brand-gold:#b58f4b; --paper:#ffffff;
+  --heading-size:clamp(32px, 3.9vw, 46px);
+  --heading-font:"V5 Fraunces", "Fraunces Variable", Georgia, serif;
+  --notice-bg:#fff7e6; --notice-rule:#ecd9ab; --gold-text:#8a6420;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter Variable',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,h6 {
+  font: 500 var(--heading-size)/1.12 var(--heading-font);
+  letter-spacing: -.012em;
+  color: var(--accent-dark);
+  overflow-wrap: anywhere;
+}
+a{color:var(--terra)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--paper);padding:8px 12px;z-index:50}
+
+@font-face {
+  font-family: "V5 Fraunces";
+  src: url("/fonts/fraunces-v5.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
