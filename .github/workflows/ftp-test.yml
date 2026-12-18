@@ -25,14 +25,19 @@ jobs:
           else
             echo "Alle drei Secrets sind gesetzt. Test startet."
           fi
+          if [ -z "${{ vars.FTP_SERVER_DIR }}" ]; then
+            echo "Variable FTP_SERVER_DIR ist NICHT gesetzt: deploy.yml wuerde nach '/' schreiben. Beim Live-Server muss sie '/web/' sein."
+          else
+            echo "Variable FTP_SERVER_DIR = ${{ vars.FTP_SERVER_DIR }}"
+          fi
 
       - name: Checkout
         if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node
         if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
 
@@ -64,23 +69,23 @@ jobs:
           liste /web/
           echo "(Versteckte Dateien wie .htaccess zeigt diese Liste meist nicht.)"
 
-      - name: Probelauf Deploy nach "/" (dry-run, laedt nichts hoch)
+      - name: Probelauf Deploy wie deploy.yml (Ziel aus Variable FTP_SERVER_DIR, dry-run)
         if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
         continue-on-error: true
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./dist/
-          server-dir: /
+          server-dir: ${{ vars.FTP_SERVER_DIR || '/' }}
           dry-run: true
 
       - name: Probelauf Deploy nach "/web/" (dry-run, laedt nichts hoch)
         if: ${{ env.FTP_SERVER != '' && env.FTP_USERNAME != '' && env.FTP_PASSWORD != '' }}
         continue-on-error: true
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
