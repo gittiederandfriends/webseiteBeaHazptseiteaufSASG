@@ -12,13 +12,13 @@ cta:
   button: "Anrufen"
 ---
 
-## So erreichen Sie mich
+<h2 id="termin">So erreichen Sie mich</h2>
 
 - **Telefon:** [0174 9426507](tel:+491749426507)
 - **E-Mail:** [bea.eder@ederandfriends.com](mailto:bea.eder@ederandfriends.com?subject=Erstgespr%C3%A4ch)
 - **Ort:** Otterfing, Landkreis Miesbach. Ich komme zu Ihnen.
 
-<h2 id="termin">Termin vereinbaren</h2>
+## Termin vereinbaren
 
 Rufen Sie mich an oder schreiben Sie mir eine E-Mail, um einen Termin für Ihr Erstgespräch zu vereinbaren.
 

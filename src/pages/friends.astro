@@ -5,7 +5,7 @@ import site from '../data/site.json';
 import t from '../data/texte.json';
 ---
 <Base title={`friends | ${site.name}`} description={network.description} path="/friends/">
-  <div class="wrap narrow">
+  <div class="wrap">
     <header class="page-head">
       <p class="eyebrow">friends</p>
       <h1>{network.title}</h1>
@@ -16,9 +16,9 @@ import t from '../data/texte.json';
         <article class="network-profile">
           {'photo' in person && <img src={person.photo} alt={person.name} width="150" height="150" />}
           <div>
-            <h2>{person.name}</h2>
+            <h2>{'website' in person ? <a href={person.website}>{person.name}</a> : person.name}</h2>
             {'role' in person && <p class="network-role">{person.role}</p>}
-            {'bio' in person && <p>{person.bio}</p>}
+            {'bio' in person && <p>{'experience' in person && <>{person.experience.before}<a href={person.experience.url}>{person.experience.label}</a>{person.experience.after}{' '}</>}{person.bio}</p>}
           </div>
         </article>
       ))}

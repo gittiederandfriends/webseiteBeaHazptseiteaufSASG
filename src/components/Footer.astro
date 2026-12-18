@@ -15,8 +15,20 @@ import t from '../data/texte.json';
         <div><h4>{t.footerAngebote}</h4><ul>{nav.angebote.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
         <div><h4>{t.footerRegion}</h4><ul>{nav.regionen.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul>
           <h4 class="foot-more">{t.footerMehrTitel}</h4><ul>{nav.footerMehr.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
-        <div><h4>{t.footerRechtTitel}</h4><ul>{nav.footerRecht.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
+        <div><h4>{t.footerRechtTitel}</h4><ul>{nav.footerRecht.map((n) => <li><a href={n.url}>{n.title}</a></li>)}<li><button type="button" class="cookie-link" data-cookie-open hidden>{t.cookies.title}</button></li></ul></div>
       </div>
       <p class="copy">© {new Date().getFullYear()} {t.copyright.replace('{ort}', site.locality)}</p>
     </div>
   </footer>
+
+<style>
+  .cookie-link {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+</style>

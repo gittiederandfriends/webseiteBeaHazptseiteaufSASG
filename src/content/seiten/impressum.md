@@ -6,14 +6,12 @@ kind: recht
 noindex: true
 ---
 
-> **Entwurf.** Die Angaben in eckigen Klammern liefert Bea vor dem Livegang.
-
 ## Angaben gemäß § 5 DDG
 
 eder & friends  
 Bea Eder  
-[Straße und Hausnummer]  
-[Postleitzahl] Otterfing
+Erlenweg 8<br />
+83624 Otterfing
 
 ## Kontakt
 

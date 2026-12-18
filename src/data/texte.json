@@ -1,4 +1,9 @@
 {
+  "cookies": {
+    "title": "Cookie-Hinweis",
+    "text": "Diese Website verwendet derzeit keine Cookies für Statistik oder Werbung. Ihr Browser merkt sich, wenn Sie diesen Hinweis schließen.",
+    "close": "Schließen"
+  },
   "menueButton": "Menü",
   "skipLink": "Zum Inhalt springen",
   "navAngebote": "Leistungen",

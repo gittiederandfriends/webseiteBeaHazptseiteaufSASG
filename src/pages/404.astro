@@ -6,5 +6,5 @@ const f = t.fehler404;
 const text = f.text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
 ---
 <Base title={f.title} description={f.description} path="/404/" noindex>
-  <div class="wrap narrow"><header class="page-head"><h1>{f.h1}</h1><p class="lead" set:html={text}></p></header></div>
+  <div class="wrap"><header class="page-head"><h1>{f.h1}</h1><p class="lead" set:html={text}></p></header></div>
 </Base>
