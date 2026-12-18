@@ -276,3 +276,7 @@ header.v5-header { border-color: var(--rule); }
 .network-profile > div { flex: 1 1 260px; }
 .network-role { margin: 6px 0; font-weight: 600; }
 .network-contact { margin: 26px 0 56px; }
+
+.resilience-formats .card { border-top: 3px solid var(--brand-gold); }
+.resilience-formats h3 { margin: 0 0 10px; }
+#formate { scroll-margin-top: 105px; }
