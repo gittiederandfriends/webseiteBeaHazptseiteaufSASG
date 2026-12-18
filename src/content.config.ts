@@ -22,6 +22,19 @@ const seiten = defineCollection({
       intro: z.string(),
       steps: z.array(z.object({ title: z.string(), text: z.string() })).length(4),
     }).optional(),
+    // Referenzen: anonymisierte Fälle und Zitate. Ohne Einträge erscheint kein Block.
+    cases: z.array(z.object({
+      title: z.string(),               // z. B. "Nachfolge in einem Handwerksbetrieb"
+      meta: z.string().optional(),     // z. B. "Handwerk · 35 Mitarbeitende · 2025"
+      start: z.string(),               // Ausgangslage
+      action: z.string(),              // Vorgehen
+      result: z.string(),              // Ergebnis
+    })).default([]),
+    quotes: z.array(z.object({
+      text: z.string(),
+      name: z.string(),                // Name oder "Geschäftsführerin, Handwerksbetrieb"
+      role: z.string().optional(),
+    })).default([]),
     noindex: z.boolean().default(false),
     readingMinutes: z.number().optional(),
   }),

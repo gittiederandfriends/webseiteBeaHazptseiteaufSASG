@@ -1,0 +1,59 @@
+---
+// Referenzblock "Aus der Praxis": anonymisierte Fälle und Zitate.
+// Wird nur angezeigt, wenn die Seite in den Kopfdaten `cases` oder `quotes` hat (siehe src/content.config.ts).
+import t from '../data/texte.json';
+
+interface Case { title: string; meta?: string; start: string; action: string; result: string }
+interface Quote { text: string; name: string; role?: string }
+interface Props { cases?: Case[]; quotes?: Quote[] }
+const { cases = [], quotes = [] } = Astro.props;
+---
+<section class="refs" aria-labelledby="aus-der-praxis">
+  <h2 id="aus-der-praxis">{t.refTitle}</h2>
+  {cases.length > 0 && (
+    <div class="ref-cases">
+      {cases.map((c) => (
+        <article class="ref-case">
+          <h3>{c.title}</h3>
+          {c.meta && <p class="ref-meta">{c.meta}</p>}
+          <dl>
+            <dt>{t.refAusgangslage}</dt><dd>{c.start}</dd>
+            <dt>{t.refVorgehen}</dt><dd>{c.action}</dd>
+            <dt>{t.refErgebnis}</dt><dd>{c.result}</dd>
+          </dl>
+        </article>
+      ))}
+    </div>
+  )}
+  {quotes.length > 0 && (
+    <div class="ref-quotes">
+      {quotes.map((q) => (
+        <figure class="ref-quote">
+          <blockquote><p>„{q.text}“</p></blockquote>
+          <figcaption><strong>{q.name}</strong>{q.role && <span>, {q.role}</span>}</figcaption>
+        </figure>
+      ))}
+    </div>
+  )}
+  {cases.length > 0 && <p class="ref-note">{t.refHinweis}</p>}
+</section>
+<style>
+  .refs { margin: 8px 0 48px; }
+  h2 { margin-bottom: 18px; scroll-margin-top: 110px; }
+  .ref-cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .ref-case, .ref-quote {
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 24px 24px 20px;
+  }
+  .ref-case h3 { margin: 0 0 4px; font-size: 20px; line-height: 1.2; }
+  .ref-meta { color: var(--ink-soft); font-size: 15px; margin-bottom: 14px; }
+  dt { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-top: 12px; }
+  dd { margin: 2px 0 0; color: var(--ink); }
+  .ref-quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 18px; }
+  .ref-quote { border-left: 4px solid var(--accent); }
+  .ref-quote blockquote p { font-size: 18px; line-height: 1.5; color: var(--ink); }
+  .ref-quote figcaption { margin-top: 12px; font-size: 15px; color: var(--ink-soft); }
+  .ref-note { margin-top: 14px; font-size: 14px; color: var(--ink-soft); }
+</style>
