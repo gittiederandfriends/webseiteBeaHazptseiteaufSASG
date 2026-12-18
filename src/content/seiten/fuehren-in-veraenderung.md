@@ -2,7 +2,6 @@
 title: "Change Management in Bayern | eder & friends"
 description: "Begleitung bei Umstrukturierung, Digitalisierung, KI-Einführung und neuer Führung: Rollen klären, Teams halten, Führungskräfte stärken."
 h1: "Change Management für Unternehmen"
-eyebrow: "Schwerpunkt 2"
 lead: "Umstrukturierung, neue Abläufe, Digitalisierung oder KI: Wenn sich Aufgaben verschieben, brauchen Teams Orientierung und Führungskräfte einen Rahmen. Ich begleite Führungsteams dabei, Veränderung zu gestalten, statt sie nur zu verwalten."
 claim: "Veränderung verständlich machen und gemeinsam umsetzen."
 kind: hub
