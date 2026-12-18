@@ -65,7 +65,6 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
       <nav class="nav-links" aria-label="Hauptmenü">
         <a href="/#angebot">{t.navAngebote}</a>
         {nav.hauptmenue.map((n) => <a href={n.url} aria-current={path === n.url ? 'page' : undefined}>{n.title}</a>)}
-        <a class="btn" href={site.bookingUrl}>{t.v5Contact}</a>
       </nav>
     </div>
   </header>

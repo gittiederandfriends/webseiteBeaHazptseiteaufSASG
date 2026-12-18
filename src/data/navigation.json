@@ -66,6 +66,10 @@
     {
       "url": "/friends/",
       "title": "friends"
+    },
+    {
+      "url": "/kontakt/",
+      "title": "Kontakt"
     }
   ],
   "button": {

@@ -16,18 +16,18 @@ cta:
 
 - **Telefon:** [0174 9426507](tel:+491749426507)
 - **E-Mail:** [bea.eder@ederandfriends.com](mailto:bea.eder@ederandfriends.com?subject=Erstgespr%C3%A4ch)
-- **Signal:** [Nachricht per Signal schreiben](https://signal.me/#p/+491749426507). Ende-zu-Ende-verschlüsselt, wenn Sie lieber schreiben als telefonieren.
-- **Ort:** Otterfing, Landkreis Miesbach. Ich komme zu Ihnen.
-
+- **Signal:** [<img class="signal-icon" src="/img/signal.svg" alt="" width="20" height="20">Nachricht per Signal schreiben](https://signal.me/#p/+491749426507). Ende-zu-Ende-verschlüsselt, wenn Sie lieber schreiben als telefonieren.
 ## Termin vereinbaren
 
-Rufen Sie mich an oder schreiben Sie mir eine E-Mail oder eine Signal-Nachricht, wenn Sie ein vertrauliches Erstgespräch vereinbaren möchten. Ob es um Unternehmensnachfolge, die Integration nach einer Übernahme oder Veränderungen im Führungsteam geht: Wir besprechen Ihre aktuelle Situation und klären, welche Unterstützung sinnvoll ist.
+Rufen Sie mich an oder schreiben Sie mir eine E-Mail oder eine Signal-Nachricht, wenn Sie ein vertrauliches Erstgespräch vereinbaren möchten. Ob es um Unternehmensnachfolge, die Integration nach einer Übernahme oder Veränderungen im Führungsteam geht: Wir besprechen Ihre aktuelle Situation und klären, welche Unterstützung sinnvoll ist. Das Erstgespräch ist kostenfrei und findet telefonisch oder bei Ihnen vor Ort statt.
 
-- **München:** Für Unternehmen und Führungsteams in München komme ich nach Absprache zu Ihnen in den Betrieb. Wir können das Erstgespräch auch telefonisch führen.
-- **Rosenheim:** In Rosenheim und im Umland sind Termine bei Ihnen vor Ort möglich. Das bietet sich an, wenn mehrere Personen aus Geschäftsführung oder Team teilnehmen.
-- **Otterfing:** Mein Standort liegt in Otterfing im Landkreis Miesbach, nahe Holzkirchen. Wenn Sie aus dem bayerischen Oberland kommen, können wir nach Absprache auch ein persönliches Gespräch bei mir in Otterfing vereinbaren.
+Ich komme zu Ihnen, ins Büro, ins Werk oder an einen neutralen Ort Ihrer Wahl. Schwerpunkte meiner Arbeit vor Ort:
 
-Schreiben Sie mir kurz, worum es geht, welcher Ort für Sie passt und wann ich Sie am besten erreiche.
+- **München:** Für Unternehmen und Führungsteams in [München](/organisationsentwicklung-muenchen/) komme ich nach Absprache in den Betrieb. Das Erstgespräch können wir auch telefonisch führen.
+- **Rosenheim:** In [Rosenheim](/organisationsentwicklung-rosenheim/) und im Umland sind Termine bei Ihnen vor Ort möglich. Das bietet sich an, wenn mehrere Personen aus Geschäftsführung oder Team teilnehmen.
+- **Oberland:** Im [bayerischen Oberland](/organisationsentwicklung-oberland/) rund um Otterfing, Holzkirchen, Miesbach, Tegernsee und Bad Tölz sind die Wege kurz. Ich fahre zu Ihnen in den Betrieb.
+
+Schreiben Sie mir kurz, worum es geht, wo Ihr Betrieb liegt und wann ich Sie am besten erreiche.
 
 ## Was Sie für das Erstgespräch mitbringen
 
@@ -42,4 +42,4 @@ Nichts Besonderes. Hilfreich sind drei Angaben: **Was ist passiert** (Übernahme
 
 ## Einzugsgebiet
 
-Mein Standort ist Otterfing. Ich begleite Unternehmen vor Ort in ganz Bayern.
+Mein Sitz ist Otterfing im Landkreis Miesbach, nahe Holzkirchen. Ich komme zu Ihnen in den Betrieb, in ganz Bayern.
