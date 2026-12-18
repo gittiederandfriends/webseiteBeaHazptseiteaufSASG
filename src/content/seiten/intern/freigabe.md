@@ -17,7 +17,7 @@ noindex: true
 | 3 | **Adresse und Impressum** | Platzhalter | Private Anschrift oder Geschäftsadresse? USt-IdNr. vorhanden? |
 | 4 | **Arbeitgeber nennen?** | „international tätiger Anlagenbau-Konzern“, keine Firmennamen | Ab wann und wie sollen Kraftanlagen, consense, Kantar genannt werden? (Austritt Ende Januar 2027) |
 | 5 | **Fotos** | Kleine Platzhalterfotos (Bea, Andrea) | Neue Porträts? Bilder von Workshops, Region? |
-| 6 | **Andrea Prehofer** | Kurzer Absatz „Netzwerk“ auf „Über Bea“ | Soll Andrea auf der Seite stehen? Text und Foto freigeben. |
+| 6 | **Andrea Prehofer** | Kurzer Absatz „Netzwerk“ auf „Über mich“ | Soll Andrea auf der Seite stehen? Text und Foto freigeben. |
 | 7 | **Zertifikate** | Liste aus Beas Trainerprofil plus neue Einträge aus Bea.md | Stimmen Namen, Institute und Jahreszahlen? Soll **NLP-Master** genannt werden? (Fachlich umstritten, bei Psychologie-affinem Publikum eher Risiko) |
 | 8 | **Wirtschaftsmediation** | „ausgebildete Wirtschaftsmediatorin“ | Genauer Abschluss (Konstanzer Schule für Mediation)? |
 | 9 | **Online-Termine** | Hinweis „wird noch eingerichtet“ | Nextcloud „Termine“ (SASG): Link bereitstellen. |

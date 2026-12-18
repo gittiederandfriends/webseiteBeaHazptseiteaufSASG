@@ -99,4 +99,4 @@ Nach einer Umstrukturierung erreichen zwei Abteilungen dieselben dringenden Anfr
 
 ## Wer Sie begleitet
 
-Ich bin Bea Eder, Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie, Changemanagerin und Organisationsberaterin. Aus der Personalarbeit und der Integration nach Firmenübernahmen kenne ich Situationen, in denen sich Arbeitsbelastung, Rollen und Zusammenarbeit gleichzeitig verändern. [Mehr über Bea Eder](/ueber-bea/).
+Ich bin Bea Eder, Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie, Changemanagerin und Organisationsberaterin. Aus der Personalarbeit und der Integration nach Firmenübernahmen kenne ich Situationen, in denen sich Arbeitsbelastung, Rollen und Zusammenarbeit gleichzeitig verändern. [Mehr über mich](/ueber-bea/).

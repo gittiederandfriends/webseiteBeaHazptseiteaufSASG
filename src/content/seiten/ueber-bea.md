@@ -1,5 +1,5 @@
 ---
-title: "Über Bea Eder: Diplom-Psychologin und Beraterin"
+title: "Über mich | Bea Eder, Diplom-Psychologin"
 description: "Bea Eder, Diplom-Psychologin und Changemanagerin: über 20 Jahre Personalarbeit, Integration nach Firmenübernahmen, seit 2013 selbstständig in Otterfing."
 h1: "Bea Eder – Diplom-Psychologin, Changemanagerin, Beraterin"
 eyebrow: "Über mich"
