@@ -45,7 +45,7 @@ Das heißt für meine Arbeit: Ich schaue zuerst auf das, was Menschen und Teams 
 - Wirtschaftsmediation (Konstanzer Schule für Mediation)
 - Teamentwickler / Team Coach (Coachingakademie Berlin, Competence on top)
 - Moderation und Facilitation (Competence on top)
-- Zertifizierte PERMA-Lead®-Beraterin
+- Zertifizierte PERMA-Lead®-Beraterin (Markus Ebner)
 - Positive Psychologie und Systemische Beratung (Inntal Institut)
 - NLP-Master (Inntal Institut)
 - Projektmanagement Basis-Level (IPMA)
