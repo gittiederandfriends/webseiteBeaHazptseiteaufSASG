@@ -16,7 +16,7 @@ import t from '../data/texte.json';
         <article class="network-profile">
           {'photo' in person && <img src={person.photo} alt={person.name} width="150" height="150" />}
           <div>
-            <h2>{'website' in person ? <a href={person.website}>{person.name}</a> : person.name}</h2>
+            <h2 class="network-name">{'website' in person ? <a href={person.website}>{person.name}</a> : person.name}</h2>
             {'role' in person && <p class="network-role">{person.role}</p>}
             {'bio' in person && <p>{'experience' in person && <>{person.experience.before}<a href={person.experience.url}>{person.experience.label}</a>{person.experience.after}{' '}</>}{person.bio}</p>}
           </div>
