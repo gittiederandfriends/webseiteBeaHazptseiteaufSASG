@@ -1,6 +1,6 @@
 ---
 title: "Resilienzberatung und Resilienztraining in Bayern"
-description: "Resilienzberatung und Resilienztraining in Bayern. Bea Eder stärkt individuelle Kompetenzen, begleitet Teams und hilft, belastende Arbeitsbedingungen zu verändern."
+description: "Resilienzberatung und Resilienztraining in Bayern: Bea Eder stärkt Kompetenzen, begleitet Teams und verändert belastende Arbeitsbedingungen."
 h1: "Resilienzberatung und Resilienztraining für Unternehmen"
 eyebrow: "Resilienz im Betrieb · Bayern"
 claim: "Resilienz entwickeln und im Alltag einsetzen."

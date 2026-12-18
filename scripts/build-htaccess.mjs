@@ -28,6 +28,18 @@ if (fehler.length) {
 const zeilen = [];
 zeilen.push('# Automatisch erzeugt aus src/data/weiterleitungen.json (scripts/build-htaccess.mjs). Nicht von Hand ändern.');
 zeilen.push('ErrorDocument 404 /404.html');
+zeilen.push('AddDefaultCharset UTF-8');
+zeilen.push('');
+zeilen.push('# Statusdatei der FTP-Deploy-Action nicht ausliefern (nur Befehle der Klasse FileInfo, wie die Weiterleitungen)');
+zeilen.push('RedirectMatch 404 ^/\\.ftp-deploy-sync-state\\.json$');
+zeilen.push('');
+zeilen.push('# Sicherheits-Header (nur wenn mod_headers vorhanden ist). HSTS zunächst 7 Tage, später auf 1 Jahr erhöhen.');
+zeilen.push('<IfModule mod_headers.c>');
+zeilen.push('  Header always set Strict-Transport-Security "max-age=604800"');
+zeilen.push('  Header always set X-Content-Type-Options "nosniff"');
+zeilen.push('  Header always set X-Frame-Options "SAMEORIGIN"');
+zeilen.push('  Header always set Referrer-Policy "strict-origin-when-cross-origin"');
+zeilen.push('</IfModule>');
 zeilen.push('');
 zeilen.push('# 1. Alte WordPress-Kurzlinks (?p=ID, ?page_id=ID)');
 zeilen.push('RewriteEngine On');

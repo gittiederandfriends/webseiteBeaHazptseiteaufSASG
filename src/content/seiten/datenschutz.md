@@ -79,7 +79,7 @@ Sie haben gegenüber uns folgende Rechte in Bezug auf Ihre personenbezogenen Dat
 
 Schreiben Sie uns dazu formlos an bea.eder@ederandfriends.com.
 
-Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Für uns zuständig ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, www.lda.bayern.de.
+Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Für uns zuständig ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, [www.lda.bayern.de](https://www.lda.bayern.de).
 
 ## Pflicht zur Bereitstellung, automatisierte Entscheidungen
 

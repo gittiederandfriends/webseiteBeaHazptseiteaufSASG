@@ -12,10 +12,14 @@ const site = JSON.parse(readFileSync(new URL('./src/data/site.json', import.meta
 const weiterleitungen = JSON.parse(readFileSync(new URL('./src/data/weiterleitungen.json', import.meta.url), 'utf-8'));
 const redirects = Object.fromEntries(weiterleitungen.seiten.map((w) => [w.von, w.nach]));
 
+// Seiten, die in ihren Kopfdaten "noindex: true" haben (Rechtstexte).
+const NOINDEX_SEITEN = ['/impressum/', '/datenschutz/'];
+
 export default defineConfig({
   site: site.siteUrl,
   trailingSlash: 'always',
   build: { format: 'directory' },
   redirects,
-  integrations: [sitemap({ filter: (page) => !page.includes('/intern/') })],
+  // Seiten mit noindex gehören nicht in die Sitemap (sonst widersprüchliche Signale für Google).
+  integrations: [sitemap({ filter: (page) => !page.includes('/intern/') && !NOINDEX_SEITEN.some((p) => page.endsWith(p)) })],
 });
