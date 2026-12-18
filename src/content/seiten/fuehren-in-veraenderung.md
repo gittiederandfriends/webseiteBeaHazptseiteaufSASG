@@ -44,10 +44,10 @@ Jede Lage ist anders. Typische Bausteine sind:
 |---|---|---|
 | Auftragsklärung | Ziel, Beteiligte, Rahmen, Stolpersteine | ein Gespräch, kostenfrei |
 | Bestandsaufnahme | Vertrauliche Gespräche, Blick auf Rollen und Abläufe | etwa ein bis zwei Tage |
-| Workshop mit dem Führungsteam | Gemeinsames Bild, Entscheidungswege, nächste Schritte | halber bis ganzer Tag |
-| Teamworkshops | Rollen klären, Zusammenarbeit vereinbaren | je Team halber Tag |
+| Workshop mit dem Führungsteam | Gemeinsames Bild, Entscheidungswege, nächste Schritte | ein bis zwei Tage |
+| Teamworkshops | Rollen klären, Zusammenarbeit vereinbaren | ein bis zwei Tage |
 | Begleitung der Führungskräfte | Einzel-Coaching oder Kollegiale Beratung | nach Bedarf |
-| Überprüfung | Läuft es im Alltag? Was braucht Nachsteuerung? | nach etwa 90 Tagen |
+| Überprüfung | Läuft es im Alltag? Was braucht Nachsteuerung? | nach Bedarf (ca. 90 Tage) |
 
 ## Was dabei hilft: Stärken statt Druck
 
