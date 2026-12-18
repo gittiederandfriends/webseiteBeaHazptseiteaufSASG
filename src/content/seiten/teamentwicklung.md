@@ -34,8 +34,8 @@ sources:
 ---
 
 <div class="teaser-grid">
-  <a class="card" href="#konflikte-im-team-lösen"><h3 class="t">Wenn es im Team knirscht</h3><div class="d">Konflikte klären, Vertrauen wieder aufbauen, verbindliche Absprachen treffen. Zur Konfliktklärung</div></a>
-  <a class="card" href="#teamentwicklung-vom-guten-team-zum-hochleistungsteam"><h3 class="t">Wenn das Team gut ist und mehr will</h3><div class="d">Zusammenarbeit weiterentwickeln, auf dem Weg zum Hochleistungsteam. Zur Teamentwicklung</div></a>
+  <a class="card" href="#konflikte-im-team-lösen"><h2 class="t">Wenn es im Team knirscht</h2><div class="d">Konflikte klären, Vertrauen wieder aufbauen, verbindliche Absprachen treffen. Zur Konfliktklärung</div></a>
+  <a class="card" href="#teamentwicklung-vom-guten-team-zum-hochleistungsteam"><h2 class="t">Wenn das Team gut ist und mehr will</h2><div class="d">Zusammenarbeit weiterentwickeln, auf dem Weg zum Hochleistungsteam. Zur Teamentwicklung</div></a>
 </div>
 
 ## Konflikte im Team lösen

@@ -109,7 +109,7 @@ a.pill:hover{border-color:var(--accent);color:var(--ink)}
 .teaser-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:8px 0 28px}
 .prose a.card{text-decoration:none;color:inherit;display:block;transition:border-color .2s}
 .prose a.card:hover{border-color:var(--accent)}
-.prose .card h3{margin-top:0}
+.prose .card h3,.prose .card h2{margin-top:0}
 .prose h2{scroll-margin-top:100px}
 .sources{font-size:14.5px;color:var(--ink-soft);border-top:1px solid var(--rule);padding-top:20px;margin-top:28px}
 .prose .sources h2{margin:0 0 8px}
@@ -121,7 +121,7 @@ a.pill:hover{border-color:var(--accent);color:var(--ink)}
 .cta .btn-ghost:hover{background:var(--bg);color:var(--ink)!important}
 footer.foot{padding:50px 0 34px;font-size:15px;color:var(--ink-soft);border-top:1px solid var(--rule)}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
-.foot h4{font-family:'Inter Variable',sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
+.foot .foot-title{font-family:'Inter Variable',sans-serif;font-size:13px;font-weight:500;line-height:1.12;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:10px}
 .foot ul{list-style:none}.foot li{margin-bottom:6px}.foot a:not(.brand){color:var(--ink-soft)}
 .foot-description,.foot-contact{margin-top:10px}.foot-description{max-width:34ch}.foot-more{margin-top:18px}
 .foot .copy{margin-top:34px;padding-top:18px;border-top:1px solid var(--rule);font-size:13px}

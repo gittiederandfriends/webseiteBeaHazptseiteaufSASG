@@ -15,6 +15,9 @@ const { title, description, path, schema = [], noindex: noindexProp = false, cru
 const noindex = noindexProp || site.preview;
 const base = Astro.site ? Astro.site.toString().replace(/\/$/, '') : '';
 const canonical = base + path;
+// Vorschaubild beim Teilen (LinkedIn, WhatsApp, Xing): 1200 x 630, volle Adresse nötig.
+const ogImage = base + '/img/og-default.jpg';
+const ogImageAlt = `${site.name}: Organisationsberatung und Coaching mit Bea Eder`;
 
 const org = {
   '@context': 'https://schema.org',
@@ -50,9 +53,16 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta property="og:site_name" content={site.name} />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={ogImageAlt} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={ogImage} />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   {all.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head>
 <body>
