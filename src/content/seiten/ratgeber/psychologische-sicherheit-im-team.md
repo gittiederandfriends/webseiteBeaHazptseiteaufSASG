@@ -18,7 +18,7 @@ sources:
   - text: "Edmondson, A. C. (1999): Psychological Safety and Learning Behavior in Work Teams. Administrative Science Quarterly 44(2), 350–383."
     url: "https://doi.org/10.2307/2666999"
   - text: "Google re:Work: Guide – Understand team effectiveness („Project Aristotle“)."
-    url: "https://rework.withgoogle.com/en/guides/understanding-team-effectiveness"
+    url: "https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness/"
   - text: "Edmondson, A. C. (2018): The Fearless Organization. Wiley."
 ---
 
