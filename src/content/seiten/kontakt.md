@@ -5,7 +5,7 @@ h1: "Kontakt und Erstgespräch"
 eyebrow: "Sprechen wir darüber"
 lead: "Sie schildern Ihre Situation. Gemeinsam klären wir, wie ich Sie unterstützen kann und welcher erste Schritt sinnvoll ist."
 kind: info
-related: ["integrations-check", "haeufige-fragen"]
+related: ["integrations-check", "haeufige-fragen", "change-management-digitalisierungsprojekte"]
 cta:
   title: "Lieber persönlich?"
   text: "Rufen Sie an. Wenn ich nicht gleich drangehe, rufe ich zurück."

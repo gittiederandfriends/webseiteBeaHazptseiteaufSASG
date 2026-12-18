@@ -6,7 +6,7 @@ eyebrow: "Schwerpunkt 2"
 lead: "Umstrukturierung, neue Abläufe, Digitalisierung oder KI: Wenn sich Aufgaben verschieben, brauchen Teams Orientierung und Führungskräfte einen Rahmen. Ich begleite Führungsteams dabei, Veränderung zu gestalten, statt sie nur zu verwalten."
 claim: "Veränderung verständlich machen und gemeinsam umsetzen."
 kind: hub
-related: ["fuehrungskraefte-begleiten", "ratgeber/change-kommunikation", "ratgeber/psychologische-sicherheit-im-team", "ratgeber/staerkenorientiert-fuehren"]
+related: ["change-management-digitalisierungsprojekte", "fuehrungskraefte-begleiten", "ratgeber/change-kommunikation", "ratgeber/psychologische-sicherheit-im-team", "ratgeber/staerkenorientiert-fuehren"]
 faq:
   - q: "Arbeiten Sie auch bei Digitalisierungsprojekten?"
     a: "Ja. Ich begleite die Menschenseite: Wer verantwortet was, wie gehen Teams mit neuen Systemen um, wie bleiben Führungskräfte handlungsfähig. Die technische Umsetzung liegt bei Ihrem Projektteam oder Ihrem IT-Partner."
