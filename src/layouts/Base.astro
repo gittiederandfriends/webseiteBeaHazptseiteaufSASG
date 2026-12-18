@@ -71,6 +71,12 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
   <main id="inhalt"><slot /></main>
   <Footer />
   <script>
+    // Mobiles Menü: nach Auswahl eines Punkts wieder schließen (auch bei Sprung auf der gleichen Seite)
+    const menuToggle = document.getElementById('mt') as HTMLInputElement | null;
+    if (menuToggle) {
+      for (const a of document.querySelectorAll('.nav-links a')) a.addEventListener('click', () => { menuToggle.checked = false; });
+      window.addEventListener('pageshow', () => { menuToggle.checked = false; });
+    }
     for (const link of document.querySelectorAll<HTMLAnchorElement>('a[href]')) {
       if ((link.protocol === 'https:' || link.protocol === 'http:') && link.origin !== location.origin) {
         link.target = '_blank';
