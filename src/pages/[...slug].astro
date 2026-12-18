@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import PhoneIcon from '../components/PhoneIcon.astro';
 import ProcessSteps from '../components/ProcessSteps.astro';
 import Referenzen from '../components/Referenzen.astro';
 import site from '../data/site.json';
@@ -76,7 +77,7 @@ const leadHtml = d.lead
       <p class="section-eyebrow">{t.ctaEyebrow}</p>
       <h2 class="section-title">{cta.title}</h2>
       <p class="section-lead">{cta.text}</p>
-      <div class="actions"><a class="btn" href={site.bookingUrl}>{cta.button}</a><a class="btn btn-ghost" href={`tel:${site.phoneLink}`}>{site.phone}</a></div>
+      <div class="actions"><a class="btn" href={site.bookingUrl}>{cta.button}</a><a class="btn btn-ghost" href={`tel:${site.phoneLink}`}><PhoneIcon /> {site.phone}</a></div>
     </div></section>
   )}
 </Base>

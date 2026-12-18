@@ -1,5 +1,6 @@
 ---
 import Brand from './Brand.astro';
+import PhoneIcon from './PhoneIcon.astro';
 import site from '../data/site.json';
 import nav from '../data/navigation.json';
 import t from '../data/texte.json';
@@ -12,7 +13,7 @@ import t from '../data/texte.json';
           <p class="foot-description">{t.footerText}</p>
           <p class="foot-contact">
             <a href={`tel:${site.phoneLink}`}>
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2-2-5Z" /></svg>
+              <PhoneIcon />
               {site.phone}
             </a><br />
             <a href={`mailto:${site.email}`}>

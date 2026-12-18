@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import PhoneIcon from '../components/PhoneIcon.astro';
 import s from '../data/start.json';
 import site from '../data/site.json';
 import nav from '../data/navigation.json';
@@ -79,7 +80,7 @@ import t from '../data/texte.json';
       <p class="section-lead">{s.ctaText}</p>
       <div class="actions">
         <a class="btn" href={site.bookingUrl}>{t.startHeroButton1}</a>
-        <a class="btn btn-ghost" href={`tel:${site.phoneLink}`}>{site.phone}</a>
+        <a class="btn btn-ghost" href={`tel:${site.phoneLink}`}><PhoneIcon /> {site.phone}</a>
       </div>
     </div>
   </section>
