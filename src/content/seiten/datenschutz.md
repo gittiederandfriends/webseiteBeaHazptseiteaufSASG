@@ -1,6 +1,6 @@
 ---
 title: "Datenschutz | eder & friends"
-description: "Datenschutzerklärung der Website von eder & friends, Bea Eder: kein Tracking, keine Cookies, keine Webanalyse. Wir nutzen nur die Google Search Console."
+description: "Datenschutzerklärung der Website von eder & friends, Bea Eder: kein Tracking, keine Cookies, keine Webanalyse."
 h1: "Datenschutzerklärung"
 kind: recht
 noindex: true
@@ -17,7 +17,6 @@ Der Schutz Ihrer persönlichen Daten ist uns wichtig. Diese Erklärung zeigt, we
 - **Keine Cookies.** Diese Website setzt keine Cookies und speichert nichts in Ihrem Browser. Deshalb brauchen Sie auch kein Cookie-Banner zu bestätigen.
 - **Keine Werbung, keine Social-Media-Plugins, keine eingebetteten Videos oder Karten.**
 - **Keine externen Schriftarten oder Skripte.** Alle Schriften und Dateien kommen direkt von dieser Website.
-- **Einzige Google-Anwendung:** die Google Search Console, die wir für die Suchmaschinenoptimierung nutzen (siehe unten).
 
 ## Verantwortliche
 
@@ -30,7 +29,7 @@ E-Mail: bea.eder@ederandfriends.com
 
 ## Hosting und Server-Protokolle
 
-Diese Website wird bei ALL-INKL.COM, Neue Medien Münnich, Inh. René Münnich, Hauptstraße 68, 02742 Friedersdorf, gehostet. Mit dem Hoster besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO.
+Diese Website wird bei der SaSG GmbH & Co. KG, Kapplweg 12, 86511 Schmiechen, gehostet. Mit dem Hoster besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO.
 
 Beim Aufruf einer Seite verarbeitet der Server automatisch technisch notwendige Daten und schreibt sie in Server-Protokolle (Logfiles):
 
@@ -47,20 +46,6 @@ Diese Daten brauchen wir nicht, um Sie zu identifizieren, und wir führen sie ni
 Diese Website verwendet keine Cookies, keinen Local Storage und keine vergleichbaren Techniken, die Informationen auf Ihrem Gerät speichern oder auslesen. Wir setzen keine Tracking-Pixel, kein Fingerprinting und keine Werbenetzwerke ein. Es findet keine Auswertung Ihres Besuchs statt, weder durch uns noch durch Dritte über unsere Seite. Eine Einwilligung nach § 25 TDDDG ist deshalb nicht erforderlich.
 
 Schriftarten und Bilder werden von dieser Website selbst ausgeliefert. Es werden keine Daten an Schriftarten-Dienste, Content-Delivery-Netzwerke oder andere Drittanbieter übertragen, wenn Sie eine Seite öffnen.
-
-## Google Search Console
-
-Wir nutzen die Google Search Console. Das ist ein kostenloses Werkzeug von Google für Website-Betreiber. Es zeigt uns, mit welchen Suchbegriffen Besucherinnen und Besucher über die Google-Suche auf diese Website kommen, wie oft unsere Seiten in den Suchergebnissen erscheinen und angeklickt werden und ob technische Fehler vorliegen. Wir nutzen diese Angaben, um die Website verständlicher und besser auffindbar zu machen.
-
-Wichtig dabei:
-
-- Auf dieser Website ist **kein Google-Skript, kein Tracking-Code und kein Cookie** eingebunden. Die Search Console läuft nicht auf Ihrem Gerät und beobachtet nicht, was Sie auf unserer Seite tun.
-- Die Auswertungen stammen von Google selbst und beruhen auf den Daten der Google-Suche. Sie liegen uns nur als zusammengefasste Statistik vor (zum Beispiel Suchbegriffe, Anzahl der Anzeigen und Klicks, Land, Gerätetyp). Wir sehen keine Daten einzelner Personen.
-- Die Search Console ist nur mit unserem Google-Konto nutzbar. Zur Bestätigung, dass uns die Website gehört, hinterlegen wir einen Prüfeintrag (zum Beispiel im DNS der Domain oder als Datei auf dem Server). Dabei werden keine Besucherdaten an Google übertragen.
-
-Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Für die Verarbeitung durch Google gilt die Datenschutzerklärung von Google (policies.google.com/privacy). Eine Übermittlung an die Muttergesellschaft Google LLC in den USA stützt sich auf den Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework. Rechtsgrundlage unserer Nutzung ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer verständlichen und gut auffindbaren Website).
-
-Wenn Sie Google Search nutzen, verarbeitet Google dabei Ihre Daten in eigener Verantwortung. Das betrifft die Suche, nicht den Besuch dieser Website. Informationen und Einstellungen dazu finden Sie in Ihrem Google-Konto und in der Datenschutzerklärung von Google.
 
 ## Kontaktaufnahme
 
