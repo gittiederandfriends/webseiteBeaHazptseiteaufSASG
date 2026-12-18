@@ -9,8 +9,17 @@ import t from '../data/texte.json';
       <div class="foot-grid">
         <div>
           <Brand />
-          <p class="foot-description">{t.footerText.replace('{ort}', site.locality)}</p>
-          <p class="foot-contact"><a href={`tel:${site.phoneLink}`}>{site.phone}</a><br /><a href={`mailto:${site.email}`}>{site.email}</a></p>
+          <p class="foot-description">{t.footerText}</p>
+          <p class="foot-contact">
+            <a href={`tel:${site.phoneLink}`}>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2-2-5Z" /></svg>
+              {site.phone}
+            </a><br />
+            <a href={`mailto:${site.email}`}>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+              {site.email}
+            </a>
+          </p>
         </div>
         <div><h4>{t.footerAngebote}</h4><ul>{nav.angebote.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul></div>
         <div><h4>{t.footerRegion}</h4><ul>{nav.regionen.map((n) => <li><a href={n.url}>{n.title}</a></li>)}</ul>
@@ -20,3 +29,17 @@ import t from '../data/texte.json';
       <p class="copy">© {new Date().getFullYear()} {t.copyright.replace('{ort}', site.locality)}</p>
     </div>
   </footer>
+
+<style>
+  .foot-contact a { display: inline-flex; align-items: baseline; gap: .45em; }
+  .foot-contact svg {
+    width: 1em;
+    height: 1em;
+    align-self: center;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linejoin: round;
+  }
+</style>
