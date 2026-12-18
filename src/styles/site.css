@@ -54,8 +54,6 @@ section.block{padding:84px 0}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule)}
 .card{background:var(--bg-card);border:1px solid var(--rule);border-radius:6px;padding:28px 26px}
-.card .q{margin-bottom:10px}
-.card p{font-size:16px;color:var(--ink-soft)}
 .card a.more{display:inline-block;margin-top:14px;font-size:15px;font-weight:500}
 .offer{background:var(--bg);padding:44px 38px}
 .offer .num{font-family:'Fraunces Variable',serif;font-size:14px;color:var(--accent-dark);margin-bottom:12px;letter-spacing:.05em}
@@ -103,7 +101,6 @@ a.pill:hover{border-color:var(--accent);color:var(--ink)}
 .related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .related a.card{text-decoration:none;color:inherit;display:block;transition:border-color .2s}
 .related a.card:hover{border-color:var(--accent)}
-.related .t{margin-bottom:6px}.related .d{font-size:15px;color:var(--ink-soft)}
 .sources{font-size:14.5px;color:var(--ink-soft);border-top:1px solid var(--rule);padding-top:20px;margin-top:28px}
 .prose .sources h2{margin:0 0 8px}
 .sources li{margin-bottom:4px}
@@ -141,8 +138,6 @@ footer.foot{padding:50px 0 34px;font-size:15px;color:var(--ink-soft);border-top:
 .offer-link { display: block; text-decoration: none; padding: 8px; border-radius: 6px; }
 .offer-link:hover h3, .offer-link:focus-visible h3 { color: var(--terra); text-decoration: underline; }
 .icon-circle { display: grid; place-items: center; width: 144px; height: 144px; border: 1px solid var(--rule); background: var(--paper); border-radius: 50%; margin: 0 auto 15px; }
-.icon-grid h3 { margin-bottom: 8px; }
-.icon-grid p { color: var(--ink-soft); font-size: 16px; max-width: 30ch; margin-inline: auto; }
 .region-text { margin: 12px 0; }
 .occasion-heading { font-weight: 600; margin-bottom: 8px; }
 .home-check { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; border-top: 1px solid var(--rule); margin-top: 42px; padding-top: 22px; }
@@ -278,5 +273,26 @@ header.v5-header { border-color: var(--rule); }
 .network-contact { margin: 26px 0 56px; }
 
 .resilience-formats .card { border-top: 3px solid var(--brand-gold); }
-.resilience-formats h3 { margin: 0 0 10px; }
 #formate { scroll-margin-top: 105px; }
+
+/* Typografie unter den Icons */
+.icon-grid h3 {
+  font: 500 24px/1.18 "Fraunces Variable", Georgia, serif;
+  letter-spacing: -.01em;
+  margin-bottom: 8px;
+}
+.icon-grid p { color: var(--ink-soft); font-size: 16px; max-width: 30ch; margin-inline: auto; }
+@media (max-width: 640px) {
+  .icon-grid h3 { font-size: 20px; }
+}
+
+/* Typografie der Infoboxen */
+.card :is(.q, .t, h3) {
+  font: 500 22px/1.25 "Fraunces Variable", Georgia, serif;
+  letter-spacing: -.01em;
+  margin: 0 0 10px;
+}
+.card .t { font-size: 20px; margin-bottom: 6px; }
+.resilience-formats .card h3 { font-size: 21px; line-height: 1.18; }
+.card p { font-size: 16px; color: var(--ink-soft); }
+.card .d { font-size: 15px; color: var(--ink-soft); }
