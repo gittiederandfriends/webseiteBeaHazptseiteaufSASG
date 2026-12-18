@@ -1,0 +1,52 @@
+// Erzeugt dist/.htaccess mit echten 301-Weiterleitungen aus src/data/weiterleitungen.json.
+// Läuft nach "astro build" (siehe package.json, postbuild).
+// Bricht ab, wenn ein Ziel nicht als Seite im Build existiert (kein Weiterleiten ins Leere).
+import { readFile, writeFile, stat } from 'node:fs/promises';
+
+const dist = new URL('../dist/', import.meta.url);
+const daten = JSON.parse(await readFile(new URL('../src/data/weiterleitungen.json', import.meta.url), 'utf8'));
+
+const escapeRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+async function zielExistiert(pfad) {
+  const rel = pfad.replace(/^\//, '');
+  const kandidat = pfad.endsWith('/') ? `${rel}index.html` : rel;
+  try { return (await stat(new URL(kandidat || 'index.html', dist))).isFile(); } catch { return false; }
+}
+
+const fehler = [];
+for (const w of [...daten.seiten, ...daten.praefixe, ...daten.nurServer]) {
+  if (!(await zielExistiert(w.nach))) fehler.push(`${w.von} -> ${w.nach} (Ziel nicht im Build)`);
+}
+const alleVon = daten.seiten.map((w) => w.von);
+for (const von of alleVon) if (alleVon.filter((x) => x === von).length > 1) fehler.push(`doppelt: ${von}`);
+if (fehler.length) {
+  console.error('Weiterleitungen fehlerhaft:\n - ' + fehler.join('\n - '));
+  process.exit(1);
+}
+
+const zeilen = [];
+zeilen.push('# Automatisch erzeugt aus src/data/weiterleitungen.json (scripts/build-htaccess.mjs). Nicht von Hand ändern.');
+zeilen.push('ErrorDocument 404 /404.html');
+zeilen.push('');
+zeilen.push('# 1. Alte WordPress-Kurzlinks (?p=ID, ?page_id=ID)');
+zeilen.push('RewriteEngine On');
+for (const w of daten.seiten.filter((x) => x.id)) {
+  zeilen.push(`RewriteCond %{QUERY_STRING} ^(p|page_id)=${w.id}$`);
+  zeilen.push(`RewriteRule ^$ ${w.nach}? [R=301,L]`);
+}
+zeilen.push('');
+zeilen.push('# 2. Einzelne Seiten (mit und ohne Schrägstrich am Ende)');
+for (const w of [...daten.seiten, ...daten.nurServer]) {
+  const muster = '^' + escapeRegex(w.von.replace(/\/$/, '')) + '/?$';
+  zeilen.push(`RedirectMatch 301 ${muster} ${w.nach}`);
+}
+zeilen.push('');
+zeilen.push('# 3. Ganze Bereiche der alten Seite (Auffangregeln, nach den Einzelregeln)');
+for (const p of daten.praefixe) {
+  zeilen.push(`RedirectMatch 301 ^${escapeRegex(p.von)}.+ ${p.nach}`);
+}
+zeilen.push('');
+
+await writeFile(new URL('.htaccess', dist), zeilen.join('\n'), 'utf8');
+console.log(`dist/.htaccess geschrieben (${daten.seiten.length} Seiten, ${daten.praefixe.length} Bereiche, ${daten.nurServer.length} nur Server).`);

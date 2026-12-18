@@ -23,6 +23,16 @@ Das Aussehen steht in `src/styles/site.css`, die Vorlagen in `src/layouts/` und 
 - Solange `preview` in `site.json` auf `true` steht, sind alle Seiten auf `noindex`, `robots.txt` sperrt alles, und der Build bleibt für die Übergangsdomain konfiguriert.
 - **Livegang:** `siteUrl` auf die echte Domain setzen, `preview` auf `false`, Seite `src/content/seiten/intern/freigabe.md` entfernen.
 
+## Weiterleitungen von der alten WordPress-Seite
+
+Alle alten Adressen und ihre neuen Ziele stehen in **einer** Datei: `src/data/weiterleitungen.json`.
+
+- Astro baut daraus Weiterleitungsseiten (Meta-Refresh, Absicherung).
+- `scripts/build-htaccess.mjs` erzeugt beim Build `dist/.htaccess` mit echten 301 (Apache). Der Build bricht ab, wenn ein Ziel nicht existiert.
+- Neue Weiterleitung: Eintrag in `weiterleitungen.json` ergänzen, bauen, fertig.
+- Prüfen nach dem Livegang: `npm run pruefe-weiterleitungen -- https://ederandfriends.com` (erwartet 301 mit richtigem Ziel).
+- HTTP→HTTPS und www→ohne www stellt **nicht** die `.htaccess`, sondern das ISPConfig-Panel ein (Tab „Umleitung“).
+
 ## Veröffentlichen
 
 Push auf `main` startet die GitHub Action (`.github/workflows/deploy.yml`): bauen und per FTP hochladen. Zugangsdaten liegen als Secrets `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD` im Repo.

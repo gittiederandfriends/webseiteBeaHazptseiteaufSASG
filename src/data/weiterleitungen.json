@@ -1,0 +1,62 @@
+{
+  "hinweis": "Einzige Quelle fuer alle 301-Weiterleitungen der alten WordPress-Seite (Stand Crawl 18.12.2026). Daraus entstehen beim Build (1) die Astro-Weiterleitungen (nur Meta-Refresh) und (2) dist/.htaccess (echte 301 auf dem Apache-Server). Ziele muessen existierende Seiten sein, der Build bricht sonst ab.",
+  "seiten": [
+    { "von": "/leistungen/", "nach": "/", "id": 7, "grund": "Uebersicht der Angebote steht jetzt auf der Startseite" },
+    { "von": "/leistungen/organisationsentwicklung-fuehrung/", "nach": "/fuehren-in-veraenderung/", "id": 14, "grund": "Organisationsentwicklung und Fuehrung = Change-Hub" },
+    { "von": "/leistungen/teamentwicklung-konfliktmanagement/", "nach": "/teamentwicklung/", "id": 16, "grund": "gleiches Thema, neue Seite" },
+    { "von": "/leistungen/mitarbeitertraining-coaching/", "nach": "/resilienz-im-betrieb/", "id": 18, "grund": "Trainings, Burnout-Praevention, Coaching = Resilienz im Betrieb" },
+    { "von": "/gut-aufgestellt-mit-perma-lead/", "nach": "/fuehrungskraefte-begleiten/", "id": 341, "grund": "PERMA-Lead-Ansatz = Fuehrungskraefte begleiten" },
+    { "von": "/perma-lead-zertifizierung/", "nach": "/ueber-bea/", "id": 345, "grund": "Zertifizierung wird auf Ueber-mich genannt, kein eigenes Angebot mehr" },
+    { "von": "/kunden/", "nach": "/ueber-bea/", "id": 27, "grund": "keine Kundenseite mehr (keine Kundenlogos), Erfahrung steht auf Ueber-mich" },
+    { "von": "/team/", "nach": "/ueber-bea/", "id": 25, "grund": "Bea; Andrea steht unter /friends/" },
+    { "von": "/kontakt-2/", "nach": "/kontakt/", "id": 684, "grund": "Dublette" },
+    { "von": "/anmeldung/", "nach": "/kontakt/", "id": 388, "grund": "Seminar-Anmeldung gibt es nicht mehr, Erstgespraech stattdessen" },
+    { "von": "/blog/", "nach": "/ratgeber/", "id": 165, "grund": "Blog wird durch Ratgeber ersetzt" },
+    { "von": "/termin/weitere-termine-in-planung-2/", "nach": "/", "grund": "Terminseite gibt es nicht mehr" },
+
+    { "von": "/testimonial/barbara-von-graeve-verlegerin/", "nach": "/ueber-bea/", "grund": "Referenzseiten entfallen" },
+    { "von": "/testimonial/julia-schmid-online-handel/", "nach": "/ueber-bea/", "grund": "Referenzseiten entfallen" },
+    { "von": "/testimonial/markus-mirbeth-numberger-gmbh/", "nach": "/ueber-bea/", "grund": "Referenzseiten entfallen" },
+
+    { "von": "/2019/09/05/die-macht-der-guten-gefuehle/", "nach": "/fuehrungskraefte-begleiten/", "id": 156, "grund": "positive Emotionen / Positive Leadership" },
+    { "von": "/2019/09/12/positive-leadership-neue-seminare-beim-vdi/", "nach": "/fuehrungskraefte-begleiten/", "id": 287, "grund": "Positive Leadership" },
+    { "von": "/2019/09/20/du-machst-das-bombe-tipps-fuer-motivierendere-jahresgespraeche/", "nach": "/ratgeber/", "id": 284, "grund": "kein passender neuer Artikel" },
+    { "von": "/2019/09/28/alle-jahre-wieder/", "nach": "/ratgeber/", "id": 154, "grund": "kein passender neuer Artikel" },
+    { "von": "/2019/10/03/was-haben-sie-denn-vorher-so-gemacht-falsche-frage-und-zwar-ganz-falsch/", "nach": "/ratgeber/", "id": 281, "grund": "kein passender neuer Artikel" },
+    { "von": "/2019/10/09/gluecklicher-durchs-zaehneputzen/", "nach": "/ratgeber/", "id": 511, "grund": "kein passender neuer Artikel" },
+    { "von": "/2019/10/11/ausbrennen-oder-aufbluehen-der-einfluss-von-fuehrungkraeften-auf-die-gesundheit-ihrer-mitarbeiter-ein-anstiftender-kommentar-zur-mentalhealthweek/", "nach": "/resilienz-im-betrieb/", "id": 551, "grund": "Gesundheit der Mitarbeiter, Burnout = Resilienz" },
+    { "von": "/2019/10/18/mach-mal-du-wirksamer-delegieren-ein-paar-hoffentlich-hilfreiche-fragen/", "nach": "/ratgeber/", "id": 559, "grund": "kein passender neuer Artikel" },
+    { "von": "/2019/10/25/konstruktive-meetings-ein-paar-tipps/", "nach": "/ratgeber/", "id": 563, "grund": "kein passender neuer Artikel" },
+    { "von": "/2019/11/05/lass-das-weniger-projekte-initiativen-etc/", "nach": "/ratgeber/", "id": 571, "grund": "kein passender neuer Artikel" },
+    { "von": "/2019/11/08/positive-leadership-was-wozu-und-wie/", "nach": "/fuehrungskraefte-begleiten/", "id": 592, "grund": "Positive Leadership" },
+
+    { "von": "/category/allgemein/", "nach": "/ratgeber/", "grund": "WordPress-Kategorie" },
+    { "von": "/tag/angebote/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/positive-emotionen/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/inspiration/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/perma/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/studien/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/hr/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/recruiting/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/positive-leadership/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/fuehrung/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/veranstaltungen/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/fuehren/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/tools/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/team/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/management/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" },
+    { "von": "/tag/positive-organisationsentwicklung/", "nach": "/ratgeber/", "grund": "WordPress-Schlagwort" }
+  ],
+  "praefixe": [
+    { "von": "/blog/", "nach": "/ratgeber/", "grund": "Blog-Unterseiten (z. B. /blog/page/2/)" },
+    { "von": "/category/", "nach": "/ratgeber/", "grund": "weitere WordPress-Kategorien" },
+    { "von": "/tag/", "nach": "/ratgeber/", "grund": "weitere WordPress-Schlagwoerter" },
+    { "von": "/testimonial/", "nach": "/ueber-bea/", "grund": "weitere Referenzseiten" },
+    { "von": "/termin/", "nach": "/", "grund": "weitere Terminseiten" },
+    { "von": "/2019/", "nach": "/ratgeber/", "grund": "Datumsarchive und weitere Beitraege von 2019" }
+  ],
+  "nurServer": [
+    { "von": "/sitemap.xml", "nach": "/sitemap-index.xml", "grund": "alte Sitemap-Adresse (in Search Console eingetragen?)" },
+    { "von": "/wp-sitemap.xml", "nach": "/sitemap-index.xml", "grund": "WordPress-Sitemap" }
+  ]
+}
