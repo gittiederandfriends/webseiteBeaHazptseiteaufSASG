@@ -41,18 +41,11 @@ const { cases = [], quotes = [] } = Astro.props;
   .refs { margin: 8px 0 48px; }
   h2 { margin-bottom: 18px; scroll-margin-top: 110px; }
   .ref-cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
-  .ref-case, .ref-quote {
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    border-radius: 6px;
-    padding: 24px 24px 20px;
-  }
-  .ref-case h3 { margin: 0 0 4px; font-size: var(--box-title-size); line-height: 1.25; }
+  .ref-case h3 { margin: 0 0 4px; font-size: var(--box-title-size); line-height: var(--box-title-lh); }
   .ref-meta { color: var(--ink-soft); font-size: 15px; margin-bottom: 14px; }
   dt { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-top: 12px; }
   dd { margin: 2px 0 0; color: var(--ink); }
   .ref-quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 18px; }
-  .ref-quote { border-left: 4px solid var(--accent); }
   .ref-quote blockquote p { font-size: 18px; line-height: 1.5; color: var(--ink); }
   .ref-quote figcaption { margin-top: 12px; font-size: 15px; color: var(--ink-soft); }
   .ref-note { margin-top: 14px; font-size: 14px; color: var(--ink-soft); }

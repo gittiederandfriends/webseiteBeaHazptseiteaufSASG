@@ -5,10 +5,11 @@
   --heading-size:clamp(32px, 3.9vw, 46px);
   --heading-font:"V5 Fraunces", "Fraunces Variable", Georgia, serif;
   --notice-bg:#fff7e6; --notice-rule:#ecd9ab; --gold-text:#8a6420;
-  /* Titel in Boxen und Kacheln (Karten, Icon-Kacheln, Referenz-Fälle): überall gleich, egal ob H2 oder H3 */
-  --box-title-size:22px;
+  /* Boxen: eine Vorlage für alle (Karten, Netzwerk-Karten, Referenz-Fälle, Zitate, Infoboxen), siehe 85_designvorlage_boxen.md */
+  --box-title-size:21px; --box-title-lh:1.18;
+  --box-gold:3px; --box-radius:6px; --box-pad:28px 26px;
 }
-@media (max-width:640px){:root{--box-title-size:20px}}
+@media (max-width:640px){:root{--box-pad:22px 20px}}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Inter Variable',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}

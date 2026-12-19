@@ -11,7 +11,7 @@ const items = (await getCollection('seiten')).filter((e) => e.data.kind === 'rat
     <header class="page-head"><p class="eyebrow">{r.eyebrow}</p><h1>{r.h1}</h1>
       <p class="lead">{r.lead}</p></header>
     <div class="related-grid" style="padding-bottom:70px">
-      {items.map((x) => <a class="card" href={`/${x.id}/`} style="text-decoration:none;color:inherit"><h2 class="q">{x.data.h1}</h2><p>{x.data.description}</p><span class="more" style="display:inline-block;margin-top:12px;font-size:15px;color:var(--accent-dark)">{r.lesen}</span></a>)}
+      {items.map((x) => <a class="card" href={`/${x.id}/`}><h2 class="q">{x.data.h1}</h2><p>{x.data.description}</p><span class="more">{r.lesen}</span></a>)}
     </div>
   </div>
 </Base>
