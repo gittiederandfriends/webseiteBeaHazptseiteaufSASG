@@ -297,6 +297,7 @@ header.v5-header { border-color: var(--rule); }
   font: 500 var(--box-title-size)/var(--box-title-lh) "Fraunces Variable", Georgia, serif;
   letter-spacing: -.01em;
   margin: 0 0 10px;
+  color: var(--accent-dark);
 }
 .card p { font-size: 16px; color: var(--ink-soft); }
 .card .d { font-size: 15px; color: var(--ink-soft); }
