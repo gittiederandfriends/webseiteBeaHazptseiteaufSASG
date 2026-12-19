@@ -293,22 +293,17 @@ header.v5-header { border-color: var(--rule); }
 
 /* Typografie unter den Icons */
 .icon-grid h3 {
-  font: 500 24px/1.18 "Fraunces Variable", Georgia, serif;
+  font: 500 var(--box-title-size)/1.25 "Fraunces Variable", Georgia, serif;
   letter-spacing: -.01em;
   margin-bottom: 8px;
 }
 .icon-grid p { color: var(--ink-soft); font-size: 16px; max-width: 30ch; margin-inline: auto; }
-@media (max-width: 640px) {
-  .icon-grid h3 { font-size: 20px; }
-}
 
-/* Typografie der Infoboxen */
+/* Typografie der Infoboxen: gleiche Titelgröße wie die Icon-Kacheln (--box-title-size) */
 .card :is(.q, .t, h3) {
-  font: 500 22px/1.25 "Fraunces Variable", Georgia, serif;
+  font: 500 var(--box-title-size)/1.25 "Fraunces Variable", Georgia, serif;
   letter-spacing: -.01em;
   margin: 0 0 10px;
 }
-.card .t { font-size: 20px; margin-bottom: 6px; }
-.resilience-formats .card h3 { font-size: 21px; line-height: 1.18; }
 .card p { font-size: 16px; color: var(--ink-soft); }
 .card .d { font-size: 15px; color: var(--ink-soft); }
