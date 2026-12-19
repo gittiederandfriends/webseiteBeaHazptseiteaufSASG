@@ -20,7 +20,7 @@ import t from '../data/texte.json';
             <a class="btn btn-ghost" href="#angebot">{t.startHeroButton2}</a>
           </div>
         </div>
-        <img class="hero-img" src="/img/bea-freigestellt.png" alt={t.startPersonBildAlt} fetchpriority="high" />
+        <img class="hero-img" src="/img/bea-freigestellt.webp" alt={t.startPersonBildAlt} width="443" height="488" fetchpriority="high" />
       </div>
       <ul class="trust">
         {s.trust.map(([heading, detail]) => <li><b>{heading}</b><span>{detail}</span></li>)}
@@ -34,7 +34,7 @@ import t from '../data/texte.json';
       <div class="grid3 icon-grid">
         {nav.angebote.map((offer) => (
           <a class="offer-link" href={offer.url}>
-            <span class="icon-circle"><img src={`/img/leistungen/${offer.icon}.svg`} alt="" width="96" height="96" /></span>
+            <span class="icon-circle"><img src={`/img/leistungen/${offer.icon}.svg`} alt="" width="96" height="96" loading="lazy" /></span>
             <h3>{offer.title}</h3>
             <p>{offer.text}</p>
           </a>

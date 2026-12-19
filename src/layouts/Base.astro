@@ -27,16 +27,30 @@ const org = {
   url: base + '/',
   telephone: site.phoneLink,
   email: site.email,
-  founder: { '@type': 'Person', name: site.owner, jobTitle: site.jobTitle },
+  founder: { '@type': 'Person', name: site.owner, jobTitle: site.jobTitle, url: base + '/ueber-bea/' },
   address: { '@type': 'PostalAddress', addressLocality: site.locality, addressRegion: 'Bayern', addressCountry: 'DE' },
   areaServed: site.areaServed,
   description: site.orgDescription,
+  knowsAbout: site.knowsAbout,
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Angebote',
+    itemListElement: nav.angebote.map((a) => ({
+      '@type': 'Offer',
+      itemOffered: { '@type': 'Service', name: a.title, description: a.text, url: base + a.url },
+    })),
+  },
 };
+// WebSite-Auszeichnung (Seitenname in Google), nur auf der Startseite.
+const websiteLd = path === '/' ? {
+  '@context': 'https://schema.org', '@type': 'WebSite', '@id': base + '/#website',
+  name: site.name, url: base + '/', inLanguage: 'de', publisher: { '@id': base + '/#organisation' },
+} : null;
 const crumbLd = crumbs.length ? {
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: base + c.url })),
 } : null;
-const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
+const all = [org, ...(websiteLd ? [websiteLd] : []), ...(crumbLd ? [crumbLd] : []), ...schema];
 ---
 <!doctype html>
 <html lang="de">
@@ -46,7 +60,7 @@ const all = [org, ...(crumbLd ? [crumbLd] : []), ...schema];
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  {noindex && <meta name="robots" content="noindex, nofollow" />}
+  {noindex ? <meta name="robots" content="noindex, nofollow" /> : <meta name="robots" content="max-image-preview:large" />}
   <meta property="og:locale" content="de_DE" />
   <meta property="og:type" content={ogType} />
   <meta property="og:title" content={title} />
