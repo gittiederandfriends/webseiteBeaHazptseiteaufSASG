@@ -6,12 +6,22 @@ import ProcessSteps from '../components/ProcessSteps.astro';
 import Referenzen from '../components/Referenzen.astro';
 import site from '../data/site.json';
 import t from '../data/texte.json';
+import { gitAenderungsdatumLeser } from '../../scripts/git-aenderungsdatum.mjs';
 
 export async function getStaticPaths() {
   const all = await getCollection('seiten');
-  return all.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+  const letztesAenderungsdatum = gitAenderungsdatumLeser(process.cwd());
+  return all.map((entry) => ({
+    params: { slug: entry.id },
+    props: {
+      entry,
+      dateModified: ['hub', 'angebot'].includes(entry.data.kind) && entry.filePath
+        ? letztesAenderungsdatum(entry.filePath)
+        : null,
+    },
+  }));
 }
-const { entry } = Astro.props;
+const { entry, dateModified } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
 const all = await getCollection('seiten');
@@ -34,6 +44,19 @@ if (d.kind === 'ratgeber') schema.push({ '@context': 'https://schema.org', '@typ
   author: { '@type': 'Person', name: site.owner, url: base + '/ueber-bea/' }, publisher: { '@id': base + '/#organisation' } });
 if (['hub', 'angebot'].includes(d.kind)) schema.push({ '@context': 'https://schema.org', '@type': 'Service', name: d.h1, description: d.description,
   provider: { '@id': base + '/#organisation' }, areaServed: site.areaServed, url: base + path });
+if (dateModified) schema.push({
+  '@context': 'https://schema.org', '@type': 'WebPage', url: base + path,
+  name: d.h1, inLanguage: 'de', dateModified,
+});
+if (entry.id === 'ueber-bea') schema.push({
+  '@context': 'https://schema.org', '@type': 'ProfilePage', url: base + path,
+  name: d.h1, inLanguage: 'de',
+  mainEntity: {
+    '@type': 'Person', name: site.owner, jobTitle: site.jobTitle, url: base + path,
+    description: d.description,
+    ...(d.portrait && { image: base + d.portrait.src }),
+  },
+});
 const cta = d.cta ?? t.ctaDefault;
 // Einleitung: HTML wird maskiert, nur Links der Form [Text](https://… oder /seite/) werden zu <a>.
 const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

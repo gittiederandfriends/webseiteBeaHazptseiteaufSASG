@@ -1,6 +1,6 @@
 import { readFile, writeFile, rm } from 'node:fs/promises';
-import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { gitAenderungsdatumLeser } from './git-aenderungsdatum.mjs';
 
 // @astrojs/sitemap erzeugt immer einen Index (sitemap-index.xml), der nur auf sitemap-0.xml verweist.
 // Hier wird daraus eine einzige Sitemap: sitemap-index.xml enthält die Seiten direkt,
@@ -17,9 +17,7 @@ if (urls.length === 0) {
   process.exit(1);
 }
 
-const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
-let historieVollstaendig = false;
-try { historieVollstaendig = git('rev-parse', '--is-shallow-repository') === 'false'; } catch { /* kein Git */ }
+const letztesAenderungsdatum = gitAenderungsdatumLeser(root);
 
 // Quelldateien je Seite (Pfad der URL -> Dateien)
 const quellen = (pfad) => {
@@ -28,17 +26,9 @@ const quellen = (pfad) => {
   if (pfad === '/ratgeber/') return ['src/pages/ratgeber/index.astro'];
   return [`src/content/seiten${pfad.replace(/\/$/, '')}.md`];
 };
-const lastmod = (pfad) => {
-  if (!historieVollstaendig) return null;
-  try {
-    const datum = git('log', '-1', '--format=%cs', '--', ...quellen(pfad));
-    return /^\d{4}-\d{2}-\d{2}$/.test(datum) ? datum : null;
-  } catch { return null; }
-};
-
 let mitDatum = 0;
 const eintraege = urls.map((u) => {
-  const d = lastmod(new URL(u).pathname);
+  const d = letztesAenderungsdatum(...quellen(new URL(u).pathname));
   if (d) mitDatum++;
   return `  <url><loc>${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`;
 });
