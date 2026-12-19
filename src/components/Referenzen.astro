@@ -39,7 +39,7 @@ const { cases = [], quotes = [] } = Astro.props;
 </section>
 <style>
   .refs { margin: 8px 0 48px; }
-  h2 { margin-bottom: 18px; scroll-margin-top: 110px; }
+  h2 { margin-bottom: 18px; scroll-margin-top: var(--anchor-offset); }
   .ref-cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
   .ref-case h3 { margin: 0 0 4px; font-size: var(--box-title-size); line-height: var(--box-title-lh); }
   .ref-meta { color: var(--ink-soft); font-size: 15px; margin-bottom: 14px; }
