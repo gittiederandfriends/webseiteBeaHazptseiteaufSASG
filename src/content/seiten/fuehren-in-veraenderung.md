@@ -12,7 +12,7 @@ faq:
   - q: "Können Sie Workshops und Strategietage moderieren?"
     a: "Ja. Ich moderiere Klausuren, Strategieworkshops und Großgruppen-Veranstaltungen, zum Beispiel Mitarbeiterversammlungen bei Veränderungen. Ich habe viel Erfahrung darin und bin zusätzlich in Moderation und Facilitation zertifiziert."
   - q: "Was kostet eine Begleitung?"
-    a: "Das hängt von Umfang und Dauer ab. Nach einem kostenfreien Erstgespräch erhalten Sie ein klares Angebot. Für den Einstieg gibt es den Integrations-Check mit Festpreis."
+    a: "Das hängt von Umfang und Dauer ab. Nach einem kostenfreien Erstgespräch erhalten Sie ein klares Angebot. Für den Einstieg gibt es den Change-Check mit Festpreis, nach einer Übernahme oder Nachfolge den Integrations-Check."
   - q: "Wie vermeiden wir, dass Veränderung nur Druck erzeugt?"
     a: "Indem wir zuerst klären, was schon trägt, Entscheidungswege sichtbar machen und Rückmeldungen früh einholen. Das Ziel ist Mitgestaltung statt Anordnung."
 sources:
@@ -39,17 +39,24 @@ Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues 
 
 ## Wie eine Begleitung aussehen kann
 
-Jede Lage ist anders. Typische Bausteine sind:
+Kein Change-Projekt gleicht dem anderen. Eine ERP-Einführung braucht etwas anderes als eine neue Abteilungsstruktur, ein Betrieb mit 40 Leuten etwas anderes als einer mit 400. Deshalb stelle ich die Begleitung aus Bausteinen zusammen. Damit Sie trotzdem wissen, womit Sie rechnen können, gibt es drei typische Formen der Zusammenarbeit.
 
-| Baustein | Was passiert | Dauer |
-|---|---|---|
-| Auftragsklärung | Ziel, Beteiligte, Rahmen, Stolpersteine | ein Gespräch, kostenfrei |
-| Bestandsaufnahme | Vertrauliche Gespräche, Blick auf Rollen und Abläufe | etwa ein bis zwei Tage |
-| Workshop mit dem Führungsteam | Gemeinsames Bild, Entscheidungswege, nächste Schritte | ein bis zwei Tage |
-| Change-Teilprojekt leiten | Kommunikations-, Beteiligungs- und Schulungsplanung, abgestimmt mit der Projektleitung und ihren Meilensteinen | über die Projektlaufzeit bis nach dem Go-live |
-| Teamworkshops | Rollen klären, Zusammenarbeit vereinbaren | ein bis zwei Tage |
-| Begleitung der Führungskräfte | Einzel-Coaching oder Kollegiale Beratung | nach Bedarf |
-| Überprüfung | Läuft es im Alltag? Was braucht Nachsteuerung? | nach Bedarf (ca. 90 Tage) |
+| Form | Passt, wenn … | Was Sie bekommen | Umfang |
+|---|---|---|---|
+| **Change-Check** | das Vorhaben steht, aber unklar ist, wen es wie trifft | Auftragsklärung, vertrauliche Gespräche, Lagebild mit Betroffenheitsanalyse, Fahrplan mit den nächsten Schritten | etwa drei Tage, Festpreis |
+| **Sparring und Begleitung** | Geschäftsführung oder Projektleitung den Wandel selbst steuern und einen erfahrenen Gegenpart wollen | regelmäßiges Sparring, Coaching der Führungskräfte, einzelne Workshops nach Bedarf | Tagekontingent über einige Monate |
+| **Change-Teilprojekt leiten** | ein größeres Projekt läuft und intern niemand Zeit für die Menschenseite hat | Ich verantworte Kommunikation, Beteiligung, Schulungsplanung und Begleitung der Betroffenen, abgestimmt mit der Projektleitung | über die Projektlaufzeit bis nach dem Go-live |
+
+### Bausteine, aus denen wir kombinieren
+
+Jede Form lässt sich ergänzen, viele Bausteine gibt es auch einzeln.
+
+| Phase | Bausteine |
+|---|---|
+| **Klären** | Auftragsklärung (kostenfrei), Gespräche mit Betroffenen, Betroffenheits- und Stakeholderanalyse |
+| **Ausrichten** | Workshop mit dem Führungsteam: Zielbild, Change-Story (warum, was ändert sich, was bleibt), Rollen und Entscheidungswege |
+| **Umsetzen** | Kommunikations- und Beteiligungsplan, Mitarbeiterversammlungen und Dialogformate moderieren, Teamworkshops, Schulungen mit der Fachseite planen, Coaching der Führungskräfte, Konfliktklärung |
+| **Verankern** | Stimmungsbild und Nachsteuerung nach etwa 90 Tagen, Rückblick mit dem Führungsteam, Verantwortung an die Führungskräfte übergeben |
 
 ## Was dabei hilft: Stärken statt Druck
 
