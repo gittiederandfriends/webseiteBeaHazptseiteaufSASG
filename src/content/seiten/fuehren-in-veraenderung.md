@@ -12,7 +12,7 @@ faq:
   - q: "Können Sie Workshops und Strategietage moderieren?"
     a: "Ja. Ich moderiere Klausuren, Strategieworkshops und Großgruppen-Veranstaltungen, zum Beispiel Mitarbeiterversammlungen bei Veränderungen. Ich habe viel Erfahrung darin und bin zusätzlich in Moderation und Facilitation zertifiziert."
   - q: "Was kostet eine Begleitung?"
-    a: "Das hängt von Umfang und Dauer ab. Nach einem kostenfreien Erstgespräch erhalten Sie ein klares Angebot. Für den Einstieg gibt es den Change-Check mit Festpreis, nach einer Übernahme oder Nachfolge den Integrations-Check."
+    a: "Das hängt von der Form der Zusammenarbeit und der Dauer ab. Nach einem kostenfreien Erstgespräch erhalten Sie ein klares Angebot. Für den Einstieg gibt es den Change-Check mit Festpreis."
   - q: "Wie vermeiden wir, dass Veränderung nur Druck erzeugt?"
     a: "Indem wir zuerst klären, was schon trägt, Entscheidungswege sichtbar machen und Rückmeldungen früh einholen. Das Ziel ist Mitgestaltung statt Anordnung."
 sources:
@@ -64,4 +64,4 @@ Viele Veränderungsprojekte beginnen mit der Suche nach Widerständen. Ich begin
 
 ## So starten wir
 
-Sprechen wir kostenfrei über Ihre Lage. Wenn eine Übernahme oder ein Führungswechsel der Auslöser ist, ist der [Integrations-Check](/integrations-check/) ein guter erster Schritt.
+Am Anfang steht ein kostenfreies Gespräch: Worum geht es, wer ist betroffen, was ist schon entschieden? Danach wissen wir beide, was passt: der Change-Check als Einstieg, Sparring für Sie und Ihre Projektleitung oder die Leitung des Change-Teilprojekts.
