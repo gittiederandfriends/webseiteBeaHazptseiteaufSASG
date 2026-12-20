@@ -6,7 +6,7 @@ kind: recht
 noindex: true
 ---
 
-Stand: 18. Dezember 2026
+Stand: 20. Dezember 2026
 
 Der Schutz Ihrer persönlichen Daten ist uns wichtig. Diese Erklärung zeigt, welche Daten beim Besuch dieser Website und bei der Kontaktaufnahme verarbeitet werden. Rechtsgrundlage ist die Datenschutz-Grundverordnung (DSGVO) und das Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG).
 
@@ -49,13 +49,15 @@ Schriftarten und Bilder werden von dieser Website selbst ausgeliefert. Es werden
 
 ## Kontaktaufnahme
 
-Wenn Sie uns anrufen, schreiben oder eine Nachricht über Signal senden, verarbeiten wir Ihre Angaben (zum Beispiel Name, Telefonnummer, E-Mail-Adresse, Inhalt der Nachricht), um Ihre Anfrage zu beantworten und gegebenenfalls ein Erstgespräch zu vereinbaren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit es um einen Vertrag oder vorvertragliche Maßnahmen geht, sonst Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung Ihrer Anfrage). Auf dieser Website gibt es kein Kontaktformular.
+Wenn Sie uns anrufen, schreiben, das Anfrageformular nutzen oder eine Nachricht über Signal senden, verarbeiten wir Ihre Angaben (zum Beispiel Name, Telefonnummer, E-Mail-Adresse, Inhalt der Nachricht), um Ihre Anfrage zu beantworten und gegebenenfalls ein Erstgespräch zu vereinbaren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit es um einen Vertrag oder vorvertragliche Maßnahmen geht, sonst Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung Ihrer Anfrage).
 
 Wir löschen Ihre Angaben, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten bestehen. Bei einer Zusammenarbeit gelten die Aufbewahrungsfristen nach Handels- und Steuerrecht (in der Regel sechs bis zehn Jahre für Geschäftsbriefe und Rechnungen).
 
 **E-Mail:** Eine unverschlüsselte E-Mail kann auf dem Übertragungsweg von Dritten mitgelesen werden. Bitte senden Sie vertrauliche Inhalte deshalb lieber telefonisch oder über Signal.
 
 **Signal:** Nachrichten über den Messenger Signal (Signal Messenger, LLC, USA) sind Ende-zu-Ende-verschlüsselt. Wir sehen Ihre Telefonnummer und den Namen, den Sie in Signal angegeben haben. Beim Klick auf den Signal-Link auf der Kontaktseite wird die Adresse signal.me aufgerufen, die Signal betreibt. Erst dann werden Daten an Signal übertragen. Dort gelten die Datenschutzhinweise von Signal.
+
+**Anfrageformular:** Wenn Sie das Anfrageformular auf der Kontaktseite absenden, schickt unser Webserver Ihre Angaben (gewähltes Angebot, Name, Firma, E-Mail-Adresse, Telefonnummer und Nachricht) als E-Mail an uns. Pflichtangaben sind nur Name und E-Mail-Adresse. Die Angaben werden auf der Website nicht gespeichert und nicht an Dritte weitergegeben. Es gelten dieselben Rechtsgrundlagen und Löschfristen wie oben. Die Seite merkt sich dafür nichts in Ihrem Browser, es werden keine Cookies gesetzt.
 
 **Telefon:** Wir führen keine Anrufaufzeichnung durch.
 

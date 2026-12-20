@@ -4,6 +4,9 @@ import Base from '../layouts/Base.astro';
 import PhoneIcon from '../components/PhoneIcon.astro';
 import ProcessSteps from '../components/ProcessSteps.astro';
 import Referenzen from '../components/Referenzen.astro';
+import Produkt from '../components/Produkt.astro';
+import Anfrageformular from '../components/Anfrageformular.astro';
+import produktDaten from '../data/produkte.json';
 import site from '../data/site.json';
 import t from '../data/texte.json';
 import { gitAenderungsdatumLeser } from '../../scripts/git-aenderungsdatum.mjs';
@@ -58,6 +61,10 @@ if (entry.id === 'ueber-bea') schema.push({
   },
 });
 const cta = d.cta ?? t.ctaDefault;
+// Einstiegsprodukt: Kasten auf der Angebotsseite, Abschluss-Button führt zum Formular mit vorausgewähltem Produkt.
+const produkt = produktDaten.produkte.find((p) => p.seite === entry.id);
+const ctaProdukt = produkt ?? produktDaten.produkte.find((p) => p.detailSeite === entry.id);
+const ctaUrl = ctaProdukt ? `/kontakt/?produkt=${ctaProdukt.id}#anfrage` : site.bookingUrl;
 // Einleitung: HTML wird maskiert, nur Links der Form [Text](https://… oder /seite/) werden zu <a>.
 const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const leadHtml = d.lead
@@ -75,6 +82,7 @@ const leadHtml = d.lead
       {d.lead && <p class="lead" set:html={leadHtml} />}
       {d.kind === 'ratgeber' && <p class="meta">{t.ratgeberMeta.replace('{datum}', d.updated.split('-').reverse().join('.')).replace('{minuten}', String(minutes))}</p>}
     </header>
+    {entry.id === 'kontakt' && <Anfrageformular />}
     <article class="prose"><Content />
       {d.sources.length > 0 && (
         <aside class="sources"><h2>{t.seiteQuellen}</h2>
@@ -82,6 +90,7 @@ const leadHtml = d.lead
         </aside>
       )}
     </article>
+    {produkt && <Produkt produkt={produkt} />}
     {d.process && <ProcessSteps {...d.process} />}
     {(d.cases.length > 0 || d.quotes.length > 0) && <Referenzen cases={d.cases} quotes={d.quotes} />}
     {d.faq.length > 0 && (
@@ -100,7 +109,7 @@ const leadHtml = d.lead
       <p class="section-eyebrow">{t.ctaEyebrow}</p>
       <h2 class="section-title">{cta.title}</h2>
       <p class="section-lead">{cta.text}</p>
-      <div class="actions"><a class="btn" href={site.bookingUrl}>{cta.button}</a><a class="btn btn-ghost" href={`tel:${site.phoneLink}`}><PhoneIcon /> {site.phone}</a></div>
+      <div class="actions"><a class="btn" href={ctaUrl}>{cta.button}</a><a class="btn btn-ghost" href={`tel:${site.phoneLink}`}><PhoneIcon /> {site.phone}</a></div>
     </div></section>
   )}
 </Base>
