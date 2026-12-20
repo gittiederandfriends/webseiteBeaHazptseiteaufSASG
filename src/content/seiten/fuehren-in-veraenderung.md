@@ -29,6 +29,7 @@ Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues 
 ## Wofür Sie mich holen können
 
 - **Teams durch Veränderung führen:** Orientierung geben, Gerüchte entschärfen, Unsicherheit ansprechen, ohne Zusagen zu machen, die niemand halten kann. Mehr dazu im Ratgeber [Change-Kommunikation](/ratgeber/change-kommunikation/).
+- **Change-Teilprojekt leiten:** Ich plane und steuere Kommunikation, Beteiligung, Schulung und Begleitung der Betroffenen, abgestimmt mit der technischen oder fachlichen Projektleitung.
 - **Rollenklärung im eigenen Bereich:** Wer macht künftig was, mit welcher Befugnis? Rollen-Steckbriefe und Entscheidungsmatrix schaffen Klarheit, auch ohne Übernahme.
 - **Gespräche, die motivieren:** Feedback- und Leistungsgespräche, die auf Stärken aufbauen und trotzdem ehrlich sind. Siehe [stärkenorientiert führen](/ratgeber/staerkenorientiert-fuehren/).
 - **Psychologische Sicherheit im Team:** Ein Klima, in dem Fehler und Bedenken früh genannt werden. Siehe [psychologische Sicherheit](/ratgeber/psychologische-sicherheit-im-team/).
