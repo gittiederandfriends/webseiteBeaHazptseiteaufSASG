@@ -27,11 +27,16 @@ sources:
     url: "https://doi.org/10.1177/001872674700100103"
   - text: "BDU Fachverband Change Management (2017): Change-Leitfaden für Entscheider. Bonn: BDU."
     url: "https://www.bdu.de/cm-leitfaden"
+  - text: "Hughes, M. (2011): Do 70 per cent of all organizational change initiatives really fail? Journal of Change Management 11(4), 451–464."
+    url: "https://research.brighton.ac.uk/en/publications/do-70-per-cent-of-all-organizational-change-initiatives-really-fa/"
+  - text: "McKinsey & Company (2018): Unlocking success in digital transformations. McKinsey Global Survey."
+    url: "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/unlocking-success-in-digital-transformations"
+  - text: "Prosci (2023): Best Practices in Change Management, 12. Ausgabe."
 ---
 
 ## Warum Veränderung Begleitung braucht
 
-Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues System oder die Einführung von KI verschiebt Aufgaben, Zuständigkeiten und manchmal das, was Menschen an ihrer Arbeit mögen. Führungskräfte sind dann gleich dreifach gefordert: Sie sollen Ergebnisse liefern, die Veränderung erklären und ihr Team mitnehmen. Und sie sind selbst betroffen. Die Projektleitung hat meist mit Technik, Terminen und Budget alle Hände voll zu tun. Für die Menschenseite bleibt dann wenig Zeit. Genau dort setze ich an.
+Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues System oder die Einführung von KI verschiebt Aufgaben, Zuständigkeiten und manchmal das, was Menschen an ihrer Arbeit mögen. Führungskräfte sind dann gleich dreifach gefordert: Sie sollen Ergebnisse liefern, die Veränderung erklären und ihr Team mitnehmen. Und sie sind selbst betroffen. Die Projektleitung hat meist mit Technik, Terminen und Budget alle Hände voll zu tun. Für die Menschenseite bleibt dann wenig Zeit. Genau dort entscheidet sich viel: Je nach Studie verfehlen bis zu 70 Prozent der Veränderungsvorhaben ihre Ziele. Gut begleitete Projekte sind dagegen um ein Vielfaches erfolgreicher. Ob Veränderung gelingt, hängt weniger an der Technik als daran, ob die Menschen mitgehen. Genau dort setze ich an.
 
 ## Wofür Sie mich holen können
 
