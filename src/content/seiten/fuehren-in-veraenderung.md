@@ -2,7 +2,7 @@
 title: "Change Management in Bayern | eder & friends"
 description: "Begleitung bei Umstrukturierung, Digitalisierung, KI-Einführung und neuer Führung: Rollen klären, Teams halten, Führungskräfte stärken."
 h1: "Change Management für Unternehmen"
-lead: "Umstrukturierung, neue Abläufe, Digitalisierung oder KI: Wenn sich Aufgaben verschieben, brauchen Teams Orientierung und Führungskräfte einen Rahmen. Ich begleite Führungsteams dabei, Veränderung zu gestalten, statt sie nur zu verwalten."
+lead: "Umstrukturierung, neue Abläufe, Digitalisierung oder KI: Wenn sich Aufgaben verschieben, brauchen Teams Orientierung und Führungskräfte einen Rahmen. Ich begleite Geschäftsführung, Projektleitung und Führungskräfte dabei, Veränderung zu gestalten, statt sie nur zu verwalten. Je nach Lage mit einem Check zum Einstieg, als Sparring im Hintergrund oder als Leitung des Change-Teilprojekts."
 claim: "Veränderung verständlich machen und gemeinsam umsetzen."
 kind: hub
 related: ["change-management-digitalisierungsprojekte", "fuehrungskraefte-begleiten", "ratgeber/change-kommunikation", "ratgeber/psychologische-sicherheit-im-team", "ratgeber/staerkenorientiert-fuehren"]
@@ -29,9 +29,9 @@ sources:
     url: "https://www.bdu.de/cm-leitfaden"
 ---
 
-## Wenn sich Aufgaben verschieben
+## Warum Veränderung Begleitung braucht
 
-Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues System oder die Einführung von KI verschiebt Aufgaben, Zuständigkeiten und manchmal das, was Menschen an ihrer Arbeit mögen. Führungskräfte sind dann gleich dreifach gefordert: Sie sollen das Ergebnis liefern, die Veränderung erklären und ihr Team beruhigen. Und sie sind selbst betroffen.
+Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues System oder die Einführung von KI verschiebt Aufgaben, Zuständigkeiten und manchmal das, was Menschen an ihrer Arbeit mögen. Führungskräfte sind dann gleich dreifach gefordert: Sie sollen Ergebnisse liefern, die Veränderung erklären und ihr Team mitnehmen. Und sie sind selbst betroffen. Die Projektleitung hat meist mit Technik, Terminen und Budget alle Hände voll zu tun. Für die Menschenseite bleibt dann wenig Zeit. Genau dort setze ich an.
 
 ## Wofür Sie mich holen können
 
