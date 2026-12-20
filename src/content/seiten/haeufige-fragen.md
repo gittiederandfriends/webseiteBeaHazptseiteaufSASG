@@ -14,7 +14,7 @@ faq:
   - q: "Wie läuft der Einstieg ab?"
     a: "Mit einem kostenfreien Erstgespräch. Sie schildern Ihre Lage, ich sage ehrlich, ob und wie ich helfen kann. Danach erhalten Sie ein klares Angebot. Wer klein beginnen möchte, startet mit dem Integrations-Check."
   - q: "Was ist der Integrations-Check?"
-    a: "Ein Tag vertrauliche Einzelgespräche bei Ihnen vor Ort, danach eine Landkarte zu Rollen, Aufgaben, Befugnissen, Führung und Stärken sowie drei nächste Schritte. Festpreis, Ergebnis in etwa drei Wochen."
+    a: "Ein Tag vertrauliche Einzelgespräche bei Ihnen vor Ort, danach ein Lagebild zu Rollen, Aufgaben, Befugnissen, Führung und Stärken sowie drei nächste Schritte. Festpreis, Ergebnis in etwa drei Wochen."
   - q: "Wie groß müssen die Unternehmen sein?"
     a: "Ich arbeite mit Familienbetrieben, Mittelstand und Konzernbereichen. Entscheidend ist nicht die Größe, sondern dass Sie die Veränderung bewusst gestalten wollen."
   - q: "Was kostet eine Beratung?"
