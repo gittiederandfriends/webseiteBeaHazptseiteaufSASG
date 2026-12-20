@@ -36,7 +36,7 @@ sources:
 
 ## Warum Veränderung Begleitung braucht
 
-Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues System oder die Einführung von KI verschiebt Aufgaben, Zuständigkeiten und manchmal das, was Menschen an ihrer Arbeit mögen. Führungskräfte sind dann gleich dreifach gefordert: Sie sollen Ergebnisse liefern, die Veränderung erklären und ihr Team mitnehmen. Und sie sind selbst betroffen. Die Projektleitung hat meist mit Technik, Terminen und Budget alle Hände voll zu tun. Für die Menschenseite bleibt dann wenig Zeit. Genau dort entscheidet sich viel: Je nach Studie verfehlen bis zu 70 Prozent der Veränderungsvorhaben ihre Ziele. Gut begleitete Projekte sind dagegen um ein Vielfaches erfolgreicher. Ob Veränderung gelingt, hängt weniger an der Technik als daran, ob die Menschen mitgehen. Genau dort setze ich an.
+Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues System oder die Einführung von KI verschiebt Aufgaben, Zuständigkeiten und manchmal das, was Menschen an ihrer Arbeit mögen. Führungskräfte sind dann gleich dreifach gefordert: Sie sollen Ergebnisse liefern, die Veränderung erklären und ihr Team mitnehmen. Und sie sind selbst betroffen. Die Projektleitung hat meist mit Technik, Terminen und Budget alle Hände voll zu tun. Für die Menschenseite bleibt dann wenig Zeit. Das hat Folgen: Je nach Studie verfehlen bis zu 70 Prozent der Veränderungsvorhaben ihre Ziele. Selten liegt es an der Technik, meist daran, dass die Belegschaft nicht mitgeht. Unternehmen investieren viel Geld in neue Systeme und Strukturen. Gutes Change Management kostet nur einen Bruchteil davon und entscheidet doch, ob sich die Investition auszahlt. Hier setze ich an.
 
 ## Wofür Sie mich holen können
 
