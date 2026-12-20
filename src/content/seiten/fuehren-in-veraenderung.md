@@ -2,7 +2,7 @@
 title: "Change Management in Bayern | eder & friends"
 description: "Begleitung bei Umstrukturierung, Digitalisierung, KI-Einführung und neuer Führung: Rollen klären, Teams halten, Führungskräfte stärken."
 h1: "Change Management für Unternehmen"
-lead: "Umstrukturierung, neue Abläufe, Digitalisierung oder KI: Wenn sich Aufgaben verschieben, brauchen Teams Orientierung und Führungskräfte einen Rahmen. Ich begleite Geschäftsführung, Projektleitung und Führungskräfte dabei, Veränderung zu gestalten, statt sie nur zu verwalten. Je nach Lage mit einem Check zum Einstieg, als Sparring im Hintergrund oder als Leitung des Change-Teilprojekts."
+lead: "Neue Software, neue Strukturen, KI: Die Investition ist schnell beschlossen. Ob sie wirkt, entscheidet sich im Alltag, also daran, ob Mitarbeitende verstehen, warum sich etwas ändert, und bereit sind, neu zu arbeiten. Doch Projektleitung und Führungskräfte sind mit Technik, Terminen und Tagesgeschäft ausgelastet. Für Kommunikation, Beteiligung und den Umgang mit Widerständen bleibt kaum Zeit, und als Beteiligte fehlt ihnen oft der Abstand. Als externe Change-Begleiterin bringe ich beides mit: den neutralen Blick von außen und die Erfahrung aus vielen Veränderungsprozessen. Ich sorge dafür, dass Ihr Vorhaben nicht nur eingeführt wird, sondern auch ankommt. Je nach Lage mit einem Check zum Einstieg, als Sparring für Geschäftsführung und Projektleitung oder als Leitung des Change-Teilprojekts."
 claim: "Veränderung verständlich machen und gemeinsam umsetzen."
 kind: hub
 related: ["change-management-digitalisierungsprojekte", "fuehrungskraefte-begleiten", "ratgeber/change-kommunikation", "ratgeber/psychologische-sicherheit-im-team", "ratgeber/staerkenorientiert-fuehren"]
