@@ -14,9 +14,9 @@ cta:
 
 <h2 id="termin">So erreichen Sie mich</h2>
 
-- **Telefon:** [0174 9426507](tel:+491749426507)
-- **E-Mail:** [bea.eder@ederandfriends.com](mailto:bea.eder@ederandfriends.com?subject=Erstgespr%C3%A4ch)
-- **Signal:** [<img class="signal-icon" src="/img/signal.svg" alt="" width="20" height="20">Nachricht per Signal schreiben](https://signal.me/#p/+491749426507). Ende-zu-Ende-verschlüsselt, wenn Sie lieber schreiben als telefonieren.
+- <svg class="kontakt-icon" role="img" aria-label="Telefon" viewBox="0 0 24 24"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2-2-5Z"/></svg>[0174 9426507](tel:+491749426507)
+- <svg class="kontakt-icon" role="img" aria-label="E-Mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>[bea.eder@ederandfriends.com](mailto:bea.eder@ederandfriends.com?subject=Erstgespr%C3%A4ch)
+- [<img class="signal-icon" src="/img/signal.svg" alt="" width="20" height="20">Nachricht per Signal schreiben](https://signal.me/#p/+491749426507). Ende-zu-Ende-verschlüsselt, wenn Sie lieber schreiben als telefonieren.
 ## Termin vereinbaren
 
 Rufen Sie mich an oder schreiben Sie mir eine E-Mail oder eine Signal-Nachricht, wenn Sie ein vertrauliches Erstgespräch vereinbaren möchten. Ob es um Unternehmensnachfolge, die Integration nach einer Übernahme oder Veränderungen im Führungsteam geht: Wir besprechen Ihre aktuelle Situation und klären, welche Unterstützung sinnvoll ist. Das Erstgespräch ist kostenfrei und findet telefonisch oder bei Ihnen vor Ort statt.
