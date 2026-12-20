@@ -36,6 +36,7 @@ header.top{padding:16px 0;position:sticky;top:0;background:var(--bg);backdrop-fi
 .prose p,.prose li{color:var(--ink)}
 .prose ul,.prose ol{padding-left:1.3em}.prose li+li{margin-top:.4em}
 .prose strong{font-weight:600;color:var(--ink)}
+.prose #termin+ul{list-style:none;padding-left:0}
 .prose .kontakt-icon{display:inline-block;width:1.3em;height:1.3em;margin:0 .35em 0 0;vertical-align:-.3em;fill:none;stroke:var(--accent,currentColor);stroke-width:1.7;stroke-linejoin:round}
 .prose .signal-icon{display:inline-block;width:1.3em;height:1.3em;margin:0 .35em 0 0;vertical-align:-.3em;border-radius:22%}
 .prose blockquote p{color:var(--ink)}
