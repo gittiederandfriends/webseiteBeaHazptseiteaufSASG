@@ -1,6 +1,6 @@
 ---
 title: "Integrations-Check nach Übernahme | eder & friends"
-description: "Ein Tag vertrauliche Gespräche, danach Landkarte und drei nächste Schritte: der Festpreis-Check für Rollen und Zusammenarbeit nach Übernahme oder Nachfolge."
+description: "Ein Tag vertrauliche Gespräche, danach ein Lagebild und drei nächste Schritte: der Festpreis-Check für Rollen und Zusammenarbeit nach Übernahme oder Nachfolge."
 h1: "Integrations-Check nach Übernahme und Nachfolge"
 eyebrow: "Der einfache Einstieg"
 lead: "In drei Wochen wissen Sie, wo es nach der Übernahme bei Rollen, Aufgaben und Zuständigkeiten hakt – und welche drei Schritte jetzt am meisten bringen. Zum Festpreis, ohne dass Sie gleich ein großes Projekt beauftragen müssen."
@@ -39,14 +39,16 @@ faq:
 
 ## Was Sie bekommen
 
-- **Die Integrations-Landkarte** als Ampel in fünf Feldern:
-  1. Rollen und Entscheidungswege – wer entscheidet was?
-  2. Aufgaben an den Schnittstellen zwischen den früheren Firmen
-  3. Kompetenzen und Befugnisse – passt die Befugnis zur Aufgabe und zur Verantwortung?
-  4. Führung und Selbstführung – sind die Führungskräfte selbst handlungsfähig?
-  5. Stärken beider Seiten – was trägt, was sollte die neue Firma mitnehmen?
-- **Drei konkrete nächste Schritte**, sortiert nach Wirkung
-- **Einen schriftlichen Kurzbericht** (fünf bis acht Seiten) für Geschäftsführung und Führungskreis
+- **Ein Lagebild in fünf Feldern.** Für jedes Feld zeigt eine Ampel, wo es läuft (grün), wo es hakt (gelb) und wo Sie bald handeln sollten (rot):
+  1. Rollen und Entscheidungswege: Wo ist unklar, wer was entscheidet?
+  2. Aufgaben an den Schnittstellen: Wo wird doppelt gearbeitet, wo fällt etwas zwischen die Stühle?
+  3. Kompetenzen und Befugnisse: Wo passen Befugnis, Aufgabe und Verantwortung nicht zusammen?
+  4. Führung und Selbstführung: Wo brauchen Führungskräfte selbst Rückhalt, um Halt geben zu können?
+  5. Stärken beider Seiten: Was beschreiben die Gesprächspartner als tragfähig, und was sollte die neue Firma deshalb mitnehmen?
+
+  Der Check zeigt, wo sich etwas ändern sollte und warum. Neue Rollen oder Entscheidungswege entwickeln wir danach gemeinsam mit Ihren Leuten, wenn Sie das möchten.
+- **Drei konkrete nächste Schritte**, sortiert nach Wirkung, jeweils mit Ziel, Beteiligten und grobem Aufwand.
+- **Einen schriftlichen Kurzbericht** (fünf bis acht Seiten) für Geschäftsführung und Führungskreis. Er enthält das Lagebild mit einer Begründung je Feld, typische Aussagen aus den Gesprächen (ohne Namen), die Stärken beider Seiten und die drei nächsten Schritte.
 
 ## Was danach kommen kann
 

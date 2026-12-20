@@ -12,7 +12,7 @@ faq:
   - q: "Arbeiten Sie auch mit Konzernbereichen?"
     a: "Ja. Ich habe selbst in einem Konzern Integrationen nach Firmenübernahmen verantwortet und kenne die Abstimmungswege zwischen Fachbereich, Personal und Geschäftsführung."
   - q: "Kann ich zuerst nur den Ist-Zustand klären lassen?"
-    a: "Dafür gibt es den Integrations-Check: ein Tag vertrauliche Gespräche, eine Landkarte und drei nächste Schritte."
+    a: "Dafür gibt es den Integrations-Check: ein Tag vertrauliche Gespräche, ein Lagebild und drei nächste Schritte."
 ---
 
 ## Was ich in München tue
