@@ -2,7 +2,7 @@
 title: "Change Management in Bayern | eder & friends"
 description: "Begleitung bei Umstrukturierung, Digitalisierung, KI-Einführung und neuer Führung: Rollen klären, Teams halten, Führungskräfte stärken."
 h1: "Change Management für Unternehmen"
-lead: "Umstrukturierung, neue Abläufe, Digitalisierung oder KI: Wenn sich Aufgaben verschieben, brauchen Teams Orientierung und Führungskräfte einen Rahmen. Ich begleite Führungsteams dabei, Veränderung zu gestalten, statt sie nur zu verwalten."
+lead: "Umstrukturierung, neue Abläufe, Digitalisierung oder KI: Wenn sich Aufgaben verschieben, brauchen Teams Orientierung und Führungskräfte einen Rahmen. Ich begleite Geschäftsführung, Projektleitung und Führungskräfte dabei, Veränderung zu gestalten, statt sie nur zu verwalten. Je nach Lage mit einem Check zum Einstieg, als Sparring im Hintergrund oder als Leitung des Change-Teilprojekts."
 claim: "Veränderung verständlich machen und gemeinsam umsetzen."
 kind: hub
 related: ["change-management-digitalisierungsprojekte", "fuehrungskraefte-begleiten", "ratgeber/change-kommunikation", "ratgeber/psychologische-sicherheit-im-team", "ratgeber/staerkenorientiert-fuehren"]
@@ -20,11 +20,18 @@ sources:
     url: "https://doi.org/10.2307/2666999"
   - text: "Deci, E. L. & Ryan, R. M. (2000): The „What“ and „Why“ of Goal Pursuits (Selbstbestimmungstheorie). American Psychologist 55(1), 68–78."
     url: "https://doi.org/10.1037/0003-066X.55.1.68"
+  - text: "Kotter, J. P. (1995): Leading Change: Why Transformation Efforts Fail. Harvard Business Review 73(2), 59–67."
+  - text: "Doppler, K. & Lauterburg, C. (2019): Change Management. Den Unternehmenswandel gestalten. 14. Aufl., Frankfurt/New York: Campus."
+  - text: "Hiatt, J. M. (2006): ADKAR: A Model for Change in Business, Government and our Community. Loveland: Prosci."
+  - text: "Lewin, K. (1947): Frontiers in Group Dynamics. Human Relations 1(1), 5–41."
+    url: "https://doi.org/10.1177/001872674700100103"
+  - text: "BDU Fachverband Change Management (2017): Change-Leitfaden für Entscheider. Bonn: BDU."
+    url: "https://www.bdu.de/cm-leitfaden"
 ---
 
-## Wenn sich Aufgaben verschieben
+## Warum Veränderung Begleitung braucht
 
-Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues System oder die Einführung von KI verschiebt Aufgaben, Zuständigkeiten und manchmal das, was Menschen an ihrer Arbeit mögen. Führungskräfte sind dann gleich dreifach gefordert: Sie sollen das Ergebnis liefern, die Veränderung erklären und ihr Team beruhigen. Und sie sind selbst betroffen.
+Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues System oder die Einführung von KI verschiebt Aufgaben, Zuständigkeiten und manchmal das, was Menschen an ihrer Arbeit mögen. Führungskräfte sind dann gleich dreifach gefordert: Sie sollen Ergebnisse liefern, die Veränderung erklären und ihr Team mitnehmen. Und sie sind selbst betroffen. Die Projektleitung hat meist mit Technik, Terminen und Budget alle Hände voll zu tun. Für die Menschenseite bleibt dann wenig Zeit. Genau dort setze ich an.
 
 ## Wofür Sie mich holen können
 
