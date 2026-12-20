@@ -46,6 +46,7 @@ Jede Lage ist anders. Typische Bausteine sind:
 | Auftragsklärung | Ziel, Beteiligte, Rahmen, Stolpersteine | ein Gespräch, kostenfrei |
 | Bestandsaufnahme | Vertrauliche Gespräche, Blick auf Rollen und Abläufe | etwa ein bis zwei Tage |
 | Workshop mit dem Führungsteam | Gemeinsames Bild, Entscheidungswege, nächste Schritte | ein bis zwei Tage |
+| Change-Teilprojekt leiten | Kommunikations-, Beteiligungs- und Schulungsplanung, abgestimmt mit der Projektleitung und ihren Meilensteinen | über die Projektlaufzeit bis nach dem Go-live |
 | Teamworkshops | Rollen klären, Zusammenarbeit vereinbaren | ein bis zwei Tage |
 | Begleitung der Führungskräfte | Einzel-Coaching oder Kollegiale Beratung | nach Bedarf |
 | Überprüfung | Läuft es im Alltag? Was braucht Nachsteuerung? | nach Bedarf (ca. 90 Tage) |
