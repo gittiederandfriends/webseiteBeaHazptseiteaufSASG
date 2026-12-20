@@ -1,0 +1,122 @@
+{
+  "hinweis": "Einstiegsprodukte je Angebot. 'seite' = Angebotsseite, auf der der Produktkasten erscheint. 'detailSeite' (optional) = eigene Seite mit allen Details. Die 'id' steht im Link zum Anfrageformular (/kontakt/?produkt=id) und darf nicht mehr geändert werden, wenn der Link irgendwo verwendet wird.",
+  "eyebrow": "Der Einstieg zum Festpreis",
+  "umfangLabel": "Umfang",
+  "fuerWenLabel": "Für",
+  "preisLabel": "Preis",
+  "mehrLink": "Alle Details →",
+  "produkte": [
+    {
+      "id": "change-check",
+      "seite": "fuehren-in-veraenderung",
+      "name": "Change-Check",
+      "kurz": "Sie wissen, was Ihr Vorhaben verändert und wen es wie trifft, bevor die Umsetzung richtig beginnt.",
+      "inhalt": [
+        "Auftragsklärung mit Geschäftsführung und Projektleitung",
+        "sechs bis acht vertrauliche Gespräche mit Betroffenen und Führungskräften",
+        "Lagebild mit Betroffenheitsanalyse: welche Bereiche, Rollen und Abläufe sich ändern",
+        "Fahrplan mit den drei wichtigsten nächsten Schritten"
+      ],
+      "fuerWen": "Geschäftsführung und Projektleitung vor oder während einer Umstellung, etwa ERP, KI oder neue Struktur",
+      "umfang": "etwa drei Tage, verteilt auf zwei bis drei Wochen",
+      "preis": "Festpreis, den ich Ihnen im kostenfreien Vorgespräch nenne",
+      "button": "Change-Check anfragen"
+    },
+    {
+      "id": "coaching-neue-rolle",
+      "seite": "fuehrungskraefte-begleiten",
+      "name": "Coaching-Paket „Neue Rolle“",
+      "kurz": "Drei Monate vertrauliche Begleitung, damit Sie Ihre Rolle klären und Ihr Team sicher führen.",
+      "inhalt": [
+        "kostenfreies Kennenlerngespräch",
+        "fünf Coaching-Sitzungen à 90 Minuten über etwa drei Monate, vor Ort oder online",
+        "Ihr Stärkenprofil nach dem Modell der Charakterstärken (VIA)",
+        "Praxisaufgaben zwischen den Terminen und ein gemeinsamer Rückblick am Ende"
+      ],
+      "fuerWen": "neue Führungskräfte, Nachfolgerinnen und Nachfolger, Führungskräfte in der Mitte",
+      "umfang": "fünf Sitzungen in etwa drei Monaten",
+      "preis": "Paketpreis, den ich Ihnen im kostenfreien Kennenlerngespräch nenne",
+      "button": "Coaching-Paket anfragen"
+    },
+    {
+      "id": "nachfolge-standortbestimmung",
+      "seite": "unternehmensnachfolge",
+      "name": "Nachfolge-Standortbestimmung",
+      "kurz": "Übergebende und Nachfolgende sehen schwarz auf weiß, wo sie sich einig sind und was noch geklärt werden muss.",
+      "inhalt": [
+        "je ein vertrauliches Einzelgespräch mit der übergebenden und der übernehmenden Person",
+        "ein halber Tag gemeinsame Klärung",
+        "Übersicht: gemeinsame Ziele, abweichende Vorstellungen, offene Fragen für Rechts- und Steuerberatung",
+        "die ersten Schritte für Ihre Übergabe"
+      ],
+      "fuerWen": "Familienunternehmen etwa ein bis fünf Jahre vor der Übergabe",
+      "umfang": "etwa zwei Tage, verteilt auf zwei bis drei Wochen",
+      "preis": "Festpreis, den ich Ihnen im kostenfreien Vorgespräch nenne",
+      "button": "Standortbestimmung anfragen"
+    },
+    {
+      "id": "team-check",
+      "seite": "teamentwicklung",
+      "name": "Team-Check mit Workshoptag",
+      "kurz": "Ob Konflikt oder nächster Entwicklungsschritt: Ihr Team bekommt ein ehrliches Bild und vereinbart, was es ändern will.",
+      "inhalt": [
+        "kurze anonyme Befragung zur psychologischen Sicherheit im Team",
+        "Gespräche einzeln oder in kleinen Runden",
+        "ein moderierter Workshoptag mit konkreten Vereinbarungen",
+        "Nachtermin nach etwa sechs Wochen (zwei Stunden): Was trägt, wo steuern wir nach?"
+      ],
+      "fuerWen": "Teams bis etwa zwölf Personen und ihre Führungskraft",
+      "umfang": "etwa drei Tage, verteilt auf rund zwei Monate",
+      "preis": "Festpreis, den ich Ihnen im kostenfreien Vorgespräch nenne",
+      "button": "Team-Check anfragen"
+    },
+    {
+      "id": "integrations-check",
+      "seite": "uebernahme-nachfolge",
+      "detailSeite": "integrations-check",
+      "name": "Integrations-Check",
+      "kurz": "In drei Wochen wissen Sie, wo es nach der Übernahme bei Rollen, Aufgaben und Zuständigkeiten hakt, und welche drei Schritte jetzt am meisten bringen.",
+      "inhalt": [
+        "ein Tag vertrauliche Gespräche bei Ihnen vor Ort, mit beiden Seiten",
+        "Lagebild in fünf Feldern mit Ampel",
+        "drei konkrete nächste Schritte, sortiert nach Wirkung",
+        "schriftlicher Kurzbericht und Ergebnisgespräch"
+      ],
+      "fuerWen": "Geschäftsführung und Inhaber nach Übernahme, Zusammenschluss oder Nachfolge",
+      "umfang": "etwa zweieinhalb Tage in drei Wochen",
+      "preis": "Festpreis, den ich Ihnen im kostenfreien Vorgespräch nenne",
+      "button": "Integrations-Check anfragen"
+    },
+    {
+      "id": "resilienz-workshop",
+      "seite": "resilienz-im-betrieb",
+      "name": "Resilienz-Workshop fürs Team",
+      "kurz": "Ein Tag, an dem Ihr Team übt, unter Druck handlungsfähig zu bleiben, und festhält, was sich an der Arbeit ändern sollte.",
+      "inhalt": [
+        "Vorgespräch zu Anlass und Belastungen im Team",
+        "Workshoptag: Selbstwahrnehmung, Umgang mit Druck, gegenseitige Unterstützung",
+        "Teil zur Arbeitsorganisation: Welche Belastungen lassen sich ändern?",
+        "Online-Nachtermin nach etwa vier Wochen"
+      ],
+      "fuerWen": "Teams bis etwa zwölf Personen, auch mit Führungskraft",
+      "umfang": "ein Workshoptag plus Vor- und Nachtermin",
+      "preis": "Festpreis, den ich Ihnen im kostenfreien Vorgespräch nenne",
+      "button": "Resilienz-Workshop anfragen"
+    }
+  ],
+  "formular": {
+    "titel": "Anfrage senden",
+    "intro": "Schreiben Sie mir kurz, worum es geht. Ich melde mich innerhalb von zwei Werktagen und schlage Ihnen einen Termin für das kostenfreie Vorgespräch vor.",
+    "produktLabel": "Worum geht es?",
+    "produktAllgemein": "Allgemeines Erstgespräch",
+    "nameLabel": "Name",
+    "firmaLabel": "Firma (optional)",
+    "emailLabel": "E-Mail",
+    "telefonLabel": "Telefon (optional)",
+    "nachrichtLabel": "Ihre Nachricht (optional)",
+    "nachrichtPlatzhalter": "Was ist passiert, was beschäftigt Sie gerade am meisten?",
+    "datenschutz": "Ihre Angaben nutze ich nur, um Ihre Anfrage zu beantworten. Mehr dazu in der [Datenschutzerklärung](/datenschutz/#kontaktaufnahme).",
+    "button": "Anfrage senden",
+    "fehler": "Die Anfrage konnte nicht gesendet werden. Bitte prüfen Sie Ihre Angaben oder schreiben Sie mir direkt eine E-Mail."
+  }
+}
