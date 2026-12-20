@@ -4,6 +4,7 @@ interface Props {
   intro: string;
   steps: { title: string; text: string }[];
 }
+import { iconUrl } from '../lib/icon';
 const { title, intro, steps } = Astro.props;
 const icons = ['coaching', 'umbau', 'nachfolge', 'generation'];
 ---
@@ -28,7 +29,7 @@ const icons = ['coaching', 'umbau', 'nachfolge', 'generation'];
       {icons.map((icon) => (
         <div class="station">
           <span class="station-icon">
-            <img src={`/img/leistungen/${icon}.svg`} alt="" width="44" height="44" loading="lazy" />
+            <img src={iconUrl(icon)} alt="" width="44" height="44" loading="lazy" />
           </span>
         </div>
       ))}

@@ -5,6 +5,7 @@ import s from '../data/start.json';
 import site from '../data/site.json';
 import nav from '../data/navigation.json';
 import t from '../data/texte.json';
+import { iconUrl } from '../lib/icon';
 ---
 <Base title={s.title} description={s.description} path="/">
   <section class="hero v5-hero">
@@ -34,7 +35,7 @@ import t from '../data/texte.json';
       <div class="grid3 icon-grid">
         {nav.angebote.map((offer) => (
           <a class="offer-link" href={offer.url}>
-            <span class="icon-circle"><img src={`/img/leistungen/${offer.icon}.svg`} alt="" width="96" height="96" loading="lazy" /></span>
+            <span class="icon-circle"><img src={iconUrl(offer.icon)} alt="" width="96" height="96" loading="lazy" /></span>
             <h3>{offer.title}</h3>
             <p>{offer.text}</p>
           </a>
@@ -60,7 +61,7 @@ import t from '../data/texte.json';
       <div class="grid3 icon-grid center">
         {s.occasions.map((occasion) => (
           <a class="offer-link" href={occasion.url}>
-            <span class="icon-circle"><img src={`/img/leistungen/${occasion.icon}.svg`} alt="" width="96" height="96" loading="lazy" /></span>
+            <span class="icon-circle"><img src={iconUrl(occasion.icon)} alt="" width="96" height="96" loading="lazy" /></span>
             <h3>{occasion.title}</h3>
             <p>{occasion.text}</p>
           </a>
