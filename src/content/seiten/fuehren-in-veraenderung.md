@@ -20,6 +20,13 @@ sources:
     url: "https://doi.org/10.2307/2666999"
   - text: "Deci, E. L. & Ryan, R. M. (2000): The „What“ and „Why“ of Goal Pursuits (Selbstbestimmungstheorie). American Psychologist 55(1), 68–78."
     url: "https://doi.org/10.1037/0003-066X.55.1.68"
+  - text: "Kotter, J. P. (1995): Leading Change: Why Transformation Efforts Fail. Harvard Business Review 73(2), 59–67."
+  - text: "Doppler, K. & Lauterburg, C. (2019): Change Management. Den Unternehmenswandel gestalten. 14. Aufl., Frankfurt/New York: Campus."
+  - text: "Hiatt, J. M. (2006): ADKAR: A Model for Change in Business, Government and our Community. Loveland: Prosci."
+  - text: "Lewin, K. (1947): Frontiers in Group Dynamics. Human Relations 1(1), 5–41."
+    url: "https://doi.org/10.1177/001872674700100103"
+  - text: "BDU Fachverband Change Management (2017): Change-Leitfaden für Entscheider. Bonn: BDU."
+    url: "https://www.bdu.de/cm-leitfaden"
 ---
 
 ## Wenn sich Aufgaben verschieben
