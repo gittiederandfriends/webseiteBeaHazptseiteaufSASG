@@ -5,7 +5,7 @@ import s from '../data/start.json';
 import site from '../data/site.json';
 import nav from '../data/navigation.json';
 import t from '../data/texte.json';
-import { iconUrl } from '../lib/icon';
+import { bildUrl, iconUrl } from '../lib/icon';
 ---
 <Base title={s.title} description={s.description} path="/">
   <section class="hero v5-hero">
@@ -21,7 +21,7 @@ import { iconUrl } from '../lib/icon';
             <a class="btn btn-ghost" href="#angebot">{t.startHeroButton2}</a>
           </div>
         </div>
-        <img class="hero-img" src="/img/bea-freigestellt.webp" alt={t.startPersonBildAlt} width="443" height="488" fetchpriority="high" />
+        <img class="hero-img" src={bildUrl("/img/bea-freigestellt.webp")} alt={t.startPersonBildAlt} width="443" height="488" fetchpriority="high" />
       </div>
       <ul class="trust">
         {s.trust.map(([heading, detail]) => <li><b>{heading}</b><span>{detail}</span></li>)}

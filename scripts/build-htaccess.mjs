@@ -54,6 +54,7 @@ zeilen.push('    Header set Cache-Control "public, max-age=31536000, immutable"'
 zeilen.push('  </FilesMatch>');
 zeilen.push('  <FilesMatch "\\.(jpg|jpeg|png|svg|ico|webp)$">');
 zeilen.push('    Header set Cache-Control "public, max-age=604800"');
+zeilen.push('    Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{QUERY_STRING} =~ m#^v=[0-9a-f]{8}$#"');
 zeilen.push('  </FilesMatch>');
 zeilen.push('</IfModule>');
 zeilen.push('');
