@@ -249,8 +249,6 @@ header.v5-header { border-color: var(--rule); }
 /* Name auf der Netzwerk-Karte: bleibt h2 (Gliederung), aber deutlich kleiner als Seitenüberschriften (32-46px) */
 .network-name { font-size: var(--box-title-size); line-height: var(--box-title-lh); }
 .network-role { margin: 6px 0; font-weight: 600; }
-.network-name + p:not(.network-role) { margin-top: 6px; }
-.network-profile p:not(.network-role) + p { margin-top: 12px; }
 .network-contact { margin: 26px 0 56px; }
 
 #formate { scroll-margin-top:var(--anchor-offset); }
