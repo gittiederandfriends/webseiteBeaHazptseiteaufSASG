@@ -1,11 +1,11 @@
-# Vorschau: jeder Push auf den Branch "vorschau" landet passwortgeschuetzt auf https://vs.ederandfriends.com/
+# Vorschau: jeder Push auf "vorschau" oder "claude/..." landet passwortgeschuetzt auf https://vs.ederandfriends.com/
 # Live bleibt davon unberuehrt: eigener FTP-Benutzer, der nur den Ordner "vs" sieht.
 # Passwortschutz schreibt dieser Workflow (nicht zusaetzlich in ISPConfig setzen, er wuerde ueberschrieben).
 name: Vorschau
 
 on:
   push:
-    branches: [vorschau]
+    branches: [vorschau, 'claude/**']
 
 permissions:
   contents: read
