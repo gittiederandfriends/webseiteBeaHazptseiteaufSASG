@@ -37,6 +37,11 @@ Alle alten Adressen und ihre neuen Ziele stehen in **einer** Datei: `src/data/we
 
 Push auf `main` startet die GitHub Action (`.github/workflows/deploy.yml`): bauen und per FTP hochladen. Zugangsdaten liegen als Secrets `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD` im Repo.
 
+## Vorschau vor dem Veröffentlichen
+
+Push auf den Branch `vorschau` lädt die Seite nach https://vs.ederandfriends.com/ (Passwort, für Suchmaschinen gesperrt),
+Workflow `.github/workflows/vorschau.yml`. Nach Freigabe wird `vorschau` in `main` übernommen, erst dann ist es live.
+
 ## Lokal ansehen
 
 `10_vorschau_starten.bat` (startet `npx astro dev` auf http://127.0.0.1:4321/).

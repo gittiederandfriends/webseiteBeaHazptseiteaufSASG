@@ -1,0 +1,82 @@
+# Vorschau: jeder Push auf den Branch "vorschau" landet passwortgeschuetzt auf https://vs.ederandfriends.com/
+# Live bleibt davon unberuehrt: eigener FTP-Benutzer, der nur den Ordner "vs" sieht.
+# Passwortschutz schreibt dieser Workflow (nicht zusaetzlich in ISPConfig setzen, er wuerde ueberschrieben).
+name: Vorschau
+
+on:
+  push:
+    branches: [vorschau]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vorschau
+  cancel-in-progress: true
+
+jobs:
+  vorschau:
+    runs-on: ubuntu-latest
+    env:
+      URL: https://vs.ederandfriends.com/
+      LOGIN_USER: ${{ secrets.VORSCHAU_ZUGANG_BENUTZER }}
+      LOGIN_PASS: ${{ secrets.VORSCHAU_ZUGANG_PASSWORT }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci
+
+      - name: Vorschau-Modus (noindex, robots.txt sperrt)
+        run: node -e "const fs=require('fs'),p='src/data/site.json',s=JSON.parse(fs.readFileSync(p));s.preview=true;fs.writeFileSync(p,JSON.stringify(s,null,2))"
+
+      - run: npm run build
+
+      - name: Passwortschutz schreiben
+        env:
+          HTPASSWD_PFAD: ${{ vars.VORSCHAU_HTPASSWD_PFAD }}
+        run: |
+          test -n "$LOGIN_USER" && test -n "$LOGIN_PASS" && test -n "$HTPASSWD_PFAD" || { echo "::error::Zugang unvollstaendig, nichts hochgeladen."; exit 1; }
+          printf '%s:%s\n' "$LOGIN_USER" "$(openssl passwd -apr1 "$LOGIN_PASS")" > dist/.htpasswd
+          # http fragt nie nach dem Passwort, sondern wird sofort auf https umgeleitet.
+          {
+            printf 'AuthType Basic\nAuthName "Vorschau eder und friends"\nAuthUserFile %s\n' "$HTPASSWD_PFAD"
+            printf '<RequireAny>\n  Require expr "%%{HTTPS} != '"'"'on'"'"'"\n  Require valid-user\n</RequireAny>\n'
+            printf 'RewriteEngine On\nRewriteCond %%{HTTPS} !=on\nRewriteRule ^ https://%%{HTTP_HOST}%%{REQUEST_URI} [R=301,L]\n\n'
+            cat dist/.htaccess
+          } > dist/.htaccess.neu
+          mv dist/.htaccess.neu dist/.htaccess
+
+      - name: Per FTPS in den Vorschau-Ordner
+        env:
+          FTP_SERVER: ${{ secrets.VORSCHAU_FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.VORSCHAU_FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.VORSCHAU_FTP_PASSWORD }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          # Erst der Schutz, dann die Seiten. "error" und "stats" gehoeren dem Server und bleiben.
+          lftp -c "
+            set cmd:fail-exit true;
+            set ftp:ssl-force true;
+            set ftp:ssl-protect-data true;
+            set net:timeout 30;
+            set net:max-retries 5;
+            open --env-password -u \"$FTP_USERNAME\" \"$FTP_SERVER\";
+            put -O . dist/.htpasswd;
+            put -O . dist/.htaccess;
+            mirror --reverse --delete --parallel=2 --exclude ^error/ --exclude ^stats/ dist/ .
+          "
+
+      - name: Schutz pruefen
+        run: |
+          sleep 5
+          OHNE=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "$URL")
+          MIT=$(curl -s -o /dev/null -m 30 -u "$LOGIN_USER:$LOGIN_PASS" -w '%{http_code}' "$URL")
+          HTTP=$(curl -s -o /dev/null -m 30 -w '%{http_code}' "http://${URL#https://}")
+          echo "ohne Passwort: $OHNE, mit Passwort: $MIT, ueber http: $HTTP"
+          test "$OHNE" = 401 || { echo "::error::Ohne Passwort kommt nicht 401."; exit 1; }
+          test "$MIT" = 200 || { echo "::error::Mit Passwort kommt nicht 200."; exit 1; }
+          test "$HTTP" = 301 || { echo "::error::http wird nicht auf https umgeleitet."; exit 1; }
