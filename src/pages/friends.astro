@@ -18,7 +18,9 @@ import t from '../data/texte.json';
           <div>
             <h2 class="network-name">{'website' in person ? <a href={person.website}>{person.name}</a> : person.name}</h2>
             {'role' in person && <p class="network-role">{person.role}</p>}
-            {'bio' in person && <p>{'experience' in person && <>{person.experience.before}<a href={person.experience.url}>{person.experience.label}</a>{person.experience.after}{' '}</>}{person.bio}</p>}
+            {'bio' in person && [person.bio].flat().map((absatz, i) => (
+              <p>{i === 0 && 'experience' in person && <>{person.experience.before}<a href={person.experience.url}>{person.experience.label}</a>{person.experience.after}{' '}</>}{absatz}</p>
+            ))}
           </div>
         </article>
       ))}
