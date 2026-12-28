@@ -12,13 +12,14 @@ keine Bilder, Logos oder Texte.
 | Hintergrund | durchgehend `#F5F1EB` | Abschnitte über die volle Breite, `#FFFFFF` und Taupe `#F5F1EB` im Wechsel | ebenso, mit neutralem Grau `#F4F4F4` |
 | Kopfleiste | `#FAF6EE` | weiß | weiß |
 | Fußzeile | `#F5F1EB` | unverändert `#F5F1EB` | `#F4F4F4` |
+| Überschriften | H1 46, H2 36, H3 28, Unterzeile 32 px | H1 36, H2 28, H3 21, Unterzeile 22 px (Handy: 27, 23, 21, 19) | H1 85, H2 20 px |
 | Kästen | beige mit Rahmen und goldener Oberkante | in der Farbe des jeweils anderen Abschnitts, ohne Rahmen, Goldkante und Schatten, Ecken 8 px, Innenabstand 24 bis 36 px | weiß, Schatten grau |
 | Abstand oben und unten im Abschnitt | uneinheitlich | 48 bis 80 px je nach Bildschirm | 70 px |
 | Textbreite | bis 1056 px | höchstens 860 px | etwa 950 px |
 | Schaltflächen im Inhalt | leicht gerundet | ganz rund | ganz rund |
 | Seitenkopf | nur Text | dazu das Symbol der Leistung im goldenen Kreis | großes Foto |
 
-**Unverändert, damit es eder & friends bleibt:** Schriften, Blau, Gold und Terrakotta, der dunkelblaue Block zum Erstgespräch und alle Texte.
+**Unverändert, damit es eder & friends bleibt:** Schriftarten, Blau, Gold und Terrakotta, der dunkelblaue Block zum Erstgespräch und alle Texte.
 
 ## Regeln
 
