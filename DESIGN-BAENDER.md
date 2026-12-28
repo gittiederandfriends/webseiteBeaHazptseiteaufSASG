@@ -17,7 +17,7 @@ keine Bilder, Logos oder Texte.
 | Abstand oben und unten im Abschnitt | uneinheitlich | 48 bis 80 px je nach Bildschirm | 70 px |
 | Textbreite | bis 1056 px | höchstens 860 px | etwa 950 px |
 | Schaltflächen im Inhalt | leicht gerundet | ganz rund | ganz rund |
-| Seitenkopf | nur Text | dazu das Symbol der Leistung im goldenen Kreis | großes Foto |
+| Seitenkopf | nur Text | dazu groß das Symbol der Leistung, ohne Ring | großes Foto |
 
 **Unverändert, damit es eder & friends bleibt:** Schriftarten, Blau, Gold und Terrakotta, der dunkelblaue Block zum Erstgespräch und alle Texte.
 
@@ -55,7 +55,7 @@ design: baender
 icon: team        # freiwillig, Name einer Datei aus public/img/leistungen ohne .svg
 ```
 
-Mit `iconRing: false` steht das Symbol größer (230 statt 116 px) und ohne goldenen Ring. Versuch vom 28.12.2026 auf „Teamentwicklung“.
+Das Symbol steht groß (230 px, Handy 130 px) und ohne goldenen Ring neben der Überschrift. Auf der Startseite bleiben die Ringe.
 
 Symbole der Leistungen: Change Management `change`, Führungskräfte-Coaching `coaching`,
 Unternehmensnachfolge `nachfolge`, Teamentwicklung `team`, Integration `integration`, Resilienz `resilienz`.

@@ -14,7 +14,6 @@ const seiten = defineCollection({
     kind: z.enum(['hub', 'angebot', 'ort', 'ratgeber', 'info', 'recht']).default('info'),
     design: z.enum(['standard', 'baender']).default('standard'), // "baender": weiße und taupefarbene Abschnitte im Wechsel, siehe DESIGN-BAENDER.md
     icon: z.string().optional(),       // nur bei design "baender": Symbol neben der Überschrift, Name aus public/img/leistungen
-    iconRing: z.boolean().default(true), // false: Symbol größer und ohne goldenen Ring
     portrait: z.object({ src: z.string(), alt: z.string() }).optional(), // Foto rechts neben der Überschrift
     updated: z.string().default('2026-12-16'),
     related: z.array(z.string()).default([]),

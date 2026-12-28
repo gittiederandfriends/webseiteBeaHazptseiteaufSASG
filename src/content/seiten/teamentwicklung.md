@@ -7,7 +7,6 @@ lead: "Manche Teams stecken fest: Konflikte kehren wieder, Gespräche werden vor
 kind: angebot
 design: baender
 icon: team
-iconRing: false
 related: ["ratgeber/psychologische-sicherheit-im-team", "fuehrungskraefte-begleiten", "uebernahme-nachfolge", "organisationsentwicklung-oberland"]
 cta:
   title: "Ob Konflikt oder nächster Entwicklungsschritt"
