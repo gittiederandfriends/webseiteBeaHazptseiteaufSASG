@@ -1,0 +1,64 @@
+---
+// Anfrageformular auf der Kontaktseite. Sendet an /anfrage.php (public/anfrage.php).
+// Das Produkt wird über ?produkt=<id> aus dem Link vorausgewählt. Texte: src/data/produkte.json
+import daten from '../data/produkte.json';
+const f = daten.formular;
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const datenschutzHtml = esc(f.datenschutz).replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
+---
+<section class="anfrage card" id="anfrage" aria-labelledby="anfrage-titel">
+  <h2 id="anfrage-titel">{f.titel}</h2>
+  <p class="anfrage-intro">{f.intro}</p>
+  <p class="anfrage-fehler" role="alert" hidden>{f.fehler}</p>
+  <form method="post" action="/anfrage.php">
+    <label>{f.produktLabel}
+      <select name="produkt" id="anfrage-produkt">
+        <option value="erstgespraech">{f.produktAllgemein}</option>
+        {daten.produkte.map((p) => <option value={p.id}>{p.name}</option>)}
+      </select>
+    </label>
+    <div class="anfrage-zeile">
+      <label>{f.nameLabel}<input type="text" name="name" required maxlength="120" autocomplete="name" /></label>
+      <label>{f.firmaLabel}<input type="text" name="firma" maxlength="160" autocomplete="organization" /></label>
+    </div>
+    <div class="anfrage-zeile">
+      <label>{f.emailLabel}<input type="email" name="email" required maxlength="160" autocomplete="email" /></label>
+      <label>{f.telefonLabel}<input type="tel" name="telefon" maxlength="60" autocomplete="tel" /></label>
+    </div>
+    <label>{f.nachrichtLabel}<textarea name="nachricht" rows="5" maxlength="5000" placeholder={f.nachrichtPlatzhalter}></textarea></label>
+    <!-- Spamschutz: Dieses Feld bleibt für Menschen unsichtbar und leer. -->
+    <div class="anfrage-falle" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+    <input type="hidden" name="t" id="anfrage-zeit" value="" />
+    <p class="anfrage-hinweis" set:html={datenschutzHtml} />
+    <button class="btn" type="submit">{f.button}</button>
+  </form>
+</section>
+
+<script>
+  const params = new URLSearchParams(location.search);
+  const auswahl = document.getElementById('anfrage-produkt') as HTMLSelectElement | null;
+  const wunsch = params.get('produkt');
+  if (auswahl && wunsch && [...auswahl.options].some((o) => o.value === wunsch)) auswahl.value = wunsch;
+  const zeit = document.getElementById('anfrage-zeit') as HTMLInputElement | null;
+  if (zeit) zeit.value = String(Math.floor(Date.now() / 1000));
+  if (params.get('fehler')) document.querySelector<HTMLElement>('.anfrage-fehler')?.removeAttribute('hidden');
+</script>
+
+<style>
+  .anfrage { max-width: 760px; margin: 0 0 56px; scroll-margin-top: var(--anchor-offset); }
+  .anfrage h2 { margin: 0 0 10px; }
+  .anfrage-intro { color: var(--ink-soft); margin-bottom: 22px; }
+  .anfrage form { display: grid; gap: 16px; }
+  .anfrage label { display: grid; gap: 6px; font-size: 15px; font-weight: 500; color: var(--ink); }
+  .anfrage input, .anfrage select, .anfrage textarea {
+    font: inherit; font-weight: 400; font-size: 16px; color: var(--ink); background: var(--bg);
+    border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; width: 100%; box-sizing: border-box;
+  }
+  .anfrage input:focus, .anfrage select:focus, .anfrage textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .anfrage-zeile { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 620px) { .anfrage-zeile { grid-template-columns: 1fr; } }
+  .anfrage-falle { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+  .anfrage-hinweis { font-size: 14px; color: var(--ink-soft); }
+  .anfrage-fehler { background: var(--bg-soft); border-left: 3px solid var(--terra); padding: 10px 14px; margin-bottom: 18px; }
+  .anfrage button { justify-self: start; border: 0; cursor: pointer; font-family: inherit; }
+</style>
