@@ -228,6 +228,8 @@ header.v5-header { border-color: var(--rule); }
 @media (max-width: 600px) {
   .brand .wordmark { font-size: 32px; }
   .brand .brand-claim { white-space: normal; }
+  /* langes Wort „Veränderungsprozessen“ passt so auch auf schmale Handys in eine Zeile */
+  .v5-hero h1 { font-size: min(32px, calc((100vw - 40px) / 11.6)); }
   .v5-hero .trust { grid-template-columns: 1fr; }
 }
 
