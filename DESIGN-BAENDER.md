@@ -55,6 +55,8 @@ design: baender
 icon: team        # freiwillig, Name einer Datei aus public/img/leistungen ohne .svg
 ```
 
+Mit `iconRing: false` steht das Symbol größer (230 statt 116 px) und ohne goldenen Ring. Versuch vom 28.12.2026 auf „Teamentwicklung“.
+
 Symbole der Leistungen: Change Management `change`, Führungskräfte-Coaching `coaching`,
 Unternehmensnachfolge `nachfolge`, Teamentwicklung `team`, Integration `integration`, Resilienz `resilienz`.
 
