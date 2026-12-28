@@ -4,7 +4,6 @@ description: "Organisationsberatung für Familienunternehmen in Bayern. Bea Eder
 h1: "Unternehmensnachfolge begleiten"
 lead: "Damit der Generationswechsel im Team gelingt."
 kind: angebot
-design: baender
 icon: nachfolge
 related: ["ratgeber/unternehmensnachfolge-fuehrung-und-team", "integrations-check"]
 process:

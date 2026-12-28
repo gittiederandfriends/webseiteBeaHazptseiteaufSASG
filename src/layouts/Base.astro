@@ -10,7 +10,7 @@ import t from '../data/texte.json';
 
 interface Crumb { name: string; url: string }
 interface Props { title: string; description: string; path: string; schema?: any[]; noindex?: boolean; crumbs?: Crumb[]; ogType?: string; design?: 'standard' | 'baender' }
-const { title, description, path, schema = [], noindex: noindexProp = false, crumbs = [], ogType = 'website', design = 'standard' } = Astro.props;
+const { title, description, path, schema = [], noindex: noindexProp = false, crumbs = [], ogType = 'website', design = 'baender' } = Astro.props;
 const noindex = noindexProp || site.preview;
 const base = Astro.site ? Astro.site.toString().replace(/\/$/, '') : '';
 const canonical = base + path;

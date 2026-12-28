@@ -17,11 +17,15 @@ faq:
 
 ## Was ich in Rosenheim tue
 
+<div class="kaesten kaesten-satz">
+
 - **Nachfolge im Betrieb:** Senior, Nachfolgerin und Team auf einen Weg bringen. Siehe [Zusammenwachsen nach Übernahme und Nachfolge](/uebernahme-nachfolge/) und den Ratgeber [Unternehmensnachfolge: Führung und Team](/ratgeber/unternehmensnachfolge-fuehrung-und-team/).
 - **Übernahme und Zusammenschluss:** Zwei Betriebe oder Abteilungen verbinden.
 - **Veränderung im Alltag:** Neue Abläufe, neue Verantwortlichkeiten, neue Führung. Siehe [Führen, wenn sich alles ändert](/fuehren-in-veraenderung/).
 - **Konfliktklärung im Team** mit einer ausgebildeten Wirtschaftsmediatorin.
 - **Führungskräfte begleiten,** die sich in einer neuen Rolle zurechtfinden müssen.
+
+</div>
 
 ## Warum Rollenklärung der erste Hebel ist
 
@@ -29,8 +33,12 @@ In vielen Betrieben ist nicht klar, wer was entscheiden darf: wo die Verantwortu
 
 ## So starten wir
 
+<div class="kaesten">
+
 1. Kostenfreies Erstgespräch per Telefon oder vor Ort.
 2. Ihre Lage und Ihr Ziel: Was soll in sechs Monaten anders sein?
 3. Auf Wunsch der [Integrations-Check](/integrations-check/) als kleiner, klar umrissener Einstieg.
+
+</div>
 
 Ich arbeite auch im [Oberland](/organisationsentwicklung-oberland/) und in [München](/organisationsentwicklung-muenchen/).

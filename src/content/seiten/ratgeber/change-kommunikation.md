@@ -27,10 +27,14 @@ Der Organisationsberater William Bridges unterscheidet zwischen der **äußeren 
 
 Mitarbeitende hören Veränderungsnachrichten durch einen Filter. Bevor sie Zahlen und Pläne aufnehmen, wollen sie vier Dinge wissen:
 
+<div class="kaesten">
+
 1. **Was passiert?** Klar, kurz, ohne Fachsprache.
 2. **Warum?** Der Anlass und das Ziel, ehrlich begründet.
 3. **Wie geht es weiter?** Zeitplan, nächste Schritte, nächste Information.
 4. **Was bedeutet das für mich?** Für mein Team, meine Aufgabe, meinen Arbeitsplatz.
+
+</div>
 
 Fehlt die vierte Antwort, bleibt die Verunsicherung. Wer sie nicht kennt, kann sagen: „Das weiß ich noch nicht. Bis zum … werde ich dazu mehr sagen.“
 
@@ -55,10 +59,14 @@ Die wichtigste Informationsquelle ist für die meisten Menschen die direkte Füh
 
 ## Rhythmus und Kanäle
 
-- **Regelmäßigkeit schlägt Perfektion.** Ein fester Termin, etwa alle zwei Wochen, auch wenn es wenig Neues gibt („Es gibt nichts Neues, aber hier der Stand“).
-- **Persönlich vor schriftlich.** Wichtige Nachrichten zuerst im Gespräch oder in der Versammlung, danach schriftlich.
-- **Fragen zulassen.** Anonyme Fragen sammeln, Antworten veröffentlichen.
-- **Rückkanal einrichten:** Wo können Menschen Sorgen und Hinweise loswerden?
+<div class="kaesten">
+
+- **Regelmäßigkeit schlägt Perfektion** Ein fester Termin, etwa alle zwei Wochen, auch wenn es wenig Neues gibt („Es gibt nichts Neues, aber hier der Stand“).
+- **Persönlich vor schriftlich** Wichtige Nachrichten zuerst im Gespräch oder in der Versammlung, danach schriftlich.
+- **Fragen zulassen** Anonyme Fragen sammeln, Antworten veröffentlichen.
+- **Rückkanal einrichten** Wo können Menschen Sorgen und Hinweise loswerden?
+
+</div>
 
 ## Satzbausteine
 
@@ -70,12 +78,12 @@ Die wichtigste Informationsquelle ist für die meisten Menschen die direkte Füh
 
 ## Checkliste für eine Mitarbeiterversammlung
 
-- Führungskräfte vorher informieren
-- Kernbotschaft in drei Sätzen
-- Die vier Fragen beantworten (was, warum, wie geht es weiter, was bedeutet es für mich)
-- Zeit für Fragen einplanen, mindestens so viel wie für den Vortrag
-- Nächsten Informationstermin nennen
-- Nachbesprechung in den Teams in den Tagen danach
+> - Führungskräfte vorher informieren
+> - Kernbotschaft in drei Sätzen
+> - Die vier Fragen beantworten (was, warum, wie geht es weiter, was bedeutet es für mich)
+> - Zeit für Fragen einplanen, mindestens so viel wie für den Vortrag
+> - Nächsten Informationstermin nennen
+> - Nachbesprechung in den Teams in den Tagen danach
 
 ## Wie ich unterstütze
 

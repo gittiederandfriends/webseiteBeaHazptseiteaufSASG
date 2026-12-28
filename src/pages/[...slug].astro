@@ -30,10 +30,11 @@ const all = await getCollection('seiten');
 const byId = Object.fromEntries(all.map((e) => [e.id, e]));
 const related = d.related.map((id) => byId[id]).filter(Boolean);
 // Design "baender" (Anleitung: DESIGN-BAENDER.md): Der Text wird vor jeder H2 geteilt, jeder Teil wird ein eigener Abschnitt.
+// Ohne Überschrift beginnt ein Abschnitt mit <!-- neuer Abschnitt -->. Impressum und Datenschutz bleiben ungeteilt und weiß.
 const baender = d.design === 'baender';
 if (baender && !entry.rendered) throw new Error(`Design "baender": kein fertiges HTML für ${entry.id}`);
-const teile = baender ? entry.rendered!.html.split(/(?=<h2[ >])/) : [];
-const vorspann = teile[0]?.startsWith('<h2') ? '' : (teile.shift() ?? ''); // Text vor der ersten H2, gehört zum Seitenkopf
+const teile = !baender ? [] : d.kind === 'recht' ? [entry.rendered!.html] : entry.rendered!.html.split(/(?=<h2[ >])|<!-- neuer Abschnitt -->/);
+const vorspann = d.kind !== 'recht' && teile[0]?.startsWith('<h2') ? '' : (teile.shift() ?? ''); // Text vor der ersten H2, gehört zum Seitenkopf
 const abschnitte = teile;
 // Farben der Reihe nach vergeben: Seitenkopf weiß, danach taupe und weiß im Wechsel. Leere Blöcke zählen nicht mit.
 let nr = 0;

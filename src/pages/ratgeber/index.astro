@@ -7,11 +7,15 @@ const items = (await getCollection('seiten')).filter((e) => e.data.kind === 'rat
 ---
 <Base title={r.title} description={r.description} path="/ratgeber/" crumbs={[{ name: t.startName, url: '/' }, { name: t.ratgeberName, url: '/ratgeber/' }]}>
   <div class="wrap">
+    <div class="band">
     <nav class="crumbs"><a href="/">{t.startName}</a><span>›</span><span style="margin:0">{t.ratgeberName}</span></nav>
     <header class="page-head"><p class="eyebrow">{r.eyebrow}</p><h1>{r.h1}</h1>
       <p class="lead">{r.lead}</p></header>
-    <div class="related-grid" style="padding-bottom:70px">
+    </div>
+    <div class="band band-taupe">
+    <div class="related-grid ratgeber-liste">
       {items.map((x) => <a class="card" href={`/${x.id}/`}><h2 class="q">{x.data.h1}</h2><p>{x.data.description}</p><span class="more">{r.lesen}</span></a>)}
+    </div>
     </div>
   </div>
 </Base>

@@ -17,11 +17,15 @@ faq:
 
 ## Was ich in München tue
 
-- **Integration nach Übernahme und Fusion:** Rollen, Entscheidungswege und Zusammenarbeit zwischen den früheren Einheiten klären. Siehe [Zusammenwachsen nach Übernahme und Nachfolge](/uebernahme-nachfolge/).
-- **Umstrukturierung und Digitalisierung:** Führungskräfte und Teams durch neue Abläufe, neue Systeme und neue Aufgabenverteilung begleiten. Siehe [Führen, wenn sich alles ändert](/fuehren-in-veraenderung/).
-- **Teamentwicklung:** Wenn zwei Teams zusammenwachsen sollen oder ein Team neu zusammengesetzt wurde.
-- **Führungswechsel und Onboarding neuer Führungskräfte:** Rolle klären, Erwartungen abgleichen, schnell handlungsfähig werden.
-- **Moderation von Workshops, Klausuren und Strategietagen.**
+<div class="kaesten">
+
+- **Integration nach Übernahme und Fusion** Rollen, Entscheidungswege und Zusammenarbeit zwischen den früheren Einheiten klären. Siehe [Zusammenwachsen nach Übernahme und Nachfolge](/uebernahme-nachfolge/).
+- **Umstrukturierung und Digitalisierung** Führungskräfte und Teams durch neue Abläufe, neue Systeme und neue Aufgabenverteilung begleiten. Siehe [Führen, wenn sich alles ändert](/fuehren-in-veraenderung/).
+- **Teamentwicklung** Wenn zwei Teams zusammenwachsen sollen oder ein Team neu zusammengesetzt wurde.
+- **Führungswechsel und Onboarding neuer Führungskräfte** Rolle klären, Erwartungen abgleichen, schnell handlungsfähig werden.
+- **Moderation von Workshops, Klausuren und Strategietagen**
+
+</div>
 
 ## Was ich mitbringe
 

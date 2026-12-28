@@ -1,5 +1,5 @@
 /* Design "baender": weiße und taupefarbene Abschnitte im Wechsel über die volle Breite.
-   Gilt nur für Seiten mit "design: baender" in den Kopfdaten. Anleitung: DESIGN-BAENDER.md */
+   Gilt für alle Seiten, außer in den Kopfdaten steht "design: standard". Anleitung: DESIGN-BAENDER.md */
 .design-baender {
   --bg: #ffffff;
   --brand-surface: #ffffff;
@@ -12,7 +12,7 @@
 }
 
 /* Überschriften: kleiner als im bisherigen Design (dort 46, 36 und 28 px, Unterzeile 32 px) */
-.design-baender h1 { font-size: clamp(27px, 2.8vw, 36px); line-height: 1.18; margin-bottom: 14px; hyphens: auto; hyphenate-limit-chars: 14 8 6; -webkit-hyphenate-limit-before: 8; -webkit-hyphenate-limit-after: 6; }
+.design-baender h1 { font-size: clamp(27px, 2.8vw, 36px); line-height: 1.18; margin-bottom: 14px; hyphenate-limit-chars: 14 8 6; -webkit-hyphenate-limit-before: 8; -webkit-hyphenate-limit-after: 6; }
 .design-baender h2 { font-size: clamp(23px, 2.2vw, 28px); line-height: 1.2; }
 .design-baender .prose > h3 { font-size: 21px; line-height: 1.25; }
 .design-baender .page-claim { font-size: clamp(19px, 1.7vw, 22px); line-height: 1.35; margin-bottom: 16px; }
@@ -50,7 +50,7 @@
 .design-baender .page-icon img { display: block; width: 100%; height: 100%; }
 
 /* Kästen: flach in der Farbe des jeweils anderen Abschnitts, ohne Rahmen, Goldkante und Schatten */
-.design-baender :is(.card, .ref-case, .ref-quote, .prose blockquote, .kaesten li) {
+.design-baender :is(.card, .network-profile, .home-check, .ref-case, .ref-quote, .prose blockquote, .kaesten li) {
   background: var(--kasten-farbe);
   border: 0;
   border-radius: 8px;
@@ -61,7 +61,7 @@
 .design-baender .prose blockquote { margin-top: 36px; }
 .design-baender .prose blockquote ul { max-width: var(--textbreite); }
 .design-baender .prose blockquote + p { margin-top: 32px; }
-.design-baender .prose blockquote p + :is(p, ul) { margin-top: 12px; }
+.design-baender .prose blockquote p + :is(p, ul, ol), .design-baender .prose blockquote :is(ul, ol) + p { margin-top: 12px; }
 
 .design-baender .prose blockquote + blockquote { margin-top: 24px; }
 
@@ -100,6 +100,35 @@
   .design-baender .related-grid:has(> :nth-child(4):last-child) { grid-template-columns: 1fr 1fr; }
 }
 
+/* Kurze Texte als Kästen nebeneinander: Zitatblöcke innerhalb von <div class="kaesten"> */
+.design-baender .kaesten:has(> blockquote) { display: grid; gap: 24px; margin-top: 0; }
+.design-baender .prose .kaesten > blockquote { margin: 0; font-size: 17px; overflow-wrap: anywhere; }
+@media (min-width: 901px) {
+  .design-baender .kaesten:has(> blockquote:nth-of-type(3):last-child) { grid-template-columns: 1fr 1fr 1.25fr; } /* letzter breiter: Platz für die E-Mail-Adresse */
+}
+
+/* Tabellen im Ratgeber */
+.design-baender .prose th { background: var(--kasten-farbe); }
+
+/* Ratgeber-Übersicht: zwei Spalten, bei ungerader Zahl nimmt der letzte Kasten die ganze Breite */
+@media (min-width: 901px) {
+  .design-baender .ratgeber-liste { grid-template-columns: 1fr 1fr; }
+  .design-baender .ratgeber-liste > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+/* friends */
+.design-baender .network-list { gap: 24px; }
+.design-baender .network-contact { margin: 36px 0 0; }
+
+/* Startseite: Abschnitte gehen schon über die volle Breite, hier nur Farbe, Abstand und Schriftgrößen */
+.design-baender section.block { padding-block: var(--band-abstand); }
+.design-baender section.alt { background: var(--band-taupe); --kasten-farbe: var(--paper); }
+.design-baender .v5-hero h1 { hyphens: manual; }
+.design-baender .v5-hero .claimline { font-size: clamp(19px, 2vw, 24px); }
+.design-baender .section-title { max-width: 28ch; }
+
+.design-baender .home-check h3 { font-size: var(--box-title-size); margin-bottom: 8px; }
+
 /* Schaltflächen rund */
 .design-baender main .btn { border-radius: 999px; padding-inline: 28px; }
 
@@ -108,7 +137,12 @@
 @media (max-width: 900px) {
   .design-baender .page-icon { width: 160px; height: 160px; margin-left: 20px; }
 }
-/* Handy: Symbol über der Überschrift, damit lange Wörter nicht umbrechen */
+/* Handy: lange Wörter in der Überschrift dürfen getrennt werden, Symbol über der Überschrift, damit lange Wörter nicht umbrechen */
 @media (max-width: 560px) {
+  .design-baender h1 { hyphens: auto; }
   .design-baender .page-icon { float: none; display: block; width: 130px; height: 130px; margin: -10px 0 10px; }
+}
+/* Das lange Wort „Veränderungsprozessen“ passt so auch auf schmale Handys in eine Zeile */
+@media (max-width: 600px) {
+  .design-baender .v5-hero h1 { font-size: min(27px, calc((100vw - 40px) / 11.6)); }
 }

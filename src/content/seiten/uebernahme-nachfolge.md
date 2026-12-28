@@ -5,7 +5,6 @@ h1: "Integration nach Übernahme"
 lead: "Nach der Unterschrift beginnt die eigentliche Arbeit: aus zwei Belegschaften eine Firma zu machen oder den Betrieb des Seniors zum Betrieb der Nachfolgerin. Ich begleite diesen Weg mit klaren Rollen, ehrlicher Kommunikation und dem Blick auf die Stärken beider Seiten."
 claim: "Aus zwei Firmen ein Team."
 kind: hub
-design: baender
 icon: integration
 related: ["integrations-check", "ratgeber/post-merger-integration-erste-100-tage", "ratgeber/unternehmensnachfolge-fuehrung-und-team", "ratgeber/rollenklaerung-nach-der-uebernahme"]
 faq:

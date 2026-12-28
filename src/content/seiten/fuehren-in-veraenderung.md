@@ -5,7 +5,6 @@ h1: "Change Management für Unternehmen"
 lead: "Neue Software, neue Strukturen, KI: Die Investition ist schnell beschlossen. Ob sie wirkt, entscheidet sich im Alltag, also daran, ob Mitarbeitende verstehen, warum sich etwas ändert, und bereit sind, neu zu arbeiten. Doch Projektleitung und Führungskräfte sind mit Technik, Terminen und Tagesgeschäft ausgelastet. Für Kommunikation, Beteiligung und den Umgang mit Widerständen bleibt kaum Zeit, und als Beteiligte fehlt ihnen oft der Abstand. Als externe Change-Begleiterin bringe ich beides mit: den neutralen Blick von außen und die Erfahrung aus vielen Veränderungsprozessen. Ich sorge dafür, dass Ihr Vorhaben nicht nur eingeführt wird, sondern auch ankommt. Je nach Lage mit einem Check zum Einstieg, als Sparring für Geschäftsführung und Projektleitung oder als Leitung des Change-Teilprojekts."
 claim: "Veränderung verständlich machen und gemeinsam umsetzen."
 kind: hub
-design: baender
 icon: change
 related: ["change-management-digitalisierungsprojekte", "fuehrungskraefte-begleiten", "ratgeber/change-kommunikation", "ratgeber/psychologische-sicherheit-im-team", "ratgeber/staerkenorientiert-fuehren"]
 faq:

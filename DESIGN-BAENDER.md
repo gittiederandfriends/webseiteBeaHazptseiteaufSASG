@@ -1,6 +1,6 @@
 # Design „Bänder“: weiß und taupe im Wechsel
 
-Versuch vom 28.12.2026 auf Wunsch von Bea Eder, zuerst auf der Seite „Teamentwicklung“, danach auf allen sechs Leistungsseiten.
+Versuch vom 28.12.2026 auf Wunsch von Bea Eder, zuerst auf der Seite „Teamentwicklung“, danach auf allen sechs Leistungsseiten und am selben Tag auf der ganzen Website.
 Anlass: Auf der bisherigen Seite stört das viele Grau (durchgehend `#F5F1EB`).
 Vorbild im Stil ist https://comteamgroup.com/consulting/. Übernommen ist nur das Gestaltungsprinzip,
 keine Bilder, Logos oder Texte.
@@ -46,33 +46,37 @@ keine Bilder, Logos oder Texte.
    („**Fusion** zweier Firmen“), stattdessen `class="kaesten kaesten-satz"` nehmen, dann bleibt der Satz in einer Zeile.
    Mehrere Zitatblöcke hintereinander trennt man mit `<!-- Trenner: neuer Kasten -->`.
 
-## Auf eine andere Seite übertragen
+## Neue Seiten und Ausnahmen
 
-**Inhaltsseiten** (`src/content/seiten/*.md`): zwei Zeilen in die Kopfdaten, sonst nichts.
+Seit dem 28.12.2026 gilt das Design für die ganze Website. Eine neue Datei in `src/content/seiten/` bekommt es von selbst.
+Freiwillig in den Kopfdaten:
 
 ```yaml
-design: baender
-icon: team        # freiwillig, Name einer Datei aus public/img/leistungen ohne .svg
+icon: team            # Symbol neben der Überschrift: Name einer Datei aus public/img/leistungen ohne .svg
+design: standard      # nur falls eine Seite das bisherige Design behalten soll
 ```
 
 Das Symbol steht groß (230 px, Handy 130 px) und ohne goldenen Ring neben der Überschrift. Auf der Startseite bleiben die Ringe.
 
-Symbole der Leistungen: Change Management `change`, Führungskräfte-Coaching `coaching`,
-Unternehmensnachfolge `nachfolge`, Teamentwicklung `team`, Integration `integration`, Resilienz `resilienz`.
+Symbole: Change Management und Change bei Digitalisierung `change`, Führungskräfte-Coaching `coaching`,
+Unternehmensnachfolge `nachfolge`, Teamentwicklung `team`, Integration und Integrations-Check `integration`,
+Resilienz `resilienz`, Firmenübernahme `uebernahme`, Organisationsumbau `umbau`.
 
 Danach auf der Vorschau prüfen, am Computer und am Handy: Wechselt die Farbe bei jedem Abschnitt?
-Ist kein Abschnitt so kurz, dass er wie ein Streifen wirkt? Dann zwei Abschnitte unter einer `##` zusammenfassen.
+Ist kein Abschnitt so kurz, dass er wie ein Streifen wirkt? Dann zwei Abschnitte unter einer `##` zusammenfassen
+oder kurze Texte als Kästen nebeneinander stellen (Beispiel: „Meine Stärken, Netzwerk, Kontakt“ in `ueber-bea.md`).
+`<!-- neuer Abschnitt -->` beginnt einen Abschnitt ohne Überschrift.
 
 `##` nur als normale Überschrift verwenden, nicht innerhalb von Kästen oder HTML-Blöcken, weil der Text dort geteilt wird.
 Bei Seiten mit Foto (`portrait`) kein `icon` setzen, sonst stehen beide nebeneinander.
 
-**Startseite, „friends“ und Ratgeber-Übersicht** haben eigene Vorlagen in `src/pages/`. Dort `design="baender"` an `<Base>`
-übergeben und den Blöcken die Klassen `band` (weiß) und `band band-taupe` geben. Das ist noch nicht erprobt.
+**Impressum und Datenschutz** (`kind: recht`) bleiben durchgehend weiß.
 
-**Zurück zum alten Design:** die beiden Zeilen wieder entfernen.
+**Startseite, „friends“ und Ratgeber-Übersicht** haben eigene Vorlagen in `src/pages/`. Dort sind die Blöcke von Hand
+eingefärbt: `band` (weiß) und `band band-taupe`, auf der Startseite `block` (weiß) und `block alt` (taupe).
 
 ## Wo steht die Technik?
 
-- `src/styles/baender.css`: alle Farben, Abstände und Schatten. Gilt nur für Seiten mit diesem Design.
+- `src/styles/baender.css`: alle Farben, Abstände und Schatten. Gilt für alle Seiten ohne `design: standard`.
 - `src/pages/[...slug].astro`: teilt den Text in Abschnitte und vergibt die Farben.
 - `src/content.config.ts`: die Felder `design` und `icon`.

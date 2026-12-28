@@ -34,17 +34,25 @@ Die Forschung zur Selbstführung (englisch: Self-Leadership) beschreibt Strategi
 
 ## Fünf Fragen zur eigenen Rolle
 
+<div class="kaesten">
+
 1. **Was ist jetzt meine Aufgabe, was nicht mehr?** Schreiben Sie es in drei Sätzen auf.
 2. **Welche Befugnis habe ich?** Wo darf ich allein entscheiden, wo muss ich abstimmen?
 3. **Was erwartet mein Vorgesetzter, was mein Team von mir?** Fragen Sie nach, anstatt zu raten.
 4. **Was kann ich gut, und wie setze ich es in der neuen Lage ein?** Welche Stärken tragen mich? (Hilfreich ist das Modell der Charakterstärken von Peterson und Seligman.)
 5. **Was verunsichert mich, und was davon kann ich beeinflussen?** Trennen Sie Beeinflussbares von dem, was Sie aushalten müssen.
 
+</div>
+
 ## Drei Gewohnheiten, die helfen
 
-- **Eine Stunde pro Woche Abstand:** Terminkalender raus, Gedanken ordnen: Was war diese Woche wichtig, was habe ich übernommen, was nicht?
-- **Das Team einbeziehen:** Entscheidungsspielräume klar machen („Das entscheiden Sie, das entscheide ich, hierzu möchte ich Ihre Meinung“). Loslassen bei gleichzeitigem Rahmen halten.
-- **Energie schützen:** Schlaf, Pausen, Bewegung und Menschen, die guttun. Wer dauerhaft im Alarmzustand führt, trifft schlechtere Entscheidungen.
+<div class="kaesten">
+
+- **Eine Stunde pro Woche Abstand** Terminkalender raus, Gedanken ordnen: Was war diese Woche wichtig, was habe ich übernommen, was nicht?
+- **Das Team einbeziehen** Entscheidungsspielräume klar machen („Das entscheiden Sie, das entscheide ich, hierzu möchte ich Ihre Meinung“). Loslassen bei gleichzeitigem Rahmen halten.
+- **Energie schützen** Schlaf, Pausen, Bewegung und Menschen, die guttun. Wer dauerhaft im Alarmzustand führt, trifft schlechtere Entscheidungen.
+
+</div>
 
 ## Ein 30-Tage-Plan
 

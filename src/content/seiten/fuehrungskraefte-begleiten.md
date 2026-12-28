@@ -6,7 +6,6 @@ eyebrow: "Coaching im Prozess"
 lead: "Wer in einer Veränderung führt, steht zwischen den Erwartungen von oben, den Sorgen des Teams und der eigenen Unsicherheit. Ich begleite Führungskräfte in genau dieser Lage: vertraulich, praxisnah und mit dem Blick auf ihre Stärken. Hierzu nutze ich den wissenschaftsbasierten Führungsansatz [PERMA-Lead®](https://www.perma-lead.com)."
 claim: "Klar führen, wenn sich Rollen und Erwartungen ändern."
 kind: angebot
-design: baender
 icon: coaching
 related: ["ratgeber/selbstfuehrung-in-veraenderung", "ratgeber/staerkenorientiert-fuehren", "uebernahme-nachfolge", "fuehren-in-veraenderung"]
 faq:

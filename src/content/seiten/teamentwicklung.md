@@ -5,7 +5,6 @@ h1: "Teamentwicklung und Konfliktklärung"
 claim: "Damit Zusammenarbeit auch unter Druck gelingt. Und damit gute Teams noch besser werden."
 lead: "Manche Teams stecken fest: Konflikte kehren wieder, Gespräche werden vorsichtig, Energie geht in Reibung statt in Arbeit. Andere Teams laufen gut und wollen trotzdem mehr: schneller entscheiden, offener streiten, gemeinsam wachsen. Beide Situationen brauchen etwas anderes. Und in beiden geht es um dieselbe Grundlage: [psychologische Sicherheit](/ratgeber/psychologische-sicherheit-im-team/). Also das Vertrauen, dass man im Team Fragen stellen, Fehler ansprechen und widersprechen kann, ohne dafür Nachteile zu befürchten."
 kind: angebot
-design: baender
 icon: team
 related: ["ratgeber/psychologische-sicherheit-im-team", "fuehrungskraefte-begleiten", "uebernahme-nachfolge", "organisationsentwicklung-oberland"]
 cta:

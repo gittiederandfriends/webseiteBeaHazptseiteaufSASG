@@ -28,11 +28,15 @@ Dass das mehr als Theorie ist, zeigt die erste Frage der bekannten Gallup-Befrag
 
 ## Typische Bruchstellen
 
-- **Doppelte Zuständigkeit:** Zwei Personen machen dasselbe, jede in ihrer Art.
-- **Niemand zuständig:** Aufgaben fallen zwischen die Stühle.
-- **Befugnis ohne Aufgabe:** Jemand entscheidet, ohne zu kennen, was los ist.
-- **Verantwortung ohne Befugnis:** Jemand haftet für etwas, das er nicht steuern kann.
-- **Alte Rollen bleiben im Kopf:** Menschen handeln weiter nach der alten Ordnung.
+<div class="kaesten">
+
+- **Doppelte Zuständigkeit** Zwei Personen machen dasselbe, jede in ihrer Art.
+- **Niemand zuständig** Aufgaben fallen zwischen die Stühle.
+- **Befugnis ohne Aufgabe** Jemand entscheidet, ohne zu kennen, was los ist.
+- **Verantwortung ohne Befugnis** Jemand haftet für etwas, das er nicht steuern kann.
+- **Alte Rollen bleiben im Kopf** Menschen handeln weiter nach der alten Ordnung.
+
+</div>
 
 ## Werkzeug 1: der Rollen-Steckbrief
 
@@ -72,10 +76,14 @@ Das Beispiel ist ausgedacht, die Aufteilung gehört in Ihren Betrieb. Wichtig is
 
 ## Tipps aus der Praxis
 
-- **Klein anfangen:** Mit den zehn Entscheidungen, die am meisten stocken.
-- **Aufgaben, nicht Personen beschreiben:** Das nimmt Schärfe aus der Diskussion.
-- **Übergangsregeln erlauben:** „Bis zum Sommer entscheidet X, danach Y“ ist besser als ein Dauerzustand ohne Regel.
-- **Auf Schnittstellen achten:** Die meisten Konflikte entstehen dort, wo zwei frühere Firmen aufeinandertreffen.
+<div class="kaesten">
+
+- **Klein anfangen** Mit den zehn Entscheidungen, die am meisten stocken.
+- **Aufgaben, nicht Personen beschreiben** Das nimmt Schärfe aus der Diskussion.
+- **Übergangsregeln erlauben** „Bis zum Sommer entscheidet X, danach Y“ ist besser als ein Dauerzustand ohne Regel.
+- **Auf Schnittstellen achten** Die meisten Konflikte entstehen dort, wo zwei frühere Firmen aufeinandertreffen.
+
+</div>
 
 ## Wie ich unterstütze
 

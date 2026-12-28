@@ -6,7 +6,6 @@ eyebrow: "Resilienz und Gesundheit im Betrieb · Bayern"
 claim: "Resilienz entwickeln und im Alltag einsetzen."
 lead: "Ich berate Einzelpersonen und Teams in Unternehmen in Bayern dabei, ihre Resilienz zu stärken. In Beratung, Coaching und Training bauen Sie Fähigkeiten wie Selbstmitgefühl, Emotionsregulation und soziale Unterstützung auf. Gemeinsam klären wir, wie Sie diese im Alltag anwenden und welche Arbeitsbedingungen das begünstigen."
 kind: angebot
-design: baender
 icon: resilienz
 updated: "2026-12-17"
 related: ["fuehrungskraefte-begleiten", "teamentwicklung", "ratgeber/psychologische-sicherheit-im-team"]

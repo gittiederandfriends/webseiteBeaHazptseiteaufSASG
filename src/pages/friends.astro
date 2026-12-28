@@ -6,11 +6,14 @@ import t from '../data/texte.json';
 ---
 <Base title={`friends | ${site.name}`} description={network.description} path="/friends/">
   <div class="wrap">
+    <div class="band">
     <header class="page-head">
       <p class="eyebrow">friends</p>
       <h1>{network.title}</h1>
       <p class="lead">{network.intro}</p>
     </header>
+    </div>
+    <div class="band band-taupe">
     <div class="network-list">
       {network.people.map((person) => (
         <article class="network-profile">
@@ -24,5 +27,6 @@ import t from '../data/texte.json';
       ))}
     </div>
     <p class="network-contact"><a class="btn" href={site.bookingUrl}>{t.v5Contact}</a></p>
+    </div>
   </div>
 </Base>
