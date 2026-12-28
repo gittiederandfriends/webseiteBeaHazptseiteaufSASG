@@ -9,7 +9,7 @@ kind: angebot
 design: baender
 icon: resilienz
 updated: "2026-12-17"
-related: ["fuehrungskraefte-begleiten", "teamentwicklung", "ratgeber/psychologische-sicherheit-im-team"]
+related: ["adhs-im-beruf", "fuehrungskraefte-begleiten", "teamentwicklung", "ratgeber/psychologische-sicherheit-im-team"]
 faq:
   - q: "Für wen eignen sich Resilienzberatung und Resilienztraining?"
     a: "Für Mitarbeitende, Führungskräfte und Teams, die unter Druck handlungsfähig bleiben oder nach einer Veränderung neue Routinen entwickeln wollen. Im Erstgespräch klären wir, ob Einzelberatung, Teamberatung oder Training sinnvoll ist."
@@ -101,6 +101,14 @@ Resilienz zeigt sich darin, wie Menschen und Teams auf Belastung reagieren, sich
     <h3>Resilienzberatung für Teams</h3>
     <p>Wir klären anhand typischer Situationen, wie das Team unter Druck Prioritäten setzt, Hilfe organisiert und Konflikte anspricht. Wenn Aufgaben, Übergaben oder Entscheidungswege regelmäßig Stress erzeugen, beziehen wir diese Abläufe ein.</p>
   </section>
+</div>
+
+## ADHS-Coaching im Beruf
+
+Viele Aufgaben gleichzeitig, ständige Unterbrechungen, wenig Struktur: Mit ADHS kostet das im Job oft besonders viel Kraft. Dafür biete ich ein eigenes Einzelcoaching an, für Mitarbeitende und für Führungskräfte.
+
+<div class="actions">
+  <a class="btn" href="/adhs-im-beruf/">Zum ADHS-Coaching im Beruf</a>
 </div>
 
 ## Wie die Zusammenarbeit abläuft
