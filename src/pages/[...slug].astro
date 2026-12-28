@@ -3,7 +3,9 @@ import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PhoneIcon from '../components/PhoneIcon.astro';
 import ProcessSteps from '../components/ProcessSteps.astro';
+import Quellen from '../components/Quellen.astro';
 import Referenzen from '../components/Referenzen.astro';
+import { iconUrl } from '../lib/icon';
 import site from '../data/site.json';
 import t from '../data/texte.json';
 import { gitAenderungsdatumLeser } from '../../scripts/git-aenderungsdatum.mjs';
@@ -63,11 +65,26 @@ const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 const leadHtml = d.lead
   ? escapeHtml(d.lead).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, '<a href="$2">$1</a>')
   : '';
+// Design "baender" (Anleitung: DESIGN-BAENDER.md): Der Text wird vor jeder H2 geteilt, jeder Teil wird ein eigener Abschnitt.
+const baender = d.design === 'baender';
+if (baender && !entry.rendered) throw new Error(`Design "baender": kein fertiges HTML für ${entry.id}`);
+const [vorspann = '', ...abschnitte] = baender ? entry.rendered!.html.split(/(?=<h2[ >])/) : [];
+// Farben der Reihe nach vergeben: Seitenkopf weiß, danach grau und weiß im Wechsel. Leere Blöcke zählen nicht mit.
+let nr = 0;
+const band = (sichtbar = true) => (baender && sichtbar ? (nr++ % 2 ? 'band band-grau' : 'band') : undefined);
+const bandKopf = band();
+const bandText = abschnitte.map(() => band());
+const bandProzess = band(!!d.process);
+const bandReferenzen = band(d.cases.length > 0 || d.quotes.length > 0);
+const bandFaq = band(d.faq.length > 0);
+const bandWeiter = band(related.length > 0);
 ---
-<Base title={d.title} description={d.description} path={path} schema={schema} noindex={d.noindex} crumbs={crumbs} ogType={d.kind === 'ratgeber' ? 'article' : 'website'}>
+<Base title={d.title} description={d.description} path={path} schema={schema} noindex={d.noindex} crumbs={crumbs} ogType={d.kind === 'ratgeber' ? 'article' : 'website'} design={d.design}>
   <div class="wrap">
+    <div class={bandKopf}>
     <nav class="crumbs" aria-label={t.brotkrumen}>{crumbs.map((c, i) => (<>{i > 0 && <span>›</span>}{i < crumbs.length - 1 ? <a href={c.url}>{c.name}</a> : <span style="margin:0">{c.name}</span>}</>))}</nav>
     <header class="page-head">
+      {baender && d.icon && <img class="page-icon" src={iconUrl(d.icon)} alt="" width="120" height="120" />}
       {d.portrait && <img class="page-portrait" src={d.portrait.src} alt={d.portrait.alt} width="160" height="160" />}
       {d.eyebrow && <p class="eyebrow">{d.eyebrow}</p>}
       <h1 id={entry.id === 'kontakt' ? 'kontakt-und-erstgespraech' : undefined}>{d.h1}</h1>
@@ -75,23 +92,28 @@ const leadHtml = d.lead
       {d.lead && <p class="lead" set:html={leadHtml} />}
       {d.kind === 'ratgeber' && <p class="meta">{t.ratgeberMeta.replace('{datum}', d.updated.split('-').reverse().join('.')).replace('{minuten}', String(minutes))}</p>}
     </header>
-    <article class="prose"><Content />
-      {d.sources.length > 0 && (
-        <aside class="sources"><h2>{t.seiteQuellen}</h2>
-          <ul>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.text}</a> : s.text}</li>)}</ul>
-        </aside>
-      )}
-    </article>
-    {d.process && <ProcessSteps {...d.process} />}
-    {(d.cases.length > 0 || d.quotes.length > 0) && <Referenzen cases={d.cases} quotes={d.quotes} />}
+    {baender && vorspann.trim() && <div class="prose" set:html={vorspann} />}
+    </div>
+    {baender ? (
+      <article>
+        {abschnitte.map((html, i) => <section class:list={['prose', bandText[i]]} set:html={html} />)}
+        {d.sources.length > 0 && <div class:list={['prose', 'band-quellen', bandText.at(-1) ?? bandKopf]}><Quellen sources={d.sources} /></div>}
+      </article>
+    ) : (
+      <article class="prose"><Content />
+        <Quellen sources={d.sources} />
+      </article>
+    )}
+    {d.process && <div class={bandProzess}><ProcessSteps {...d.process} /></div>}
+    {(d.cases.length > 0 || d.quotes.length > 0) && <div class={bandReferenzen}><Referenzen cases={d.cases} quotes={d.quotes} /></div>}
     {d.faq.length > 0 && (
-      <section class="faq faq-section"><h2>{t.seiteFaq}</h2>
+      <section class:list={['faq', 'faq-section', bandFaq]}><h2>{t.seiteFaq}</h2>
         {d.faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
       </section>
     )}
   </div>
   {related.length > 0 && (
-    <div class="wrap related"><h2>{t.seiteWeiterlesen}</h2>
+    <div class:list={['wrap', 'related', bandWeiter]}><h2>{t.seiteWeiterlesen}</h2>
       <div class="related-grid">{related.map((r) => <a class="card" href={`/${r.id}/`}><h3 class="t">{r.data.h1}</h3><div class="d">{r.data.description}</div></a>)}</div>
     </div>
   )}

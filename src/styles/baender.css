@@ -1,0 +1,76 @@
+/* Design "baender": weiße und hellgraue Abschnitte im Wechsel über die volle Breite.
+   Gilt nur für Seiten mit "design: baender" in den Kopfdaten. Anleitung: DESIGN-BAENDER.md */
+.design-baender {
+  --bg: #ffffff;
+  --brand-surface: #ffffff;
+  --bg-card: #ffffff;
+  --band-grau: #f4f4f4;
+  --rule: #e2e2e2;
+  --band-abstand: clamp(48px, 6vw, 80px);
+  --textbreite: 860px;
+}
+
+/* Abschnitt: Der Schatten zieht die Farbe bis an beide Bildschirmränder, clip-path schneidet ihn oben und unten ab. */
+.design-baender .band {
+  --band-farbe: var(--paper);
+  background: var(--band-farbe);
+  box-shadow: 0 0 0 100vmax var(--band-farbe);
+  clip-path: inset(0 -100vmax);
+  padding-block: var(--band-abstand);
+  margin-block: 0;
+}
+.design-baender .band-grau { --band-farbe: var(--band-grau); }
+.design-baender .wrap > .band:first-child { padding-top: 0; }
+.design-baender .band > :first-child { margin-top: 0; }
+.design-baender .band > :last-child { margin-bottom: 0; }
+.design-baender .band > .prose:last-child { padding-bottom: 0; }
+.design-baender .band h2 { margin-bottom: 20px; }
+
+/* Quellen gehören zum letzten Textabschnitt und behalten dessen Farbe. */
+.design-baender .prose:has(+ .band-quellen) { padding-bottom: 0; }
+.design-baender .band-quellen { padding-top: 40px; }
+.design-baender .band-quellen .sources { margin-top: 0; }
+.design-baender .band-quellen h2 { font-size: var(--box-title-size); margin-bottom: 10px; }
+
+/* Lesbare Zeilenlänge für Text, Kästen nutzen die volle Breite. */
+.design-baender .prose > :is(p, ul, ol, h2, h3),
+.design-baender .page-head > :is(h1, .page-claim, .lead) { max-width: var(--textbreite); }
+
+/* Symbol der Leistung neben der Überschrift */
+.design-baender .page-icon {
+  float: right;
+  width: 180px;
+  height: 180px;
+  margin: 0 0 16px 40px;
+  padding: 30px;
+  border: 2px solid var(--brand-gold);
+  border-radius: 50%;
+}
+
+/* Kästen: weiß, weicher Schatten statt Rahmen, goldene Oberkante bleibt */
+.design-baender :is(.card, .ref-case, .ref-quote, .prose blockquote) {
+  border-width: var(--box-gold) 0 0;
+  box-shadow: 0 0 10px rgba(0, 0, 0, .16);
+}
+.design-baender a.card { transition: box-shadow .2s; }
+.design-baender a.card:hover { box-shadow: 0 2px 18px rgba(0, 0, 0, .28); }
+.design-baender .prose blockquote { margin-top: 36px; }
+.design-baender .prose blockquote p + p { margin-top: 12px; }
+
+/* Vier Karten unter „Weiterlesen“: zwei mal zwei statt drei plus eine */
+@media (min-width: 901px) {
+  .design-baender .related-grid:has(> :nth-child(4):last-child) { grid-template-columns: 1fr 1fr; }
+}
+
+/* Schaltflächen rund */
+.design-baender main .btn { border-radius: 999px; padding-inline: 28px; }
+
+.design-baender .foot { background: var(--band-grau); }
+
+@media (max-width: 900px) {
+  .design-baender .page-icon { width: 120px; height: 120px; padding: 20px; margin-left: 20px; }
+}
+/* Handy: Symbol über der Überschrift, damit lange Wörter nicht umbrechen */
+@media (max-width: 560px) {
+  .design-baender .page-icon { float: none; display: block; width: 96px; height: 96px; padding: 16px; margin: 0 0 20px; }
+}
