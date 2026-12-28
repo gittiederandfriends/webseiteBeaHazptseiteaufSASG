@@ -74,10 +74,11 @@ if (entry.id === 'ueber-bea') schema.push({
 });
 const cta = d.cta ?? t.ctaDefault;
 // Einleitung: HTML wird maskiert, nur Links der Form [Text](https://… oder /seite/) werden zu <a>.
+// Eine Leerzeile (\n\n) in der Einleitung beginnt einen neuen Absatz.
 const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const leadHtml = d.lead
-  ? escapeHtml(d.lead).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, '<a href="$2">$1</a>')
-  : '';
+const leadAbsaetze = d.lead
+  ? escapeHtml(d.lead).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, '<a href="$2">$1</a>').split(/\n{2,}/)
+  : [];
 ---
 <Base title={d.title} description={d.description} path={path} schema={schema} noindex={d.noindex} crumbs={crumbs} ogType={d.kind === 'ratgeber' ? 'article' : 'website'} design={d.design}>
   <div class="wrap">
@@ -89,7 +90,7 @@ const leadHtml = d.lead
       {d.eyebrow && <p class="eyebrow">{d.eyebrow}</p>}
       <h1 id={entry.id === 'kontakt' ? 'kontakt-und-erstgespraech' : undefined}>{d.h1}</h1>
       {d.claim && <p class="page-claim">{d.claim}</p>}
-      {d.lead && <p class="lead" set:html={leadHtml} />}
+      {leadAbsaetze.map((absatz) => <p class="lead" set:html={absatz} />)}
       {d.kind === 'ratgeber' && <p class="meta">{t.ratgeberMeta.replace('{datum}', d.updated.split('-').reverse().join('.')).replace('{minuten}', String(minutes))}</p>}
     </header>
     {baender && vorspann.trim() && <div class="prose" set:html={vorspann} />}
