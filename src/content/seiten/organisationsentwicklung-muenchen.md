@@ -3,7 +3,7 @@ title: "Organisationsentwicklung in München | eder & friends"
 description: "Change, Teamentwicklung, Übernahme und Führungswechsel für Unternehmen in München. Diplom-Psychologin mit Erfahrung in Change, Übernahme und Nachfolge."
 h1: "Organisationsentwicklung, Change und Teamentwicklung in München"
 eyebrow: "München und Umland"
-lead: "Ich begleite Unternehmen in München bei Übernahmen, Nachfolgen, Umstrukturierungen und neuer Führung: mit klaren Rollen, einem Blick auf die Menschen und einem Vorgehen, das im Alltag hält."
+lead: "Ich begleite Unternehmen in München bei Übernahmen, Nachfolgen, Umstrukturierungen und neuer Führung. Gemeinsam klären wir die Rollen, nehmen die Menschen mit und finden Lösungen, die sich im Alltag bewähren."
 kind: ort
 related: ["uebernahme-nachfolge", "fuehren-in-veraenderung", "integrations-check", "ratgeber/post-merger-integration-erste-100-tage"]
 faq:
