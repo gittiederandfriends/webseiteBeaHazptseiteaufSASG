@@ -33,9 +33,9 @@ const related = d.related.map((id) => byId[id]).filter(Boolean);
 const baender = d.design === 'baender';
 if (baender && !entry.rendered) throw new Error(`Design "baender": kein fertiges HTML für ${entry.id}`);
 const [vorspann = '', ...abschnitte] = baender ? entry.rendered!.html.split(/(?=<h2[ >])/) : [];
-// Farben der Reihe nach vergeben: Seitenkopf weiß, danach grau und weiß im Wechsel. Leere Blöcke zählen nicht mit.
+// Farben der Reihe nach vergeben: Seitenkopf weiß, danach taupe und weiß im Wechsel. Leere Blöcke zählen nicht mit.
 let nr = 0;
-const band = (sichtbar = true) => (baender && sichtbar ? (nr++ % 2 ? 'band band-grau' : 'band') : undefined);
+const band = (sichtbar = true) => (baender && sichtbar ? (nr++ % 2 ? 'band band-taupe' : 'band') : undefined);
 const bandKopf = band();
 const bandText = abschnitte.map(() => band());
 const bandProzess = band(!!d.process);

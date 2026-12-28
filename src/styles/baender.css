@@ -1,28 +1,27 @@
-/* Design "baender": weiße und hellgraue Abschnitte im Wechsel über die volle Breite.
+/* Design "baender": weiße und taupefarbene Abschnitte im Wechsel über die volle Breite.
    Gilt nur für Seiten mit "design: baender" in den Kopfdaten. Anleitung: DESIGN-BAENDER.md */
 .design-baender {
   --bg: #ffffff;
   --brand-surface: #ffffff;
   --bg-card: #ffffff;
-  --band-grau: #f4f4f4;
-  --rule: #e2e2e2;
+  --band-taupe: #f5f1eb;
+  --rule: #ded4c2;
   --band-abstand: clamp(48px, 6vw, 80px);
   --textbreite: 860px;
   --kasten-innen: clamp(24px, 3vw, 36px);
-  --kasten-schatten: rgb(154 79 51 / .58);
-  --kasten-schatten-aktiv: rgb(154 79 51 / .8);
 }
 
 /* Abschnitt: Der Schatten zieht die Farbe bis an beide Bildschirmränder, clip-path schneidet ihn oben und unten ab. */
 .design-baender .band {
   --band-farbe: var(--paper);
+  --kasten-farbe: var(--band-taupe); /* Kasten bekommt immer die Farbe des anderen Abschnitts */
   background: var(--band-farbe);
   box-shadow: 0 0 0 100vmax var(--band-farbe);
   clip-path: inset(0 -100vmax);
   padding-block: var(--band-abstand);
   margin-block: 0;
 }
-.design-baender .band-grau { --band-farbe: var(--band-grau); }
+.design-baender .band-taupe { --band-farbe: var(--band-taupe); --kasten-farbe: var(--paper); }
 .design-baender .wrap > .band:first-child { padding-top: 0; }
 .design-baender .band > :first-child { margin-top: 0; }
 .design-baender .band > :last-child { margin-bottom: 0; }
@@ -50,17 +49,18 @@
   border-radius: 50%;
 }
 
-/* Kästen: weiß, ohne Rahmen und Goldkante, Schatten gleichmäßig rundum im Rotbraun der Marke (--terra) */
+/* Kästen: flach in der Farbe des jeweils anderen Abschnitts, ohne Rahmen, Goldkante und Schatten */
 .design-baender :is(.card, .ref-case, .ref-quote, .prose blockquote) {
+  background: var(--kasten-farbe);
   border: 0;
   border-radius: 8px;
   padding: var(--kasten-innen);
-  box-shadow: 0 0 10px var(--kasten-schatten);
 }
-.design-baender a.card { transition: box-shadow .2s; }
-.design-baender a.card:hover { box-shadow: 0 0 18px var(--kasten-schatten-aktiv); }
+.design-baender a.card:is(:hover, :focus-visible) :is(.t, h3) { color: var(--terra); text-decoration: underline; }
 .design-baender :is(.teaser-grid, .related-grid, .ref-cases, .ref-quotes) { gap: 24px; }
 .design-baender .prose blockquote { margin-top: 36px; }
+.design-baender .prose blockquote ul { max-width: var(--textbreite); }
+.design-baender .prose blockquote + p { margin-top: 32px; }
 .design-baender .prose blockquote p + p { margin-top: 12px; }
 
 /* Vier Karten unter „Weiterlesen“: zwei mal zwei statt drei plus eine */
@@ -71,7 +71,7 @@
 /* Schaltflächen rund */
 .design-baender main .btn { border-radius: 999px; padding-inline: 28px; }
 
-.design-baender .foot { background: var(--band-grau); }
+.design-baender .foot { background: var(--band-taupe); }
 
 @media (max-width: 900px) {
   .design-baender .page-icon { width: 120px; height: 120px; padding: 20px; margin-left: 20px; }

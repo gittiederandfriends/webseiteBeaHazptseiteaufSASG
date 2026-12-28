@@ -17,7 +17,7 @@ Astro-Projekt, statisch gebaut. **Alle Texte stehen in Dateien**, nie im Code. S
 
 Das Aussehen steht in `src/styles/site.css`, die Vorlagen in `src/layouts/` und `src/pages/`.
 
-## Design „Bänder“ (weiß und hellgrau im Wechsel)
+## Design „Bänder“ (weiß und taupe im Wechsel)
 
 Einzelne Seiten können auf das hellere Design umgestellt werden: `design: baender` in die Kopfdaten. Regeln, Farbwerte und Schritte: [`DESIGN-BAENDER.md`](DESIGN-BAENDER.md).
 

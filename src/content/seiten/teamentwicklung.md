@@ -46,13 +46,13 @@ sources:
 
 Konflikte gehören zur Zusammenarbeit. Schwierig wird es, wenn sie nicht mehr offen besprochen werden. Dann entstehen Lager, Informationen fließen nicht mehr, und Meetings werden zur Pflichtübung. Oft steckt dahinter kein böser Wille, sondern unklare Rollen, ungeklärte Erwartungen oder Veränderungen wie eine Nachfolge, eine Übernahme oder eine neue Führungskraft.
 
-**Typische Anzeichen:**
-
-- Dieselben Themen tauchen immer wieder auf, ohne dass sich etwas ändert.
-- Wichtiges wird auf dem Flur besprochen, nicht im Meeting.
-- Einzelne ziehen sich zurück oder sagen nur noch das Nötigste.
-- Fehler werden versteckt statt besprochen.
-- Entscheidungen werden getroffen und anschließend still unterlaufen.
+> ### Typische Anzeichen
+>
+> - Dieselben Themen tauchen immer wieder auf, ohne dass sich etwas ändert.
+> - Wichtiges wird auf dem Flur besprochen, nicht im Meeting.
+> - Einzelne ziehen sich zurück oder sagen nur noch das Nötigste.
+> - Fehler werden versteckt statt besprochen.
+> - Entscheidungen werden getroffen und anschließend still unterlaufen.
 
 **Wie wir vorgehen:** Zuerst hören wir zu, in Einzelgesprächen oder kleinen Runden. So wird sichtbar, worum es wirklich geht. In einem moderierten Klärungsworkshop bringen wir die Perspektiven an einen Tisch. Dabei sorgen wir für einen Rahmen, in dem auch Unbequemes gesagt werden kann. Das ist der erste Schritt zurück zu psychologischer Sicherheit: Wer erlebt, dass ein offenes Wort nicht bestraft wird, traut sich beim nächsten Mal wieder.
 
