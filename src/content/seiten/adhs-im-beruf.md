@@ -25,6 +25,9 @@ faq:
     a: "Beides ist möglich. Ich arbeite von Otterfing bei München aus und komme in ganz Bayern zu Ihnen. Online geht es unabhängig vom Ort."
   - q: "Was kostet das Coaching und wer bezahlt es?"
     a: "Nach dem kostenfreien Erstgespräch erhalten Sie ein Angebot mit klarem Rahmen. Bezahlt wird das Coaching von Ihnen selbst oder von Ihrem Arbeitgeber. Krankenkassen übernehmen die Kosten in der Regel nicht."
+sources:
+  - text: "D’Amelio, R., Retz, W., Philipsen, A. & Rösler, M. (Hrsg.) (2025): Psychoedukation und Coaching ADHS im Erwachsenenalter. 2. Auflage. Elsevier. Kapitel 6: Coaching."
+    url: "https://shop.elsevier.de/psychoedukation-und-coaching-adhs-im-erwachsenenalter-9783437227677.html"
 cta:
   title: "Was soll in Ihrem Arbeitsalltag leichter werden?"
   text: "Erzählen Sie mir im kostenfreien Erstgespräch, wo es gerade hakt. Angaben zu einer Diagnose brauche ich dafür nicht."
@@ -78,11 +81,21 @@ An solchen Situationen setzen wir im Coaching an.
 
 <h2 id="ablauf">So läuft das Coaching ab</h2>
 
-1. **Erstgespräch.** Sie schildern Ihr Anliegen, und wir klären, ob wir zusammenpassen. Das Gespräch ist kostenfrei.
-2. **Ziel festlegen.** Wir wählen eine konkrete Situation aus Ihrem Job und halten fest, woran Sie eine Verbesserung merken.
-3. **Ausprobieren.** Zwischen den Terminen testen Sie eine Veränderung im Alltag. Was nicht passt, ändern wir.
-4. **Beibehalten.** Am Ende steht ein kurzer Plan mit dem, was für Sie funktioniert.
+Ich arbeite nach dem Coaching-Konzept aus dem Manual „Psychoedukation und Coaching ADHS im Erwachsenenalter“ von D’Amelio, Retz, Philipsen und Rösler. Es führt in acht Stufen vom Anliegen zum Ergebnis. Den Schwerpunkt lege ich auf Ihren Beruf. Wir nehmen uns immer nur ein Vorhaben auf einmal vor.
+
+1. **Orientierung.** Wir klären Ihr Anliegen, sammeln, wo es im Job hakt, und wählen ein Thema aus.
+2. **Ressourcen.** Wir schauen, welche Stärken und Unterstützung Sie schon haben.
+3. **Ist-Zustand.** Wir beschreiben die Situation genau und suchen nach den Gründen.
+4. **Soll-Zustand.** Sie legen fest, was Sie erreichen möchten.
+5. **Planung.** Wir erarbeiten Schritte, die zu Ihrem Arbeitsalltag passen.
+6. **Umsetzung.** Sie setzen die Schritte im Alltag um.
+7. **Zielerreichung.** Wir prüfen gemeinsam, ob das Ziel erreicht ist.
+8. **Stabilisierung.** Wir sichern, was funktioniert, damit es auch nach dem Coaching trägt.
+
+Vorab lernen wir uns in einem kostenfreien Erstgespräch kennen.
 
 ## Wer Sie begleitet
 
-Ich bin Bea Eder, Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie. Über 20 Jahre habe ich in der Personalarbeit Mitarbeitende und Führungskräfte begleitet, seit 2013 arbeite ich auch als Trainerin, Beraterin und Coach. Ich kenne deshalb beide Seiten: was Menschen brauchen, um gut zu arbeiten, und was im Betrieb machbar ist. [Mehr über mich](/ueber-bea/).
+Ich bin Bea Eder, Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie. Über 20 Jahre habe ich in der Personalarbeit Mitarbeitende und Führungskräfte begleitet, seit 2013 arbeite ich auch als Trainerin, Beraterin und Coach. Ich kenne deshalb beide Seiten: was Menschen brauchen, um gut zu arbeiten, und was im Betrieb machbar ist.
+
+Das Thema ADHS kenne ich außerdem aus meinem familiären Umfeld sehr gut. Deshalb kann ich die Herausforderungen gut nachvollziehen und unterstütze Sie gerne dabei, Ihren Weg im Beruf zu finden. [Mehr über mich](/ueber-bea/).
