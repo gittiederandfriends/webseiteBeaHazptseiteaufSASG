@@ -9,8 +9,8 @@
   --band-abstand: clamp(48px, 6vw, 80px);
   --textbreite: 860px;
   --kasten-innen: clamp(24px, 3vw, 36px);
-  --kasten-schatten: rgb(22 90 148 / .42);
-  --kasten-schatten-aktiv: rgb(22 90 148 / .6);
+  --kasten-schatten: rgb(154 79 51 / .58);
+  --kasten-schatten-aktiv: rgb(154 79 51 / .8);
 }
 
 /* Abschnitt: Der Schatten zieht die Farbe bis an beide Bildschirmränder, clip-path schneidet ihn oben und unten ab. */
@@ -50,7 +50,7 @@
   border-radius: 50%;
 }
 
-/* Kästen: weiß, ohne Rahmen und Goldkante, Schatten gleichmäßig rundum im Blau der Marke (--accent) */
+/* Kästen: weiß, ohne Rahmen und Goldkante, Schatten gleichmäßig rundum im Rotbraun der Marke (--terra) */
 .design-baender :is(.card, .ref-case, .ref-quote, .prose blockquote) {
   border: 0;
   border-radius: 8px;

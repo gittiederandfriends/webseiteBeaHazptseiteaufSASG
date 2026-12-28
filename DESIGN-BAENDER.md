@@ -12,7 +12,7 @@ keine Bilder, Logos oder Texte.
 | Hintergrund | durchgehend `#F5F1EB` | Abschnitte über die volle Breite, `#FFFFFF` und `#F4F4F4` im Wechsel | ebenso, gleiche Farbwerte |
 | Kopfleiste | `#FAF6EE` | weiß | weiß |
 | Fußzeile | `#F5F1EB` | `#F4F4F4` | `#F4F4F4` |
-| Kästen | beige mit Rahmen und goldener Oberkante | weiß, ohne Rahmen und Goldkante, Ecken 8 px, Innenabstand 24 bis 36 px, Schatten rundum im Marken-Blau `#165A94` (42 %, 10 px weich) | ebenso, Schatten grau |
+| Kästen | beige mit Rahmen und goldener Oberkante | weiß, ohne Rahmen und Goldkante, Ecken 8 px, Innenabstand 24 bis 36 px, Schatten rundum im Rotbraun der Marke `#9A4F33` (58 %, 10 px weich) | ebenso, Schatten grau |
 | Abstand oben und unten im Abschnitt | uneinheitlich | 48 bis 80 px je nach Bildschirm | 70 px |
 | Textbreite | bis 1056 px | höchstens 860 px | etwa 950 px |
 | Schaltflächen im Inhalt | leicht gerundet | ganz rund | ganz rund |
@@ -26,7 +26,7 @@ keine Bilder, Logos oder Texte.
 2. Jede Überschrift der Ebene 2 (`##`) beginnt einen neuen Abschnitt. Die Farbe wird automatisch vergeben.
 3. Ablauf, Referenzen, „Häufige Fragen“ und „Weiterlesen“ sind je ein eigener Abschnitt und zählen im Wechsel mit.
 4. Quellen gehören zum letzten Textabschnitt und behalten dessen Farbe.
-5. Kästen sind immer weiß, auf beiden Hintergründen, mit blauem Schatten auf allen vier Seiten (Wunsch von Bea Eder, 28.12.2026).
+5. Kästen sind immer weiß, auf beiden Hintergründen, mit rotbraunem Schatten auf allen vier Seiten (Wunsch von Bea Eder, 28.12.2026).
 
 ## Auf eine andere Seite übertragen
 
