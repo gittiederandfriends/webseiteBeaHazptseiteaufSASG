@@ -56,6 +56,9 @@
   border-radius: 50%;
 }
 
+/* Der Kreis liegt um das Bild herum, damit er die Ecken des Symbols nicht abschneidet. */
+.design-baender .page-icon img { display: block; width: 100%; height: 100%; }
+
 /* Kästen: flach in der Farbe des jeweils anderen Abschnitts, ohne Rahmen, Goldkante und Schatten */
 .design-baender :is(.card, .ref-case, .ref-quote, .prose blockquote, .kaesten li) {
   background: var(--kasten-farbe);
