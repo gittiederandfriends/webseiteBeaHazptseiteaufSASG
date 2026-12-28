@@ -1,6 +1,6 @@
 ---
 title: "Organisationsentwicklung in München | eder & friends"
-description: "Change, Teamentwicklung, Übernahme und Führungswechsel für Unternehmen in München. Diplom-Psychologin mit Integrationserfahrung, vor Ort bei Ihnen im Betrieb."
+description: "Change, Teamentwicklung, Übernahme und Führungswechsel für Unternehmen in München. Diplom-Psychologin mit Erfahrung in Change, Übernahme und Nachfolge."
 h1: "Organisationsentwicklung, Change und Teamentwicklung in München"
 eyebrow: "München und Umland"
 lead: "Ich begleite Unternehmen in München bei Übernahmen, Nachfolgen, Umstrukturierungen und neuer Führung: mit klaren Rollen, einem Blick auf die Menschen und einem Vorgehen, das im Alltag hält."
@@ -10,7 +10,7 @@ faq:
   - q: "Kommen Sie für Termine nach München?"
     a: "Ja. Ich komme zu Ihnen ins Büro, ins Werk oder an einen neutralen Ort Ihrer Wahl. Einzelne Gespräche und Nachtermine lassen sich auch per Video führen."
   - q: "Arbeiten Sie auch mit Konzernbereichen?"
-    a: "Ja. Ich habe selbst in einem Konzern Integrationen nach Firmenübernahmen verantwortet und kenne die Abstimmungswege zwischen Fachbereich, Personal und Geschäftsführung."
+    a: "Ja. Ich kenne Change- und Transformationsprozesse aus der Praxis, zuletzt in einem Anlagenbau-Unternehmen, und die Abstimmungswege zwischen Fachbereich, Personal und Geschäftsführung."
   - q: "Kann ich zuerst nur den Ist-Zustand klären lassen?"
     a: "Dafür gibt es den Integrations-Check: ein Tag vertrauliche Gespräche, ein Lagebild und drei nächste Schritte."
 ---
@@ -25,7 +25,7 @@ faq:
 
 ## Was ich mitbringe
 
-Ich bin Diplom-Psychologin und habe über 20 Jahre in der Personalarbeit gearbeitet, zuletzt in einem Anlagenbau-Konzern für die Integration nach Firmenübernahmen und für Change Management. Das heißt: Ich kenne die Lage der Fachbereiche, des Personalbereichs und der Geschäftsführung, und ich weiß, dass eine Integration nicht an Prozessdiagrammen scheitert, sondern daran, ob Menschen wissen, wer entscheidet und was von ihnen erwartet wird.
+Ich bin Diplom-Psychologin und bringe über 20 Jahre Erfahrung aus der Personalarbeit mit, zuletzt in einem Anlagenbau-Unternehmen. Change- und Transformationsprozesse, Firmenübernahmen und Nachfolge kenne ich aus der Praxis. Ich weiß, welche Fragen die Menschen in dieser Zeit beschäftigen und wie wichtig es ist, dass jemand sie früh beantwortet.
 
 ## Typische Anlässe
 

@@ -50,7 +50,7 @@ Auf Wunsch gibt es zusätzlich Team-Coaching oder ein Führungskräfte-Treffen m
 
 ## Was mich dafür qualifiziert
 
-Ich bin Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie, Changemanagerin und Beraterin für Führungskräfte. Ich habe über 20 Jahre in der Personalarbeit Führungskräfte begleitet und selbst eine Führungsrolle in einem Konzern ausgefüllt. Ich weiß, wie sich der Druck anfühlt.
+Ich bin Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie, Changemanagerin und Beraterin für Führungskräfte. Ich habe über 20 Jahre in der Personalarbeit Führungskräfte begleitet und selbst eine Führungsrolle in einem Anlagenbau-Unternehmen ausgefüllt. Ich weiß, wie sich der Druck anfühlt.
 
 ## Einbettung in den Prozess
 

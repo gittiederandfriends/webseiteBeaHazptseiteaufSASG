@@ -1,6 +1,6 @@
 ---
 title: "Integration nach Übernahme | eder & friends"
-description: "Begleitung nach Firmenübernahme, Fusion und Nachfolge: Rollen klären, Teams verbinden, Führungskräfte stärken. Diplom-Psychologin mit Integrationserfahrung."
+description: "Begleitung nach Firmenübernahme, Fusion und Nachfolge: Rollen klären, Teams verbinden. Diplom-Psychologin mit Erfahrung in Change, Übernahme und Nachfolge."
 h1: "Integration nach Übernahme"
 lead: "Nach der Unterschrift beginnt die eigentliche Arbeit: aus zwei Belegschaften eine Firma zu machen oder den Betrieb des Seniors zum Betrieb der Nachfolgerin. Ich begleite diesen Weg mit klaren Rollen, ehrlicher Kommunikation und dem Blick auf die Stärken beider Seiten."
 claim: "Aus zwei Firmen ein Team."

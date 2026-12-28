@@ -1,6 +1,6 @@
 ---
 title: "Über mich | Bea Eder, Diplom-Psychologin"
-description: "Bea Eder, Diplom-Psychologin und Changemanagerin: über 20 Jahre Personalarbeit, Integration nach Firmenübernahmen, seit 2013 selbstständig in Otterfing."
+description: "Bea Eder, Diplom-Psychologin und Changemanagerin: über 20 Jahre Personalarbeit, Erfahrung in Change, Übernahme und Nachfolge, seit 2013 selbstständig in Otterfing."
 h1: "Bea Eder – Diplom-Psychologin, Changemanagerin, Beraterin"
 eyebrow: "Über mich"
 lead: "Was Veränderung für Menschen bedeutet, habe ich über 20 Jahre in der Personalarbeit erlebt. Zuletzt habe ich Transformations- und Changeprozesse im Unternehmen begleitet.\n\nDaher weiß ich, wie oft Unternehmensziele, gute Zusammenarbeit im Team oder wichtige Veränderungen am Menschen scheitern. Wem wichtige Informationen fehlen, der kann nicht produktiv arbeiten. Wer sich nicht mitgenommen fühlt, sperrt sich vielleicht gegen das Neue. Wer überfordert ist, kann seine Leistung nicht bringen und wird vielleicht krank. All das kostet am Ende viel Geld. Als Psychologin habe ich die menschliche Seite immer im Blick.\n\nHeute bringe ich diese Erfahrung mit eder & friends zu Unternehmen in ganz Bayern."
@@ -18,7 +18,7 @@ faq:
 
 ## Mein Weg
 
-Ich habe Psychologie studiert (Diplom) und anschließend über 20 Jahre im Personalbereich gearbeitet: in einem Unternehmen der Markt- und Sozialforschung, in einer Kommunikationsagentur und zuletzt in einem Anlagenbau-Konzern. Ich war in unterschiedlichen Rollen tätig: als Referentin, als Generalistin, als Teamlead für Personalentwicklung, als Change Managerin und Projektverantwortliche in der Transformation. Die Themen reichten dabei von strategischer Ausrichtung bis Digitalisierung.
+Ich habe Psychologie studiert (Diplom) und anschließend über 20 Jahre im Personalbereich gearbeitet: in einem Unternehmen der Markt- und Sozialforschung, in einer Kommunikationsagentur und zuletzt in einem Anlagenbau-Unternehmen. Ich war in unterschiedlichen Rollen tätig: als Referentin, als Generalistin, als Teamlead für Personalentwicklung, als Change Managerin und Projektverantwortliche in der Transformation. Die Themen reichten dabei von strategischer Ausrichtung bis Digitalisierung.
 
 Seit 2013 bin ich zusätzlich freiberuflich als Trainerin, Beraterin und Coach selbstständig tätig. Ich habe in dieser Zeit Führungskräfte, Teams und ganze Organisationen begleitet, in Workshops, Coachings, Trainings und Konfliktklärungen.
 
