@@ -16,7 +16,7 @@ faq:
   - q: "Was ist der Unterschied zwischen Resilienztraining und Stressmanagement?"
     a: "Stressmanagement hilft, konkrete Belastungen zu erkennen und im Alltag mit ihnen umzugehen. Resilienztraining ergänzt das um die Frage, wie Menschen und Teams in schwierigen Phasen handlungsfähig bleiben und sich erholen können. Im Betrieb gehört dazu auch, veränderbare Ursachen in der Arbeitsorganisation anzugehen."
   - q: "Kann der Workshop bei uns vor Ort stattfinden?"
-    a: "Ja. Ich begleite Unternehmen vor Ort in ganz Bayern. Umfang und Teilnehmendenkreis stimmen wir auf Ihren Anlass ab."
+    a: "Ja. Mein Schwerpunkt liegt in Bayern, für Workshops komme ich aber auch zu Ihnen in ganz Deutschland. Auf Wunsch findet der Workshop online statt. Umfang und Teilnehmendenkreis stimmen wir auf Ihren Anlass ab."
   - q: "Wie spreche ich als Führungskraft mögliche Überlastung an?"
     a: "Sprechen Sie die Person vertraulich an und beschreiben Sie eine konkrete Beobachtung. Fragen Sie, was die Arbeit gerade erschwert und welche Unterstützung helfen würde. Vereinbaren Sie eine umsetzbare Entlastung und einen Zeitpunkt, an dem Sie nachfragen."
   - q: "Kann das Training zur Burnout-Prävention beitragen?"
