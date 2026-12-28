@@ -70,11 +70,15 @@ Hochleistungsteams unterscheiden sich von guten Teams weniger durch die Personen
 
 **Woran wir arbeiten:**
 
-- **Psychologische Sicherheit vertiefen:** Wie offen ist das Team wirklich? Wo wird noch geschwiegen?
-- **Konstruktiv streiten:** Unterschiedliche Sichtweisen nutzen, statt Harmonie zu schützen.
-- **Klarheit über Ziele und Rollen:** Damit alle wissen, wofür sie gemeinsam stehen.
-- **Entscheiden und Verantwortung übernehmen:** Schneller zu tragfähigen Entscheidungen kommen.
-- **Aus Erfahrung lernen:** Regelmäßige Rückblicke, die tatsächlich etwas verändern.
+<div class="kaesten">
+
+- **Psychologische Sicherheit vertiefen** Wie offen ist das Team wirklich? Wo wird noch geschwiegen?
+- **Konstruktiv streiten** Unterschiedliche Sichtweisen nutzen, statt Harmonie zu schützen.
+- **Klarheit über Ziele und Rollen** Damit alle wissen, wofür sie gemeinsam stehen.
+- **Entscheiden und Verantwortung übernehmen** Schneller zu tragfähigen Entscheidungen kommen.
+- **Aus Erfahrung lernen** Regelmäßige Rückblicke, die tatsächlich etwas verändern.
+
+</div>
 
 **Wie wir vorgehen:** Wir beginnen mit einer ehrlichen Standortbestimmung, auf Wunsch mit einer kurzen Befragung zur psychologischen Sicherheit im Team. Daraus entwickeln wir gemeinsam zwei oder drei Hebel, an denen das Team arbeiten will. In Workshops und begleitenden Terminen probiert das Team neue Formen der Zusammenarbeit aus und macht sie zur Gewohnheit.
 

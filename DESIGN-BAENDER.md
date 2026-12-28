@@ -1,6 +1,6 @@
 # Design „Bänder“: weiß und taupe im Wechsel
 
-Versuch vom 28.12.2026 auf Wunsch von Bea Eder, zuerst auf der Seite „Teamentwicklung“.
+Versuch vom 28.12.2026 auf Wunsch von Bea Eder, zuerst auf der Seite „Teamentwicklung“, danach auf allen sechs Leistungsseiten.
 Anlass: Auf der bisherigen Seite stört das viele Grau (durchgehend `#F5F1EB`).
 Vorbild im Stil ist https://comteamgroup.com/consulting/. Übernommen ist nur das Gestaltungsprinzip,
 keine Bilder, Logos oder Texte.
@@ -29,6 +29,21 @@ keine Bilder, Logos oder Texte.
 5. Kästen haben immer die Gegenfarbe: taupe auf weißen Abschnitten, weiß auf taupefarbenen. Das geschieht automatisch.
    Keine Schatten: Blau und Rotbraun wurden probiert und gefielen nicht (Bea Eder, 28.12.2026).
 6. Einen Kasten im Text schreibt man als Zitatblock: jede Zeile mit `> ` beginnen, die Überschrift mit `> ### `.
+7. Lange Abschnitte mit Kästen gliedern. Kurze Abschnitte und einfache Aufzählungen bleiben ohne Kasten, sonst wird es unruhig.
+   Eine Liste wird zum Raster, wenn sie so eingefasst ist (Leerzeilen sind nötig):
+
+   ```html
+   <div class="kaesten">
+
+   - **Überschrift** Text dazu
+   - **Überschrift** Text dazu
+
+   </div>
+   ```
+
+   Nummerierte Listen bekommen automatisch große goldene Ziffern. Geht das Fettgedruckte im Satz weiter
+   („**Fusion** zweier Firmen“), stattdessen `class="kaesten kaesten-satz"` nehmen, dann bleibt der Satz in einer Zeile.
+   Mehrere Zitatblöcke hintereinander trennt man mit `<!-- Trenner: neuer Kasten -->`.
 
 ## Auf eine andere Seite übertragen
 

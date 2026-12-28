@@ -4,6 +4,8 @@ description: "Organisationsberatung für Familienunternehmen in Bayern. Bea Eder
 h1: "Unternehmensnachfolge begleiten"
 lead: "Damit der Generationswechsel im Team gelingt."
 kind: angebot
+design: baender
+icon: nachfolge
 related: ["ratgeber/unternehmensnachfolge-fuehrung-und-team", "integrations-check"]
 process:
   title: "Meine Nachfolgeberatung in vier Schritten"
@@ -29,8 +31,12 @@ Wer entscheidet heute, und wer übernimmt diese Verantwortung künftig? Gemeinsa
 
 ## Wie die Übergabe im Alltag gelingt
 
+<div class="kaesten">
+
 - Erwartungen der bisherigen und der neuen Führung besprechen.
 - Zuständigkeiten und Grenzen für die Übergangszeit vereinbaren.
 - Das Team früh informieren und Rückfragen aufnehmen.
+
+</div>
 
 Im Erstgespräch schauen wir, welche dieser Aufgaben für Ihre Übergabe zuerst ansteht.

@@ -5,6 +5,8 @@ h1: "Integration nach Übernahme"
 lead: "Nach der Unterschrift beginnt die eigentliche Arbeit: aus zwei Belegschaften eine Firma zu machen oder den Betrieb des Seniors zum Betrieb der Nachfolgerin. Ich begleite diesen Weg mit klaren Rollen, ehrlicher Kommunikation und dem Blick auf die Stärken beider Seiten."
 claim: "Aus zwei Firmen ein Team."
 kind: hub
+design: baender
+icon: integration
 related: ["integrations-check", "ratgeber/post-merger-integration-erste-100-tage", "ratgeber/unternehmensnachfolge-fuehrung-und-team", "ratgeber/rollenklaerung-nach-der-uebernahme"]
 faq:
   - q: "Wann sollten wir Sie dazuholen?"
@@ -30,42 +32,54 @@ Das gilt nicht nur für den Kauf einer Firma. Auch bei einer **Nachfolge** wechs
 
 ## Woran Sie merken, dass es Zeit für Unterstützung ist
 
-- Mitarbeitende fragen: „Wer entscheidet das jetzt eigentlich?“
-- Es wird noch von „wir“ und „die“ gesprochen, auch Monate später.
-- Aufgaben werden doppelt gemacht oder fallen zwischen die Stühle.
-- Gute Leute kündigen oder werden auffällig still.
-- Führungskräfte sind selbst verunsichert und sollen trotzdem Halt geben.
+> - Mitarbeitende fragen: „Wer entscheidet das jetzt eigentlich?“
+> - Es wird noch von „wir“ und „die“ gesprochen, auch Monate später.
+> - Aufgaben werden doppelt gemacht oder fallen zwischen die Stühle.
+> - Gute Leute kündigen oder werden auffällig still.
+> - Führungskräfte sind selbst verunsichert und sollen trotzdem Halt geben.
 
 ## Wie ich begleite
 
 Mein Vorgehen folgt vier Schritten. Sie lassen sich je nach Lage kürzen oder vertiefen.
 
-### 1. Wertschätzen
+<!-- Trenner: neuer Kasten -->
 
-Beide Seiten erzählen, wann ihre Firma richtig gut war und was sie ausgemacht hat. Im Workshop „Das Beste aus beiden Firmen“ arbeite ich mit der Methode der wertschätzenden Erkundung (englisch: Appreciative Inquiry). Daraus entsteht, was die neue Firma bewusst mitnimmt. Wer seine Geschichte anerkannt sieht, kann sich leichter auf Neues einlassen. Die Methode ist durch Fallstudien gut dokumentiert. Einen Vergleich mit anderen Integrationsansätzen gibt es nicht, deshalb verspreche ich keine Wunder, sondern setze sie dort ein, wo sie sich bewährt hat.
+> ### 1. Wertschätzen
+>
+> Beide Seiten erzählen, wann ihre Firma richtig gut war und was sie ausgemacht hat. Im Workshop „Das Beste aus beiden Firmen“ arbeite ich mit der Methode der wertschätzenden Erkundung (englisch: Appreciative Inquiry). Daraus entsteht, was die neue Firma bewusst mitnimmt. Wer seine Geschichte anerkannt sieht, kann sich leichter auf Neues einlassen. Die Methode ist durch Fallstudien gut dokumentiert. Einen Vergleich mit anderen Integrationsansätzen gibt es nicht, deshalb verspreche ich keine Wunder, sondern setze sie dort ein, wo sie sich bewährt hat.
 
-### 2. Klarheit schaffen
+<!-- Trenner: neuer Kasten -->
 
-Nach einer Übernahme fallen Aufgabe, Befugnis und Verantwortung oft auseinander. Gemeinsam mit den Teams klären wir:
+> ### 2. Klarheit schaffen
+>
+> Nach einer Übernahme fallen Aufgabe, Befugnis und Verantwortung oft auseinander. Gemeinsam mit den Teams klären wir:
+>
+> - **Rollen-Steckbriefe:** Aufgabe, Entscheidungsbefugnis, Verantwortung, Erwartungen, Schnittstellen.
+> - **Entscheidungsmatrix:** Wer entscheidet, wer wirkt mit, wer wird informiert?
+> - **Rollenzuschnitt nach Stärken:** Wer bringt was mit, und wer ergänzt wen?
 
-- **Rollen-Steckbriefe:** Aufgabe, Entscheidungsbefugnis, Verantwortung, Erwartungen, Schnittstellen.
-- **Entscheidungsmatrix:** Wer entscheidet, wer wirkt mit, wer wird informiert?
-- **Rollenzuschnitt nach Stärken:** Wer bringt was mit, und wer ergänzt wen?
+<!-- Trenner: neuer Kasten -->
 
-### 3. Selbstführung stärken
+> ### 3. Selbstführung stärken
+>
+> Führungskräfte stecken in einer Doppelrolle: Sie sind selbst betroffen (eigene Stelle, neue Chefin, neue Regeln) und sollen ihrem Team Halt geben. In Einzelcoachings oder im Führungskräfte-Workshop klären wir die eigene Rolle, den Umgang mit Unsicherheit und die Frage, was das Team künftig selbst entscheiden darf. Mehr dazu unter [Führungskräfte in Veränderung begleiten](/fuehrungskraefte-begleiten/).
 
-Führungskräfte stecken in einer Doppelrolle: Sie sind selbst betroffen (eigene Stelle, neue Chefin, neue Regeln) und sollen ihrem Team Halt geben. In Einzelcoachings oder im Führungskräfte-Workshop klären wir die eigene Rolle, den Umgang mit Unsicherheit und die Frage, was das Team künftig selbst entscheiden darf. Mehr dazu unter [Führungskräfte in Veränderung begleiten](/fuehrungskraefte-begleiten/).
+<!-- Trenner: neuer Kasten -->
 
-### 4. Verankern
-
-Nach etwa 90 Tagen prüfen wir gemeinsam: Funktioniert die neue Rollenverteilung im Alltag? Was braucht noch Klärung? So wird aus dem Workshop-Ergebnis eine gelebte Arbeitsweise.
+> ### 4. Verankern
+>
+> Nach etwa 90 Tagen prüfen wir gemeinsam: Funktioniert die neue Rollenverteilung im Alltag? Was braucht noch Klärung? So wird aus dem Workshop-Ergebnis eine gelebte Arbeitsweise.
 
 ## Typische Anlässe
+
+<div class="kaesten kaesten-satz">
 
 - **Zukauf oder Verkauf** eines Unternehmens oder Unternehmensteils
 - **Fusion** zweier Firmen oder Zusammenlegung von Standorten und Abteilungen
 - **Nachfolge in der Geschäftsführung**: in der Familie, intern oder an Externe
 - **Führungswechsel** an der Spitze eines Bereichs
+
+</div>
 
 ## Was Sie davon haben
 
