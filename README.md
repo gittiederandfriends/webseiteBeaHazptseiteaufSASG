@@ -19,7 +19,7 @@ Das Aussehen steht in `src/styles/site.css`, die Vorlagen in `src/layouts/` und 
 
 ## Design „Bänder“ (weiß und taupe im Wechsel)
 
-Einzelne Seiten können auf das hellere Design umgestellt werden: `design: baender` in die Kopfdaten. Regeln, Farbwerte und Schritte: [`DESIGN-BAENDER.md`](DESIGN-BAENDER.md).
+Alle Seiten haben das Design mit weißen und taupefarbenen Abschnitten im Wechsel. Regeln, Farbwerte und Ausnahmen: [`DESIGN-BAENDER.md`](DESIGN-BAENDER.md).
 
 ## Übergangsdomain und Livegang
 
