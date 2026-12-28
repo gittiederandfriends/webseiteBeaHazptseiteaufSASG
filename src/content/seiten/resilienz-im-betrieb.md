@@ -8,7 +8,7 @@ lead: "Ich berate Einzelpersonen und Teams in Unternehmen in Bayern dabei, ihre 
 kind: angebot
 icon: resilienz
 updated: "2026-12-17"
-related: ["fuehrungskraefte-begleiten", "teamentwicklung", "ratgeber/psychologische-sicherheit-im-team"]
+related: ["adhs-im-beruf", "fuehrungskraefte-begleiten", "teamentwicklung", "ratgeber/psychologische-sicherheit-im-team"]
 faq:
   - q: "Für wen eignen sich Resilienzberatung und Resilienztraining?"
     a: "Für Mitarbeitende, Führungskräfte und Teams, die unter Druck handlungsfähig bleiben oder nach einer Veränderung neue Routinen entwickeln wollen. Im Erstgespräch klären wir, ob Einzelberatung, Teamberatung oder Training sinnvoll ist."
@@ -31,6 +31,7 @@ cta:
 <div class="actions">
   <a class="btn" href="/kontakt/#kontakt-und-erstgespraech">Beratung oder Training anfragen</a>
   <a class="btn btn-ghost" href="#formate">Formate ansehen</a>
+  <a class="btn btn-ghost" href="/adhs-im-beruf/">ADHS-Coaching im Beruf</a>
 </div>
 
 ## Wann Resilienz im Betrieb zum Thema wird
@@ -43,6 +44,14 @@ Aufgaben stapeln sich, Zuständigkeiten wechseln oder die nächste Veränderung 
 - **Veränderung** Nach einem Umbau oder einer Übernahme sind Rolle, Entscheidungsspielraum und Arbeitslast unklar.
 - **Führung** Eine Führungskraft bemerkt Rückzug oder mehr Konflikte und sucht einen guten Einstieg ins Gespräch.
 
+</div>
+
+## ADHS-Coaching im Beruf
+
+Viele Aufgaben gleichzeitig, ständige Unterbrechungen, wenig Struktur: Mit ADHS kostet das im Job oft besonders viel Kraft. Dafür biete ich ein eigenes Einzelcoaching an, für Mitarbeitende und für Führungskräfte.
+
+<div class="actions">
+  <a class="btn" href="/adhs-im-beruf/">Zum ADHS-Coaching im Beruf</a>
 </div>
 
 ## Resilienztraining als Kompetenzaufbau
