@@ -32,6 +32,7 @@ cta:
 <div class="actions">
   <a class="btn" href="/kontakt/#kontakt-und-erstgespraech">Beratung oder Training anfragen</a>
   <a class="btn btn-ghost" href="#formate">Formate ansehen</a>
+  <a class="btn btn-ghost" href="/adhs-im-beruf/">ADHS-Coaching im Beruf</a>
 </div>
 
 ## Wann Resilienz im Betrieb zum Thema wird
@@ -44,6 +45,14 @@ Aufgaben stapeln sich, Zuständigkeiten wechseln oder die nächste Veränderung 
 - **Veränderung** Nach einem Umbau oder einer Übernahme sind Rolle, Entscheidungsspielraum und Arbeitslast unklar.
 - **Führung** Eine Führungskraft bemerkt Rückzug oder mehr Konflikte und sucht einen guten Einstieg ins Gespräch.
 
+</div>
+
+## ADHS-Coaching im Beruf
+
+Viele Aufgaben gleichzeitig, ständige Unterbrechungen, wenig Struktur: Mit ADHS kostet das im Job oft besonders viel Kraft. Dafür biete ich ein eigenes Einzelcoaching an, für Mitarbeitende und für Führungskräfte.
+
+<div class="actions">
+  <a class="btn" href="/adhs-im-beruf/">Zum ADHS-Coaching im Beruf</a>
 </div>
 
 ## Resilienztraining als Kompetenzaufbau
@@ -101,14 +110,6 @@ Resilienz zeigt sich darin, wie Menschen und Teams auf Belastung reagieren, sich
     <h3>Resilienzberatung für Teams</h3>
     <p>Wir klären anhand typischer Situationen, wie das Team unter Druck Prioritäten setzt, Hilfe organisiert und Konflikte anspricht. Wenn Aufgaben, Übergaben oder Entscheidungswege regelmäßig Stress erzeugen, beziehen wir diese Abläufe ein.</p>
   </section>
-</div>
-
-## ADHS-Coaching im Beruf
-
-Viele Aufgaben gleichzeitig, ständige Unterbrechungen, wenig Struktur: Mit ADHS kostet das im Job oft besonders viel Kraft. Dafür biete ich ein eigenes Einzelcoaching an, für Mitarbeitende und für Führungskräfte.
-
-<div class="actions">
-  <a class="btn" href="/adhs-im-beruf/">Zum ADHS-Coaching im Beruf</a>
 </div>
 
 ## Wie die Zusammenarbeit abläuft
