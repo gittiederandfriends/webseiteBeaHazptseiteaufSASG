@@ -10,7 +10,7 @@ faq:
   - q: "Kommen Sie für Termine nach München?"
     a: "Ja. Ich komme zu Ihnen ins Büro, ins Werk oder an einen neutralen Ort Ihrer Wahl. Einzelne Gespräche und Nachtermine lassen sich auch per Video führen."
   - q: "Arbeiten Sie auch mit Konzernbereichen?"
-    a: "Ja. Ich war selbst in einem mittelständischen Unternehmen für Change Management verantwortlich und kenne die Abstimmungswege zwischen Fachbereich, Personal und Geschäftsführung."
+    a: "Ja. Ich war selbst in einem Anlagenbau-Unternehmen für Change Management verantwortlich und kenne die Abstimmungswege zwischen Fachbereich, Personal und Geschäftsführung."
   - q: "Kann ich zuerst nur den Ist-Zustand klären lassen?"
     a: "Dafür gibt es den Integrations-Check: ein Tag vertrauliche Gespräche, ein Lagebild und drei nächste Schritte."
 ---
@@ -25,7 +25,7 @@ faq:
 
 ## Was ich mitbringe
 
-Ich bin Diplom-Psychologin und habe über 20 Jahre in der Personalarbeit gearbeitet, zuletzt war ich in einem mittelständischen Unternehmen für Change Management verantwortlich. Das heißt: Ich kenne die Lage der Fachbereiche, des Personalbereichs und der Geschäftsführung, und ich weiß, dass eine Veränderung nicht an Prozessdiagrammen scheitert, sondern daran, ob Menschen wissen, wer entscheidet und was von ihnen erwartet wird.
+Ich bin Diplom-Psychologin und habe über 20 Jahre in der Personalarbeit gearbeitet, zuletzt war ich in einem Anlagenbau-Unternehmen für Change Management verantwortlich. Das heißt: Ich kenne die Lage der Fachbereiche, des Personalbereichs und der Geschäftsführung, und ich weiß, dass eine Veränderung nicht an Prozessdiagrammen scheitert, sondern daran, ob Menschen wissen, wer entscheidet und was von ihnen erwartet wird.
 
 ## Typische Anlässe
 
