@@ -3,7 +3,7 @@ title: "Über mich | Bea Eder, Diplom-Psychologin"
 description: "Bea Eder, Diplom-Psychologin und Changemanagerin: über 20 Jahre Personalarbeit, Integration nach Firmenübernahmen, seit 2013 selbstständig in Otterfing."
 h1: "Bea Eder – Diplom-Psychologin, Changemanagerin, Beraterin"
 eyebrow: "Über mich"
-lead: "Was Veränderung für Menschen im Unternehmen bedeutet, habe ich über 20 Jahre in der Personalarbeit erlebt. Zuletzt habe ich Transformations- und Changeprozesse verantwortet.\n\nDaher weiß ich, wie oft Unternehmensziele, gute Zusammenarbeit im Team oder wichtige Veränderungen am Menschen scheitern. Am Ende kostet das viel Geld, weil Menschen unproduktiv oder im Widerstand sind. Als Psychologin habe ich die menschliche Seite immer im Blick.\n\nHeute bringe ich diese Erfahrung mit eder & friends zu Unternehmen in ganz Bayern."
+lead: "Was Veränderung für Menschen im Unternehmen bedeutet, habe ich über 20 Jahre in der Personalarbeit erlebt. Zuletzt habe ich Transformations- und Changeprozesse verantwortet.\n\nDaher weiß ich, wie oft Unternehmensziele, gute Zusammenarbeit im Team oder wichtige Veränderungen am Menschen scheitern. Wem wichtige Informationen fehlen, der kann nicht produktiv arbeiten. Wer sich nicht mitgenommen fühlt, geht in den Widerstand. Beides kostet am Ende viel Geld. Als Psychologin habe ich die menschliche Seite immer im Blick.\n\nHeute bringe ich diese Erfahrung mit eder & friends zu Unternehmen in ganz Bayern."
 kind: info
 portrait:
   src: "/img/bea.jpg"
