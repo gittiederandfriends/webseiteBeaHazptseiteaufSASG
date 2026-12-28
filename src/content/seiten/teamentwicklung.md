@@ -91,6 +91,6 @@ Hochleistungsteams unterscheiden sich von guten Teams weniger durch die Personen
 - Teams nach Übernahmen, Umstrukturierungen oder Führungswechseln
 - Gut funktionierende Teams, die den nächsten Schritt Richtung Hochleistungsteam gehen wollen
 
-## Vor Ort in Bayern, online in ganz Deutschland
+## In Bayern zu Hause, deutschlandweit für Sie da
 
-Wir arbeiten in ganz Bayern vor Ort, mit kurzen Wegen im [Oberland](/organisationsentwicklung-oberland/), in [München](/organisationsentwicklung-muenchen/) und in [Rosenheim](/organisationsentwicklung-rosenheim/). Teams in ganz Deutschland können uns online oder vor Ort buchen.
+Unser Schwerpunkt liegt in Bayern, vor allem in der Metropolregion [München](/organisationsentwicklung-muenchen/), im [Oberland](/organisationsentwicklung-oberland/) und in [Rosenheim](/organisationsentwicklung-rosenheim/). Für Workshops, Trainings und Coachings kommen wir auch zu Ihnen in ganz Deutschland oder arbeiten online mit Ihnen.
