@@ -10,6 +10,12 @@
       "bio": "Andrea verbindet einen mathematischen Hintergrund mit langjähriger Führungserfahrung. Seit 2014 begleitet sie Menschen und Organisationen in Veränderung. Ihre Schwerpunkte sind Positive Psychologie und Neurobiologie."
     },
     {
+      "name": "Josef Maiwald",
+      "role": "Systemisches Konsensieren, Betriebliches Gesundheitsmanagement und Organisationsberatung",
+      "photo": "/img/josef-maiwald.jpg",
+      "bio": "Josef Maiwald ist Ausbilder für die Prozessmethode des Systemischen Konsensierens, Mitbegründer von IsyKonsens Deutschland (Institut für Systemisches Konsensieren) sowie Mitglied im Methodenbeirat von IsyKonsens International, Graz. Als Psychologe hat er sich auf die Bereiche Personalentwicklung, Führungskräfteentwicklung, Betriebliches Gesundheitsmanagement, Kooperationsmanagement und Ressourcenmanagement spezialisiert. Besonders wichtig sind ihm werteorientiertes Arbeiten sowie die Kerngedanken der Positiven Psychologie bzw. des Positive Leadership."
+    },
+    {
       "name": "Simon Eder",
       "role": "Teambuilding auf dem Segelboot",
       "bio": "Er weiß aus der Praxis, wie man ein Team führt. Beim Teambuilding auf dem Segelboot erleben Teams, wie klare Rollen, gute Abstimmung und Verantwortung die Zusammenarbeit an Bord und im Betrieb verbessern.",
@@ -21,12 +27,6 @@
         "url": "https://numberger-gmbh.de/",
         "after": " mit."
       }
-    },
-    {
-      "name": "Josef Maiwald",
-      "role": "Systemisches Konsensieren, Betriebliches Gesundheitsmanagement und Organisationsberatung",
-      "photo": "/img/josef-maiwald.jpg",
-      "bio": "Josef Maiwald ist Ausbilder für die Prozessmethode des Systemischen Konsensierens, Mitbegründer von IsyKonsens Deutschland (Institut für Systemisches Konsensieren) sowie Mitglied im Methodenbeirat von IsyKonsens International, Graz. Als Psychologe hat er sich auf die Bereiche Personalentwicklung, Führungskräfteentwicklung, Betriebliches Gesundheitsmanagement, Kooperationsmanagement und Ressourcenmanagement spezialisiert. Besonders wichtig sind ihm werteorientiertes Arbeiten sowie die Kerngedanken der Positiven Psychologie bzw. des Positive Leadership."
     }
   ],
   "description": "Die Menschen im Netzwerk von eder & friends und ihre Erfahrung in Beratung, Führung und Teamentwicklung."
