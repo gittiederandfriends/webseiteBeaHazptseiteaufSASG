@@ -5,6 +5,7 @@ h1: "Teamentwicklung und Konfliktklärung"
 claim: "Damit Zusammenarbeit auch unter Druck gelingt. Und damit gute Teams noch besser werden."
 lead: "Manche Teams stecken fest: Konflikte kehren wieder, Gespräche werden vorsichtig, Energie geht in Reibung statt in Arbeit. Andere Teams laufen gut und wollen trotzdem mehr: schneller entscheiden, offener streiten, gemeinsam wachsen. Beide Situationen brauchen etwas anderes. Und in beiden geht es um dieselbe Grundlage: [psychologische Sicherheit](/ratgeber/psychologische-sicherheit-im-team/). Also das Vertrauen, dass man im Team Fragen stellen, Fehler ansprechen und widersprechen kann, ohne dafür Nachteile zu befürchten."
 kind: angebot
+icon: team
 related: ["ratgeber/psychologische-sicherheit-im-team", "fuehrungskraefte-begleiten", "uebernahme-nachfolge", "organisationsentwicklung-oberland"]
 cta:
   title: "Ob Konflikt oder nächster Entwicklungsschritt"
@@ -44,13 +45,13 @@ sources:
 
 Konflikte gehören zur Zusammenarbeit. Schwierig wird es, wenn sie nicht mehr offen besprochen werden. Dann entstehen Lager, Informationen fließen nicht mehr, und Meetings werden zur Pflichtübung. Oft steckt dahinter kein böser Wille, sondern unklare Rollen, ungeklärte Erwartungen oder Veränderungen wie eine Nachfolge, eine Übernahme oder eine neue Führungskraft.
 
-**Typische Anzeichen:**
-
-- Dieselben Themen tauchen immer wieder auf, ohne dass sich etwas ändert.
-- Wichtiges wird auf dem Flur besprochen, nicht im Meeting.
-- Einzelne ziehen sich zurück oder sagen nur noch das Nötigste.
-- Fehler werden versteckt statt besprochen.
-- Entscheidungen werden getroffen und anschließend still unterlaufen.
+> ### Typische Anzeichen
+>
+> - Dieselben Themen tauchen immer wieder auf, ohne dass sich etwas ändert.
+> - Wichtiges wird auf dem Flur besprochen, nicht im Meeting.
+> - Einzelne ziehen sich zurück oder sagen nur noch das Nötigste.
+> - Fehler werden versteckt statt besprochen.
+> - Entscheidungen werden getroffen und anschließend still unterlaufen.
 
 **Wie wir vorgehen:** Zuerst hören wir zu, in Einzelgesprächen oder kleinen Runden. So wird sichtbar, worum es wirklich geht. In einem moderierten Klärungsworkshop bringen wir die Perspektiven an einen Tisch. Dabei sorgen wir für einen Rahmen, in dem auch Unbequemes gesagt werden kann. Das ist der erste Schritt zurück zu psychologischer Sicherheit: Wer erlebt, dass ein offenes Wort nicht bestraft wird, traut sich beim nächsten Mal wieder.
 
@@ -68,11 +69,15 @@ Hochleistungsteams unterscheiden sich von guten Teams weniger durch die Personen
 
 **Woran wir arbeiten:**
 
-- **Psychologische Sicherheit vertiefen:** Wie offen ist das Team wirklich? Wo wird noch geschwiegen?
-- **Konstruktiv streiten:** Unterschiedliche Sichtweisen nutzen, statt Harmonie zu schützen.
-- **Klarheit über Ziele und Rollen:** Damit alle wissen, wofür sie gemeinsam stehen.
-- **Entscheiden und Verantwortung übernehmen:** Schneller zu tragfähigen Entscheidungen kommen.
-- **Aus Erfahrung lernen:** Regelmäßige Rückblicke, die tatsächlich etwas verändern.
+<div class="kaesten">
+
+- **Psychologische Sicherheit vertiefen** Wie offen ist das Team wirklich? Wo wird noch geschwiegen?
+- **Konstruktiv streiten** Unterschiedliche Sichtweisen nutzen, statt Harmonie zu schützen.
+- **Klarheit über Ziele und Rollen** Damit alle wissen, wofür sie gemeinsam stehen.
+- **Entscheiden und Verantwortung übernehmen** Schneller zu tragfähigen Entscheidungen kommen.
+- **Aus Erfahrung lernen** Regelmäßige Rückblicke, die tatsächlich etwas verändern.
+
+</div>
 
 **Wie wir vorgehen:** Wir beginnen mit einer ehrlichen Standortbestimmung, auf Wunsch mit einer kurzen Befragung zur psychologischen Sicherheit im Team. Daraus entwickeln wir gemeinsam zwei oder drei Hebel, an denen das Team arbeiten will. In Workshops und begleitenden Terminen probiert das Team neue Formen der Zusammenarbeit aus und macht sie zur Gewohnheit.
 

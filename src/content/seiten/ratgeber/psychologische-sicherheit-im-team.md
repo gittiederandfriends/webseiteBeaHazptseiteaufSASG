@@ -32,9 +32,13 @@ Bekannt wurde das Konzept auch durch Google. In der internen Studie „Project A
 
 ## Was es nicht ist
 
-- **Keine Konfliktvermeidung.** Teams mit hoher psychologischer Sicherheit streiten oft offener, aber sachlicher.
-- **Keine niedrigen Ansprüche.** Edmondson unterscheidet zwei Dimensionen: Verantwortung und Anspruch einerseits, Sicherheit andererseits. Erst beides zusammen führt zu Lernen und Leistung.
-- **Kein Dauerlob.** Es geht darum, dass Rückmeldung möglich ist, nicht dass sie immer positiv ist.
+<div class="kaesten">
+
+- **Keine Konfliktvermeidung** Teams mit hoher psychologischer Sicherheit streiten oft offener, aber sachlicher.
+- **Keine niedrigen Ansprüche** Edmondson unterscheidet zwei Dimensionen: Verantwortung und Anspruch einerseits, Sicherheit andererseits. Erst beides zusammen führt zu Lernen und Leistung.
+- **Kein Dauerlob** Es geht darum, dass Rückmeldung möglich ist, nicht dass sie immer positiv ist.
+
+</div>
 
 ## Warum sie nach einer Übernahme besonders zählt
 
@@ -50,13 +54,17 @@ Nach einer Übernahme oder Nachfolge ist Sicherheit knapp: Wer gilt hier etwas, 
 
 ## Sieben Hebel für Führungskräfte
 
-1. **Eigene Fehler benennen.** „Das habe ich falsch eingeschätzt.“ Ein Satz von Ihnen wirkt mehr als jedes Leitbild.
-2. **Auf schlechte Nachrichten ruhig reagieren.** Danken, Fragen stellen, erst dann bewerten. Die Reaktion beim ersten Mal entscheidet über das nächste Mal.
-3. **Fragen einladen.** Statt „Alles klar?“ besser „Was ist an diesem Vorhaben noch unklar oder riskant?“
-4. **Widerspruch würdigen.** „Danke, dass du das sagst, das hilft mir.“ Auch wenn Sie anders entscheiden.
-5. **Entscheidungen erklären.** Wenn Menschen verstehen, warum so entschieden wurde, bleibt das Vertrauen auch bei Gegenwind.
-6. **Rückmeldung zur Routine machen.** Kurze Rückblicke nach Projekten: Was lief gut, was lief schief, was lernen wir?
-7. **Verantwortung teilen.** Entscheidungsspielräume klar machen: Wer entscheidet, wer wirkt mit, wer wird informiert? Siehe [Rollenklärung nach der Übernahme](/ratgeber/rollenklaerung-nach-der-uebernahme/).
+<div class="kaesten">
+
+1. **Eigene Fehler benennen** „Das habe ich falsch eingeschätzt.“ Ein Satz von Ihnen wirkt mehr als jedes Leitbild.
+2. **Auf schlechte Nachrichten ruhig reagieren** Danken, Fragen stellen, erst dann bewerten. Die Reaktion beim ersten Mal entscheidet über das nächste Mal.
+3. **Fragen einladen** Statt „Alles klar?“ besser „Was ist an diesem Vorhaben noch unklar oder riskant?“
+4. **Widerspruch würdigen** „Danke, dass du das sagst, das hilft mir.“ Auch wenn Sie anders entscheiden.
+5. **Entscheidungen erklären** Wenn Menschen verstehen, warum so entschieden wurde, bleibt das Vertrauen auch bei Gegenwind.
+6. **Rückmeldung zur Routine machen** Kurze Rückblicke nach Projekten: Was lief gut, was lief schief, was lernen wir?
+7. **Verantwortung teilen** Entscheidungsspielräume klar machen: Wer entscheidet, wer wirkt mit, wer wird informiert? Siehe [Rollenklärung nach der Übernahme](/ratgeber/rollenklaerung-nach-der-uebernahme/).
+
+</div>
 
 ## Eine 15-Minuten-Übung für Ihr nächstes Teammeeting
 

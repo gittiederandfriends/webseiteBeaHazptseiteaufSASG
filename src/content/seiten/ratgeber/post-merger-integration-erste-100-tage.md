@@ -28,10 +28,14 @@ Der Beratungsansatz „Post Merger Integration“ (kurz PMI, Zusammenführung na
 
 ## Vor dem Start: Woche 0
 
-- **Verantwortung klären:** Wer führt die Integration, mit welcher Befugnis?
-- **Schlüsselpersonen identifizieren:** Wer hält Wissen, Kundenbeziehungen und Teams zusammen? Mit diesen Personen früh persönlich sprechen.
-- **Kommunikationsplan:** Was wird wann, durch wen und wie gesagt? Auch: Was wissen wir noch nicht?
-- **Erste Rollenfragen klären:** Wer entscheidet in den ersten Wochen was? Eine einfache Übergangsregel genügt.
+<div class="kaesten">
+
+- **Verantwortung klären** Wer führt die Integration, mit welcher Befugnis?
+- **Schlüsselpersonen identifizieren** Wer hält Wissen, Kundenbeziehungen und Teams zusammen? Mit diesen Personen früh persönlich sprechen.
+- **Kommunikationsplan** Was wird wann, durch wen und wie gesagt? Auch: Was wissen wir noch nicht?
+- **Erste Rollenfragen klären** Wer entscheidet in den ersten Wochen was? Eine einfache Übergangsregel genügt.
+
+</div>
 
 ## Tag 1 bis 30: zuhören und Orientierung geben
 
@@ -50,10 +54,14 @@ Der Beratungsansatz „Post Merger Integration“ (kurz PMI, Zusammenführung na
 
 ## Tag 61 bis 100: verankern und prüfen
 
-- **Gemeinsame Arbeitsweise vereinbaren:** Meetingrhythmus, Abstimmung, Umgang mit Fehlern.
-- **Rückmeldung einholen:** kurze Befragung oder Gespräche. Was läuft, was nicht?
-- **Nachsteuern:** Rollen anpassen, offene Konflikte klären.
-- **Zwischenbilanz:** Funktioniert das Miteinander im Alltag? Was braucht noch Aufmerksamkeit?
+<div class="kaesten">
+
+- **Gemeinsame Arbeitsweise vereinbaren** Meetingrhythmus, Abstimmung, Umgang mit Fehlern.
+- **Rückmeldung einholen** Kurze Befragung oder Gespräche. Was läuft, was nicht?
+- **Nachsteuern** Rollen anpassen, offene Konflikte klären.
+- **Zwischenbilanz** Funktioniert das Miteinander im Alltag? Was braucht noch Aufmerksamkeit?
+
+</div>
 
 ## Checkliste für die Geschäftsführung
 
@@ -69,11 +77,15 @@ Der Beratungsansatz „Post Merger Integration“ (kurz PMI, Zusammenführung na
 
 ## Typische Fehler
 
-- **„Wir machen es künftig wie wir“:** Wenn eine Seite zum Standard erklärt wird, fühlt sich die andere abgewertet. Besser: bewusst entscheiden, was von welcher Seite bleibt.
-- **Zu spät informieren:** Wer nichts hört, glaubt das Schlimmste.
-- **Rollen offen lassen:** Unklare Zuständigkeiten kosten Zeit, Nerven und Kunden.
-- **Führungskräfte vergessen:** Wer das Team trägt, braucht selbst Halt.
-- **Keine Überprüfung:** Ohne Rückblick bleibt vieles Annahme.
+<div class="kaesten">
+
+- **„Wir machen es künftig wie wir“** Wenn eine Seite zum Standard erklärt wird, fühlt sich die andere abgewertet. Besser: bewusst entscheiden, was von welcher Seite bleibt.
+- **Zu spät informieren** Wer nichts hört, glaubt das Schlimmste.
+- **Rollen offen lassen** Unklare Zuständigkeiten kosten Zeit, Nerven und Kunden.
+- **Führungskräfte vergessen** Wer das Team trägt, braucht selbst Halt.
+- **Keine Überprüfung** Ohne Rückblick bleibt vieles Annahme.
+
+</div>
 
 ## Wie ich unterstütze
 

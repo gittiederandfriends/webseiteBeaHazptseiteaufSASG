@@ -6,6 +6,7 @@ eyebrow: "Resilienz und Gesundheit im Betrieb · Bayern"
 claim: "Resilienz entwickeln und im Alltag einsetzen."
 lead: "Ich berate Einzelpersonen und Teams in Unternehmen in Bayern dabei, ihre Resilienz zu stärken. In Beratung, Coaching und Training bauen Sie Fähigkeiten wie Selbstmitgefühl, Emotionsregulation und soziale Unterstützung auf. Gemeinsam klären wir, wie Sie diese im Alltag anwenden und welche Arbeitsbedingungen das begünstigen."
 kind: angebot
+icon: resilienz
 updated: "2026-12-17"
 related: ["fuehrungskraefte-begleiten", "teamentwicklung", "ratgeber/psychologische-sicherheit-im-team"]
 faq:
@@ -36,17 +37,25 @@ cta:
 
 Aufgaben stapeln sich, Zuständigkeiten wechseln oder die nächste Veränderung beginnt, bevor die letzte verarbeitet ist. Mehrere Wochen lang springt immer dieselbe Person ein. Im Teammeeting sagt trotzdem niemand, was liegen bleibt. An solchen Situationen lässt sich konkret arbeiten.
 
-- **Dauerstress:** Unterbrechungen und wechselnde Prioritäten lassen kaum Zeit für konzentrierte Arbeit.
-- **Veränderung:** Nach einem Umbau oder einer Übernahme sind Rolle, Entscheidungsspielraum und Arbeitslast unklar.
-- **Führung:** Eine Führungskraft bemerkt Rückzug oder mehr Konflikte und sucht einen guten Einstieg ins Gespräch.
+<div class="kaesten">
+
+- **Dauerstress** Unterbrechungen und wechselnde Prioritäten lassen kaum Zeit für konzentrierte Arbeit.
+- **Veränderung** Nach einem Umbau oder einer Übernahme sind Rolle, Entscheidungsspielraum und Arbeitslast unklar.
+- **Führung** Eine Führungskraft bemerkt Rückzug oder mehr Konflikte und sucht einen guten Einstieg ins Gespräch.
+
+</div>
 
 ## Resilienztraining als Kompetenzaufbau
 
 Im Resilienztraining üben Sie Fähigkeiten, die auch in ruhigen Phasen wachsen können. Wir arbeiten mit Situationen aus Ihrem Berufsalltag und nehmen uns Zeit, neue Reaktionen auszuprobieren. Drei Ansatzpunkte stehen im Mittelpunkt:
 
-- **Selbstmitgefühl entwickeln.** Nach einem Fehler oder Rückschlag nehmen Sie wahr, wie Sie mit sich selbst sprechen. Sie üben, den Fehler sachlich einzuordnen, sich verständnisvoll zu begegnen und einen konkreten nächsten Schritt zu wählen.
-- **Emotionen wahrnehmen und regulieren.** Sie lernen, Gefühle früh zu erkennen und zu benennen. An einer schwierigen Gesprächssituation üben Sie, kurz innezuhalten und bewusst zu entscheiden, wie Sie reagieren und was Sie ansprechen möchten.
-- **Soziale Unterstützung aufbauen.** Sie machen sichtbar, wer Ihnen Rückhalt gibt und welche Unterstützung Sie selbst anbieten können. Sie üben, konkret um Hilfe zu bitten. Im Team vereinbaren Sie, wie Sie sich früh und verlässlich gegenseitig unterstützen.
+<div class="kaesten">
+
+- **Selbstmitgefühl entwickeln** Nach einem Fehler oder Rückschlag nehmen Sie wahr, wie Sie mit sich selbst sprechen. Sie üben, den Fehler sachlich einzuordnen, sich verständnisvoll zu begegnen und einen konkreten nächsten Schritt zu wählen.
+- **Emotionen wahrnehmen und regulieren** Sie lernen, Gefühle früh zu erkennen und zu benennen. An einer schwierigen Gesprächssituation üben Sie, kurz innezuhalten und bewusst zu entscheiden, wie Sie reagieren und was Sie ansprechen möchten.
+- **Soziale Unterstützung aufbauen** Sie machen sichtbar, wer Ihnen Rückhalt gibt und welche Unterstützung Sie selbst anbieten können. Sie üben, konkret um Hilfe zu bitten. Im Team vereinbaren Sie, wie Sie sich früh und verlässlich gegenseitig unterstützen.
+
+</div>
 
 In der Einzelberatung vertiefen wir die Kompetenzen, die für Ihr Anliegen besonders wichtig sind. Im Training erproben die Teilnehmenden die Übungen und wählen eine konkrete Alltagssituation, in der sie sie anwenden. In der Teamberatung klären wir, welche Absprachen und Arbeitsbedingungen das langfristig erleichtern.
 
@@ -54,21 +63,27 @@ In der Einzelberatung vertiefen wir die Kompetenzen, die für Ihr Anliegen beson
 
 Resilienz zeigt sich darin, wie Menschen und Teams auf Belastung reagieren, sich erholen und bei Bedarf ihre Arbeitsweise anpassen. In Beratung und Training betrachten wir persönliche Handlungsmöglichkeiten und die Arbeitsbedingungen. Wer kann Prioritäten ändern? Wann braucht es Rückendeckung von der Führung? Wie wird Überlastung so angesprochen, dass das Team darauf reagieren kann?
 
-### Psychische Belastung früh wahrnehmen
+<!-- Trenner: neuer Kasten -->
 
-Wenn Fehler zunehmen, Absprachen häufiger scheitern oder jemand sich ungewohnt zurückzieht, lohnt sich ein Gespräch unter vier Augen. Solche Beobachtungen können viele Ursachen haben. Eine Führungskraft kann beschreiben, was ihr aufgefallen ist, und fragen, wie die Person ihre aktuelle Arbeitssituation erlebt. Eine Frage wie „Was würde Ihnen diese Woche konkret helfen?“ öffnet das Gespräch für Unterstützung.
+> ### Psychische Belastung früh wahrnehmen
+>
+> Wenn Fehler zunehmen, Absprachen häufiger scheitern oder jemand sich ungewohnt zurückzieht, lohnt sich ein Gespräch unter vier Augen. Solche Beobachtungen können viele Ursachen haben. Eine Führungskraft kann beschreiben, was ihr aufgefallen ist, und fragen, wie die Person ihre aktuelle Arbeitssituation erlebt. Eine Frage wie „Was würde Ihnen diese Woche konkret helfen?“ öffnet das Gespräch für Unterstützung.
+>
+> Gemeinsam lässt sich klären, was kurzfristig entlastet und wann ein Folgegespräch sinnvoll ist. Persönliche Informationen bleiben vertraulich. Bei Bedarf kann die Führungskraft auf betriebliche Anlaufstellen wie den Betriebsarzt oder eine vorhandene Mitarbeitendenberatung hinweisen.
 
-Gemeinsam lässt sich klären, was kurzfristig entlastet und wann ein Folgegespräch sinnvoll ist. Persönliche Informationen bleiben vertraulich. Bei Bedarf kann die Führungskraft auf betriebliche Anlaufstellen wie den Betriebsarzt oder eine vorhandene Mitarbeitendenberatung hinweisen.
+<!-- Trenner: neuer Kasten -->
 
-### Gesunde Führung im Alltag
+> ### Gesunde Führung im Alltag
+>
+> Gespräche helfen, wenn sie zu Entscheidungen führen. Eine Führungskraft kann zum Beispiel bei einem zusätzlichen Auftrag ausdrücklich klären, welche andere Aufgabe verschoben wird. Ein Team kann vereinbaren, wann es erreichbar sein muss, wer in einer Engpassphase vertritt und wie früh es meldet, dass Termine ins Rutschen geraten. So wird sichtbar, welche Entlastung im Team möglich ist und wo die Geschäftsführung entscheiden muss.
 
-Gespräche helfen, wenn sie zu Entscheidungen führen. Eine Führungskraft kann zum Beispiel bei einem zusätzlichen Auftrag ausdrücklich klären, welche andere Aufgabe verschoben wird. Ein Team kann vereinbaren, wann es erreichbar sein muss, wer in einer Engpassphase vertritt und wie früh es meldet, dass Termine ins Rutschen geraten. So wird sichtbar, welche Entlastung im Team möglich ist und wo die Geschäftsführung entscheiden muss.
+<!-- Trenner: neuer Kasten -->
 
-### Betriebliche Prävention mit klaren Zuständigkeiten
-
-Ein Workshop kann wiederkehrende Belastungen sichtbar machen. Danach braucht jede vereinbarte Maßnahme eine verantwortliche Person, einen Termin und eine einfache Frage für die Auswertung. Bei ständigen Unterbrechungen könnte ein Team etwa für zwei Wochen ein Zeitfenster für konzentrierte Arbeit testen und anschließend prüfen, ob dringende Anliegen weiterhin rechtzeitig bearbeitet werden.
-
-Wer psychische Belastungen im Rahmen der **Gefährdungsbeurteilung** systematisch erfasst, kann die Ergebnisse als Ausgangspunkt für solche Maßnahmen nutzen. Die Resilienzberatung kann bei der Umsetzung im Team unterstützen. Die Verantwortung für die gesetzliche Gefährdungsbeurteilung liegt beim Arbeitgeber.
+> ### Betriebliche Prävention mit klaren Zuständigkeiten
+>
+> Ein Workshop kann wiederkehrende Belastungen sichtbar machen. Danach braucht jede vereinbarte Maßnahme eine verantwortliche Person, einen Termin und eine einfache Frage für die Auswertung. Bei ständigen Unterbrechungen könnte ein Team etwa für zwei Wochen ein Zeitfenster für konzentrierte Arbeit testen und anschließend prüfen, ob dringende Anliegen weiterhin rechtzeitig bearbeitet werden.
+>
+> Wer psychische Belastungen im Rahmen der **Gefährdungsbeurteilung** systematisch erfasst, kann die Ergebnisse als Ausgangspunkt für solche Maßnahmen nutzen. Die Resilienzberatung kann bei der Umsetzung im Team unterstützen. Die Verantwortung für die gesetzliche Gefährdungsbeurteilung liegt beim Arbeitgeber.
 
 <h2 id="formate">Formate für Einzelpersonen und Teams</h2>
 
@@ -89,9 +104,13 @@ Wer psychische Belastungen im Rahmen der **Gefährdungsbeurteilung** systematisc
 
 ## Wie die Zusammenarbeit abläuft
 
-1. **Anlass klären.** Im Erstgespräch schauen wir, wann und wo Belastung entsteht, wer beteiligt ist und was sich im Alltag ändern soll.
-2. **Mit konkreten Situationen arbeiten.** Im Workshop, Coaching oder in der Beratung entwickeln wir Schritte, die zu Ihrem Team und seinen Aufgaben passen.
-3. **Vereinbarungen erproben.** Sie halten fest, wer welchen Schritt übernimmt und woran Sie erkennen, ob er hilft. Auf Wunsch werten wir die Erfahrungen gemeinsam aus.
+<div class="kaesten">
+
+1. **Anlass klären** Im Erstgespräch schauen wir, wann und wo Belastung entsteht, wer beteiligt ist und was sich im Alltag ändern soll.
+2. **Mit konkreten Situationen arbeiten** Im Workshop, Coaching oder in der Beratung entwickeln wir Schritte, die zu Ihrem Team und seinen Aufgaben passen.
+3. **Vereinbarungen erproben** Sie halten fest, wer welchen Schritt übernimmt und woran Sie erkennen, ob er hilft. Auf Wunsch werten wir die Erfahrungen gemeinsam aus.
+
+</div>
 
 ## Ein Beispiel aus dem Arbeitsalltag
 

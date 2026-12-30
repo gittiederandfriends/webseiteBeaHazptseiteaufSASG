@@ -26,10 +26,14 @@ Nach Berechnungen des Instituts für Mittelstandsforschung Bonn stehen in Bayern
 
 ## Vier Wege der Übergabe
 
+<div class="kaesten kaesten-satz">
+
 - **Innerhalb der Familie:** Sohn, Tochter oder andere Verwandte übernehmen.
 - **An Mitarbeitende oder Führungskräfte** aus dem Betrieb.
 - **An externe Führungskräfte oder Unternehmerinnen,** die den Betrieb übernehmen.
 - **Verkauf an ein anderes Unternehmen,** das den Betrieb integriert.
+
+</div>
 
 Jeder Weg hat andere Fragen. Bei der Familie vermischen sich Rolle, Beziehung und Erwartungen. Bei Mitarbeitenden fehlt oft Abstand. Bei Externen fehlt die Geschichte. Beim Verkauf an ein Unternehmen steht die Integration im Mittelpunkt (siehe [die ersten 100 Tage](/ratgeber/post-merger-integration-erste-100-tage/)).
 
@@ -44,22 +48,26 @@ Jeder Weg hat andere Fragen. Bei der Familie vermischen sich Rolle, Beziehung un
 
 ## Ein Fahrplan für die Menschenseite
 
-1. **Zielbild klären (Senior und Nachfolger/in gemeinsam):** Was soll bleiben, was darf sich ändern? Welche Werte tragen den Betrieb?
-2. **Rollen und Zeitplan vereinbaren:** Wer entscheidet was in welcher Phase? Die Übergabe von Entscheidungen erfolgt Schritt für Schritt, mit festen Terminen.
-3. **Das Team informieren und einbinden:** Früh, persönlich und ehrlich. Was ist beschlossen, was offen?
-4. **Beziehungen übergeben:** Kundenbesuche gemeinsam, Lieferanten vorstellen, Wissen dokumentieren.
-5. **Die erste Zeit begleiten:** In den ersten 100 Tagen sind Rückmeldungen wichtiger als Pläne.
-6. **Rolle des Seniors nach der Übergabe festlegen:** befristet, klar abgegrenzt, mit Regeln für Rat und Entscheidung.
-7. **Nach etwa 90 Tagen prüfen:** Passt die Rollenverteilung? Was muss nachgeschärft werden?
+<div class="kaesten">
+
+1. **Zielbild klären (Senior und Nachfolger/in gemeinsam)** Was soll bleiben, was darf sich ändern? Welche Werte tragen den Betrieb?
+2. **Rollen und Zeitplan vereinbaren** Wer entscheidet was in welcher Phase? Die Übergabe von Entscheidungen erfolgt Schritt für Schritt, mit festen Terminen.
+3. **Das Team informieren und einbinden** Früh, persönlich und ehrlich. Was ist beschlossen, was offen?
+4. **Beziehungen übergeben** Kundenbesuche gemeinsam, Lieferanten vorstellen, Wissen dokumentieren.
+5. **Die erste Zeit begleiten** In den ersten 100 Tagen sind Rückmeldungen wichtiger als Pläne.
+6. **Rolle des Seniors nach der Übergabe festlegen** Befristet, klar abgegrenzt, mit Regeln für Rat und Entscheidung.
+7. **Nach etwa 90 Tagen prüfen** Passt die Rollenverteilung? Was muss nachgeschärft werden?
+
+</div>
 
 ## Checkliste für Nachfolgerinnen und Nachfolger
 
-- Haben wir uns auf Werte und Spielregeln verständigt, nicht nur auf Zahlen?
-- Kenne ich die zehn wichtigsten Menschen im Betrieb persönlich?
-- Weiß das Team, wofür ich stehe, und was ich zunächst nicht ändere?
-- Habe ich eine Vertrauensperson außerhalb der Firma, mit der ich sprechen kann?
-- Habe ich meinen eigenen Stil gefunden, statt den des Seniors zu kopieren?
-- Habe ich im Blick, wie sich das Geschäftsmodell weiterentwickeln soll?
+> - Haben wir uns auf Werte und Spielregeln verständigt, nicht nur auf Zahlen?
+> - Kenne ich die zehn wichtigsten Menschen im Betrieb persönlich?
+> - Weiß das Team, wofür ich stehe, und was ich zunächst nicht ändere?
+> - Habe ich eine Vertrauensperson außerhalb der Firma, mit der ich sprechen kann?
+> - Habe ich meinen eigenen Stil gefunden, statt den des Seniors zu kopieren?
+> - Habe ich im Blick, wie sich das Geschäftsmodell weiterentwickeln soll?
 
 Für die Weiterentwicklung des Geschäftsmodells bringe ich zusätzlich Methoden aus der Geschäftsmodellentwicklung mit.
 

@@ -19,11 +19,15 @@ faq:
 
 Ich begleite Inhaber, Geschäftsführung und Führungskräfte, wenn sich im Betrieb etwas Grundlegendes ändert:
 
-- **Nachfolge und Generationswechsel:** Rollen zwischen Senior und Nachfolgerin klären, das Team mitnehmen. Siehe [Zusammenwachsen nach Übernahme und Nachfolge](/uebernahme-nachfolge/).
-- **Zukauf, Fusion, Zusammenlegung:** Zwei Betriebe oder Abteilungen verbinden, ohne dass die guten Leute gehen.
-- **Umstrukturierung, neue Führung, neue Abläufe:** Teams durch die Veränderung führen. Siehe [Führen, wenn sich alles ändert](/fuehren-in-veraenderung/).
-- **Teamentwicklung und Konfliktklärung:** Wenn die Zusammenarbeit klemmt oder Fronten sich verhärtet haben.
-- **Führungskräfte begleiten:** Coaching für Nachfolgerinnen, neue Führungskräfte und die Führung in der Mitte. Siehe [Führungskräfte begleiten](/fuehrungskraefte-begleiten/).
+<div class="kaesten">
+
+- **Nachfolge und Generationswechsel** Rollen zwischen Senior und Nachfolgerin klären, das Team mitnehmen. Siehe [Zusammenwachsen nach Übernahme und Nachfolge](/uebernahme-nachfolge/).
+- **Zukauf, Fusion, Zusammenlegung** Zwei Betriebe oder Abteilungen verbinden, ohne dass die guten Leute gehen.
+- **Umstrukturierung, neue Führung, neue Abläufe** Teams durch die Veränderung führen. Siehe [Führen, wenn sich alles ändert](/fuehren-in-veraenderung/).
+- **Teamentwicklung und Konfliktklärung** Wenn die Zusammenarbeit klemmt oder Fronten sich verhärtet haben.
+- **Führungskräfte begleiten** Coaching für Nachfolgerinnen, neue Führungskräfte und die Führung in der Mitte. Siehe [Führungskräfte begleiten](/fuehrungskraefte-begleiten/).
+
+</div>
 
 ## Warum jemand aus der Region?
 
@@ -31,10 +35,14 @@ Ein Betrieb im Oberland braucht keine Beraterin, die erst erklärt bekommen muss
 
 ## So läuft die Zusammenarbeit
 
+<div class="kaesten kaesten-satz">
+
 1. **Erstgespräch** per Telefon oder bei Ihnen vor Ort, kostenfrei.
 2. **Klarheit über Auftrag und Ziel:** Was soll in drei, in sechs Monaten anders sein?
 3. **Arbeit im Betrieb:** Gespräche, Workshops und Coachings finden bei Ihnen oder an einem neutralen Ort statt.
 4. **Überprüfung** nach etwa 90 Tagen.
+
+</div>
 
 Für einen kleinen, klaren Einstieg gibt es den [Integrations-Check](/integrations-check/).
 

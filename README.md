@@ -17,6 +17,10 @@ Astro-Projekt, statisch gebaut. **Alle Texte stehen in Dateien**, nie im Code. S
 
 Das Aussehen steht in `src/styles/site.css`, die Vorlagen in `src/layouts/` und `src/pages/`.
 
+## Design „Bänder“ (weiß und taupe im Wechsel)
+
+Alle Seiten haben das Design mit weißen und taupefarbenen Abschnitten im Wechsel. Regeln, Farbwerte und Ausnahmen: [`DESIGN-BAENDER.md`](DESIGN-BAENDER.md).
+
 ## Übergangsdomain und Livegang
 
 - `siteUrl` in `src/data/site.json` ist die Adresse der Seite (Canonical, Sitemap, Schema).

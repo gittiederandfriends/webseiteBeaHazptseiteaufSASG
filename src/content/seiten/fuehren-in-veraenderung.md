@@ -5,6 +5,7 @@ h1: "Change Management für Unternehmen"
 lead: "Neue Software, neue Strukturen, KI: Die Investition ist schnell beschlossen. Ob sie wirkt, entscheidet sich im Alltag, also daran, ob Mitarbeitende verstehen, warum sich etwas ändert, und bereit sind, neu zu arbeiten. Doch Projektleitung und Führungskräfte sind mit Technik, Terminen und Tagesgeschäft ausgelastet. Für Kommunikation, Beteiligung und den Umgang mit Widerständen bleibt kaum Zeit, und als Beteiligte fehlt ihnen oft der Abstand. Als externe Change-Begleiterin bringe ich beides mit: den neutralen Blick von außen und die Erfahrung aus vielen Veränderungsprozessen. Ich sorge dafür, dass Ihr Vorhaben nicht nur eingeführt wird, sondern auch ankommt. Je nach Lage mit einem Check zum Einstieg, als Sparring für Geschäftsführung und Projektleitung oder als Leitung des Change-Teilprojekts."
 claim: "Veränderung verständlich machen und gemeinsam umsetzen."
 kind: hub
+icon: change
 related: ["change-management-digitalisierungsprojekte", "fuehrungskraefte-begleiten", "ratgeber/change-kommunikation", "ratgeber/psychologische-sicherheit-im-team", "ratgeber/staerkenorientiert-fuehren"]
 faq:
   - q: "Arbeiten Sie auch bei Digitalisierungsprojekten?"
@@ -40,14 +41,18 @@ Veränderung trifft selten alle gleich. Eine neue Abteilungsstruktur, ein neues 
 
 ## Wofür Sie mich holen können
 
-- **Change-Teilprojekt leiten:** Ich plane und steuere Kommunikation, Beteiligung, Schulung und Begleitung der Betroffenen, abgestimmt mit der technischen oder fachlichen Projektleitung.
-- **Teams durch Veränderung führen:** Ich unterstütze Führungskräfte dabei, Orientierung zu geben, Gerüchte zu entschärfen und Unsicherheit anzusprechen, ohne Zusagen zu machen, die niemand halten kann. Mehr dazu im Ratgeber [Change-Kommunikation](/ratgeber/change-kommunikation/).
-- **Rollenklärung im eigenen Bereich:** Wer macht künftig was, mit welcher Befugnis? Rollen-Steckbriefe und Entscheidungsmatrix schaffen Klarheit, auch ohne Übernahme.
-- **Gespräche, die motivieren:** Feedback- und Leistungsgespräche, die auf Stärken aufbauen und trotzdem ehrlich sind. Siehe [stärkenorientiert führen](/ratgeber/staerkenorientiert-fuehren/).
-- **Psychologische Sicherheit im Team:** Ein Klima, in dem Fehler und Bedenken früh genannt werden. Siehe [psychologische Sicherheit](/ratgeber/psychologische-sicherheit-im-team/).
-- **Neue Führungskräfte einarbeiten:** Onboarding in den ersten Monaten, damit Rolle, Team und Erwartungen schnell klar sind.
-- **Workshops, Klausuren und Strategietage moderieren:** Vorbereitung, Moderation und Nachbereitung aus einer Hand.
-- **Konflikte klären:** Wenn Fronten sich verhärten, hilft ein neutraler Rahmen. Ich bin ausgebildete Wirtschaftsmediatorin.
+<div class="kaesten">
+
+- **Change-Teilprojekt leiten** Ich plane und steuere Kommunikation, Beteiligung, Schulung und Begleitung der Betroffenen, abgestimmt mit der technischen oder fachlichen Projektleitung.
+- **Teams durch Veränderung führen** Ich unterstütze Führungskräfte dabei, Orientierung zu geben, Gerüchte zu entschärfen und Unsicherheit anzusprechen, ohne Zusagen zu machen, die niemand halten kann. Mehr dazu im Ratgeber [Change-Kommunikation](/ratgeber/change-kommunikation/).
+- **Rollenklärung im eigenen Bereich** Wer macht künftig was, mit welcher Befugnis? Rollen-Steckbriefe und Entscheidungsmatrix schaffen Klarheit, auch ohne Übernahme.
+- **Gespräche, die motivieren** Feedback- und Leistungsgespräche, die auf Stärken aufbauen und trotzdem ehrlich sind. Siehe [stärkenorientiert führen](/ratgeber/staerkenorientiert-fuehren/).
+- **Psychologische Sicherheit im Team** Ein Klima, in dem Fehler und Bedenken früh genannt werden. Siehe [psychologische Sicherheit](/ratgeber/psychologische-sicherheit-im-team/).
+- **Neue Führungskräfte einarbeiten** Onboarding in den ersten Monaten, damit Rolle, Team und Erwartungen schnell klar sind.
+- **Workshops, Klausuren und Strategietage moderieren** Vorbereitung, Moderation und Nachbereitung aus einer Hand.
+- **Konflikte klären** Wenn Fronten sich verhärten, hilft ein neutraler Rahmen. Ich bin ausgebildete Wirtschaftsmediatorin.
+
+</div>
 
 ## Wie eine Begleitung aussehen kann
 

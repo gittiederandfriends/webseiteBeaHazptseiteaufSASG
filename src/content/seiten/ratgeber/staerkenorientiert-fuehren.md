@@ -34,9 +34,13 @@ Auf dieser Grundlage hat Markus Ebner das Führungsmodell PERMA-Lead® entwickel
 
 ## Was es nicht ist
 
-- **Kein Schönreden.** „Ich schaue zuerst auf das, was trägt, und dann ehrlich auf das, was wehtut.“
-- **Kein Ersatz für klare Rollen.** Stärken helfen nur, wenn Aufgaben und Befugnisse stimmen (siehe [Rollenklärung](/ratgeber/rollenklaerung-nach-der-uebernahme/)).
-- **Keine Zauberformel.** Die Wirkung hängt von Ausgangslage, Führung und Konsequenz ab.
+<div class="kaesten">
+
+- **Kein Schönreden** „Ich schaue zuerst auf das, was trägt, und dann ehrlich auf das, was wehtut.“
+- **Kein Ersatz für klare Rollen** Stärken helfen nur, wenn Aufgaben und Befugnisse stimmen (siehe [Rollenklärung](/ratgeber/rollenklaerung-nach-der-uebernahme/)).
+- **Keine Zauberformel** Die Wirkung hängt von Ausgangslage, Führung und Konsequenz ab.
+
+</div>
 
 ## Was die Forschung sagt, und was nicht
 
@@ -48,9 +52,13 @@ Eine Kennzahl wie „drei positive zu einer negativen Äußerung“ (Losada-Verh
 
 ## Drei Fragen für ein stärkenorientiertes Gespräch
 
+<div class="kaesten">
+
 1. **„Was ist in letzter Zeit gut gelaufen, und was hast du dazu beigetragen?“** Das lenkt den Blick auf das, was die Person kann.
 2. **„Was würdest du gern mehr tun?“** Das zeigt Energie und Interessen.
 3. **„Was brauchst du, damit das öfter gelingt?“** Daraus werden Vereinbarungen.
+
+</div>
 
 Danach folgt der zweite Teil: „Wo hakt es? Was erwarte ich, was erwartest du?“ Beides gehört ins gleiche Gespräch.
 

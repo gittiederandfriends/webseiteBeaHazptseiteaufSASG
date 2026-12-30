@@ -51,14 +51,24 @@ Das heißt für meine Arbeit: Ich schaue zuerst auf das, was Menschen und Teams 
 - NLP-Master (Inntal Institut)
 - Projektmanagement Basis-Level (IPMA)
 
-## Meine Stärken
+<!-- neuer Abschnitt -->
 
-Nach dem VIA-Modell der Charakterstärken: Fairness und Vergebungsbereitschaft, Kreativität und Begeisterungsfähigkeit.
+<div class="kaesten">
 
-## Netzwerk
+> ### Meine Stärken
+>
+> Nach dem VIA-Modell der Charakterstärken: Fairness und Vergebungsbereitschaft, Kreativität und Begeisterungsfähigkeit.
 
-Je nach Projekt arbeite ich mit Partnerinnen und Partnern zusammen. [Das Netzwerk kennenlernen](/friends/).
+<!-- Trenner: neuer Kasten -->
 
-## Kontakt
+> ### Netzwerk
+>
+> Je nach Projekt arbeite ich mit Partnerinnen und Partnern zusammen. [Das Netzwerk kennenlernen](/friends/).
 
-Ich arbeite von Otterfing aus und bin vor Ort bei Ihnen. Rufen Sie mich an unter [0174 9426507](tel:+491749426507) oder schreiben Sie an [bea.eder@ederandfriends.com](mailto:bea.eder@ederandfriends.com).
+<!-- Trenner: neuer Kasten -->
+
+> ### Kontakt
+>
+> Ich arbeite von Otterfing aus und bin vor Ort bei Ihnen. Rufen Sie mich an unter [0174 9426507](tel:+491749426507) oder schreiben Sie an [bea.eder@ederandfriends.com](mailto:bea.eder@ederandfriends.com).
+
+</div>

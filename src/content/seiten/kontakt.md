@@ -23,9 +23,13 @@ Rufen Sie mich an oder schreiben Sie mir eine E-Mail oder eine Signal-Nachricht,
 
 Ich komme zu Ihnen, ins Büro, ins Werk oder an einen neutralen Ort Ihrer Wahl. Schwerpunkte meiner Arbeit vor Ort:
 
-- **München:** Für Unternehmen und Führungsteams in [München](/organisationsentwicklung-muenchen/) komme ich nach Absprache in den Betrieb. Das Erstgespräch können wir auch telefonisch führen.
-- **Rosenheim:** In [Rosenheim](/organisationsentwicklung-rosenheim/) und im Umland sind Termine bei Ihnen vor Ort möglich. Das bietet sich an, wenn mehrere Personen aus Geschäftsführung oder Team teilnehmen.
-- **Oberland:** Im [bayerischen Oberland](/organisationsentwicklung-oberland/) rund um Otterfing, Holzkirchen, Miesbach, Tegernsee und Bad Tölz sind die Wege kurz. Ich fahre zu Ihnen in den Betrieb.
+<div class="kaesten">
+
+- **München** Für Unternehmen und Führungsteams in [München](/organisationsentwicklung-muenchen/) komme ich nach Absprache in den Betrieb. Das Erstgespräch können wir auch telefonisch führen.
+- **Rosenheim** In [Rosenheim](/organisationsentwicklung-rosenheim/) und im Umland sind Termine bei Ihnen vor Ort möglich. Das bietet sich an, wenn mehrere Personen aus Geschäftsführung oder Team teilnehmen.
+- **Oberland** Im [bayerischen Oberland](/organisationsentwicklung-oberland/) rund um Otterfing, Holzkirchen, Miesbach, Tegernsee und Bad Tölz sind die Wege kurz. Ich fahre zu Ihnen in den Betrieb.
+
+</div>
 
 Schreiben Sie mir kurz, worum es geht, wo Ihr Betrieb liegt und wann ich Sie am besten erreiche.
 
@@ -35,10 +39,14 @@ Nichts Besonderes. Hilfreich sind drei Angaben: **Was ist passiert** (Übernahme
 
 ## Wie das Gespräch abläuft
 
+<div class="kaesten">
+
 1. Sie schildern Ihre Lage (etwa 20 bis 30 Minuten).
 2. Ich stelle Fragen und sage, wo ich Hebel sehe.
 3. Wir klären, ob wir zusammenpassen und was ein sinnvoller erster Schritt wäre, zum Beispiel der [Integrations-Check](/integrations-check/).
 4. Wenn es passt, erhalten Sie ein schriftliches Angebot.
+
+</div>
 
 ## Einzugsgebiet
 

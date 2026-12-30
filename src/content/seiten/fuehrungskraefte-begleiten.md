@@ -6,6 +6,7 @@ eyebrow: "Coaching im Prozess"
 lead: "Wer in einer Veränderung führt, steht zwischen den Erwartungen von oben, den Sorgen des Teams und der eigenen Unsicherheit. Ich begleite Führungskräfte in genau dieser Lage: vertraulich, praxisnah und mit dem Blick auf ihre Stärken. Hierzu nutze ich den wissenschaftsbasierten Führungsansatz [PERMA-Lead®](https://www.perma-lead.com)."
 claim: "Klar führen, wenn sich Rollen und Erwartungen ändern."
 kind: angebot
+icon: coaching
 related: ["ratgeber/selbstfuehrung-in-veraenderung", "ratgeber/staerkenorientiert-fuehren", "uebernahme-nachfolge", "fuehren-in-veraenderung"]
 faq:
   - q: "Ist das ein klassisches Führungskräfte-Coaching?"
@@ -31,20 +32,28 @@ sources:
 
 ## Worum es im Coaching geht
 
+<div class="kaesten kaesten-satz">
+
 - **Die eigene Rolle klären:** Was ist jetzt meins, was nicht mehr? Wo endet meine Befugnis?
 - **Mit Unsicherheit umgehen,** bevor ich anderen Halt gebe. Selbstführung heißt hier, sich selbst zu steuern: Ziele setzen, eigene Reaktionen beobachten, Sinn und Stärken in der neuen Aufgabe finden, hinderliche Gedanken erkennen und ersetzen. Das Konzept stammt aus der Forschung zu Selbstführung (englisch: Self-Leadership) von Neck und Houghton.
 - **Stärken nutzen:** Welche Charakterstärken tragen mich in dieser Lage? Dafür nutze ich das Modell der Charakterstärken (VIA) von Peterson und Seligman.
 - **Das Team führen:** Gespräche vorbereiten, Entscheidungsspielräume festlegen, loslassen und Rahmen halten.
 - **Konflikte und schwierige Gespräche** vorbereiten und nachbesprechen.
 
+</div>
+
 Mehr zum Hintergrund finden Sie im Ratgeber [Selbstführung in Veränderung](/ratgeber/selbstfuehrung-in-veraenderung/).
 
 ## So arbeite ich
+
+<div class="kaesten kaesten-satz">
 
 1. **Kennenlerngespräch** (kostenfrei): Anliegen, Rahmen, Vertraulichkeit.
 2. **Einzelgespräche** im vereinbarten Rhythmus, bei Ihnen vor Ort oder online.
 3. **Praxisaufgaben** zwischen den Terminen, damit sich etwas im Alltag verändert.
 4. **Rückblick** am Ende: Was ist gelungen, was bleibt Aufgabe?
+
+</div>
 
 Auf Wunsch gibt es zusätzlich Team-Coaching oder ein Führungskräfte-Treffen mit kollegialer Beratung, damit Erfahrungen geteilt werden.
 

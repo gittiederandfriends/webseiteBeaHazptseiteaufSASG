@@ -1,0 +1,10 @@
+---
+import t from '../data/texte.json';
+interface Props { sources: { text: string; url?: string }[] }
+const { sources } = Astro.props;
+---
+{sources.length > 0 && (
+  <aside class="sources"><h2>{t.seiteQuellen}</h2>
+    <ul>{sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.text}</a> : s.text}</li>)}</ul>
+  </aside>
+)}
