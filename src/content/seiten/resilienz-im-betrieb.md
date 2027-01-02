@@ -31,7 +31,7 @@ cta:
 <div class="actions">
   <a class="btn" href="/kontakt/#kontakt-und-erstgespraech">Beratung oder Training anfragen</a>
   <a class="btn btn-ghost" href="#formate">Formate ansehen</a>
-  <a class="btn btn-ghost" href="/adhs-im-beruf/">ADHS-Coaching im Beruf</a>
+  <a class="btn btn-ghost" href="/adhs-im-beruf/">ADHS-Coaching und Training</a>
 </div>
 
 ## Wann Resilienz im Betrieb zum Thema wird
@@ -46,12 +46,12 @@ Aufgaben stapeln sich, Zuständigkeiten wechseln oder die nächste Veränderung 
 
 </div>
 
-## ADHS-Coaching im Beruf
+## ADHS-Coaching und Training im Beruf
 
-Viele Aufgaben gleichzeitig, ständige Unterbrechungen, wenig Struktur: Mit ADHS kostet das im Job oft besonders viel Kraft. Dafür biete ich ein eigenes Einzelcoaching an, für Mitarbeitende und für Führungskräfte.
+Viele Aufgaben gleichzeitig, ständige Unterbrechungen, wenig Struktur: Mit ADHS kostet das im Job oft besonders viel Kraft. Dafür biete ich ein eigenes Einzelcoaching für Mitarbeitende und Führungskräfte an und dazu ein eintägiges Training in der Gruppe.
 
 <div class="actions">
-  <a class="btn" href="/adhs-im-beruf/">Zum ADHS-Coaching im Beruf</a>
+  <a class="btn" href="/adhs-im-beruf/">Zum ADHS-Coaching und Training</a>
 </div>
 
 ## Resilienztraining als Kompetenzaufbau

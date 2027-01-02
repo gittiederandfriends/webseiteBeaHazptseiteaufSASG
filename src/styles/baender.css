@@ -146,3 +146,6 @@
 @media (max-width: 600px) {
   .design-baender .v5-hero h1 { font-size: min(27px, calc((100vw - 40px) / 11.6)); }
 }
+
+/* Schaltfläche in einem Kasten: Abstand zum Text darüber */
+.prose .card .actions { margin-top: 18px; }

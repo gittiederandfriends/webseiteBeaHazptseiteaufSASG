@@ -1,17 +1,17 @@
 ---
-title: "ADHS-Coaching im Beruf | eder & friends"
-description: "ADHS-Coaching im Beruf für Mitarbeitende und Führungskräfte: Prioritäten, Fokus und klare Absprachen. Mit Diplom-Psychologin Bea Eder, vor Ort und online."
-h1: "ADHS-Coaching im Beruf"
+title: "ADHS-Coaching und Training im Beruf | eder & friends"
+description: "ADHS-Coaching und Training im Beruf: Einzelcoaching vor Ort oder online und ein Trainingstag im Raum München. Mit Diplom-Psychologin Bea Eder."
+h1: "ADHS-Coaching und Training im Beruf"
 eyebrow: "Für Mitarbeitende und Führungskräfte"
 claim: "Arbeiten, wie es zu Ihnen passt."
-lead: "Der Kopf ist voller Ideen, der Posteingang auch, und die wichtigste Aufgabe liegt seit Tagen. Im Coaching finden wir Arbeitsweisen, die zu Ihnen und zu Ihrem Job passen: vertraulich, praktisch und mit Blick auf Ihre Stärken."
+lead: "Der Kopf ist voller Ideen, der Posteingang auch, und die wichtigste Aufgabe liegt seit Tagen. Im Coaching finden wir Arbeitsweisen, die zu Ihnen und zu Ihrem Job passen: vertraulich, praktisch und mit Blick auf Ihre Stärken. Im eintägigen ADHS-Training lernen Sie ADHS besser verstehen, gemeinsam mit anderen Berufstätigen."
 kind: angebot
 design: baender
 portrait:
   src: "/img/bea.jpg"
   alt: "Bea Eder, Diplom-Psychologin"
-updated: "2026-12-28"
-related: ["resilienz-im-betrieb", "fuehrungskraefte-begleiten", "ratgeber/selbstfuehrung-in-veraenderung"]
+updated: "2027-01-02"
+related: ["adhs-training", "resilienz-im-betrieb", "fuehrungskraefte-begleiten", "ratgeber/selbstfuehrung-in-veraenderung"]
 faq:
   - q: "Brauche ich für das Coaching eine ADHS-Diagnose?"
     a: "Nein. Sie können mit oder ohne Diagnose kommen. Entscheidend ist, was Sie in Ihrem Arbeitsalltag verändern möchten."
@@ -36,7 +36,23 @@ cta:
 
 <div class="actions">
   <a class="btn" href="/kontakt/#kontakt-und-erstgespraech">Erstgespräch vereinbaren</a>
+  <a class="btn" href="/adhs-training/">ADHS-Training</a>
   <a class="btn btn-ghost" href="#ablauf">So läuft das Coaching ab</a>
+</div>
+
+## Coaching oder Training: Was passt zu Ihnen?
+
+<div class="teaser-grid">
+  <section class="card">
+    <h3>ADHS-Coaching</h3>
+    <p>Einzeln und vertraulich. Wir arbeiten an Ihrer konkreten Situation im Beruf, in Ihrem Tempo, vor Ort oder online.</p>
+    <p><a href="#ablauf">So läuft das Coaching ab</a></p>
+  </section>
+  <section class="card">
+    <h3>ADHS-Training</h3>
+    <p>Ein Tag in der Gruppe im Raum München. Sie erfahren, was ADHS ausmacht, und bekommen einen ersten Einblick, wie ADHS-Coaching funktionieren kann.</p>
+    <div class="actions"><a class="btn" href="/adhs-training/">Zum ADHS-Training</a></div>
+  </section>
 </div>
 
 ## Kommt Ihnen das bekannt vor?
