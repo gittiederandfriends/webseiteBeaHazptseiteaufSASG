@@ -25,6 +25,8 @@ faq:
     a: "Nein. Das Training vermittelt Wissen über ADHS und Anregungen für den Arbeitsalltag. Für Diagnose, Behandlung und Medikamente sind ärztliche und psychotherapeutische Praxen zuständig."
   - q: "Wo findet das Training statt?"
     a: "In Präsenz im Raum München. Den genauen Ort gebe ich bekannt, sobald er feststeht."
+  - q: "Wie lange dauert das Training?"
+    a: "Einen Tag, von 9 bis 17:30 Uhr."
   - q: "Was kostet die Teilnahme?"
     a: "Der Preis steht noch nicht fest. Wenn Sie mir Ihren Wunschtermin schreiben, schicke ich Ihnen den Preis zu, sobald er feststeht. Erst danach entscheiden Sie verbindlich."
   - q: "Was ist der Unterschied zum ADHS-Coaching?"
@@ -85,19 +87,19 @@ Ein Samstag, ein vollständiges Training. Suchen Sie sich den Tag aus, der Ihnen
 <div class="grid3">
   <section class="card">
     <h3>Samstag, 24. April 2027</h3>
-    <p>Eintägig, in Präsenz im Raum München</p>
+    <p>9 bis 17:30 Uhr, in Präsenz im Raum München. Der Seminarort wird noch bekannt gegeben.</p>
   </section>
   <section class="card">
     <h3>Samstag, 26. Juni 2027</h3>
-    <p>Eintägig, in Präsenz im Raum München</p>
+    <p>9 bis 17:30 Uhr, in Präsenz im Raum München. Der Seminarort wird noch bekannt gegeben.</p>
   </section>
   <section class="card">
     <h3>Samstag, 16. Oktober 2027</h3>
-    <p>Eintägig, in Präsenz im Raum München</p>
+    <p>9 bis 17:30 Uhr, in Präsenz im Raum München. Der Seminarort wird noch bekannt gegeben.</p>
   </section>
 </div>
 
-Schreiben Sie mir einfach, welchen Termin Sie buchen möchten. Ort, Uhrzeit und Preis schicke ich Ihnen, sobald sie feststehen. Verbindlich wird Ihre Buchung erst, wenn Sie alle Angaben kennen und zusagen.
+Schreiben Sie mir einfach, welchen Termin Sie buchen möchten. Seminarort und Preis schicke ich Ihnen, sobald sie feststehen. Verbindlich wird Ihre Buchung erst, wenn Sie alle Angaben kennen und zusagen.
 
 <div class="actions">
   <a class="btn" href="mailto:bea.eder@ederandfriends.com?subject=ADHS-Training%20buchen">Training buchen</a>
