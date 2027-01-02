@@ -22,7 +22,7 @@ faq:
   - q: "Erfährt mein Arbeitgeber von meiner Teilnahme?"
     a: "Von mir nicht. Ob Sie im Betrieb darüber sprechen, entscheiden allein Sie."
   - q: "Ersetzt das Training eine Diagnose oder Behandlung?"
-    a: "Nein. Das Training vermittelt Wissen über ADHS und Anregungen für den Arbeitsalltag. Für Diagnose, Behandlung und Medikamente sind ärztliche und psychotherapeutische Praxen zuständig."
+    a: "Nein, es ist auch keine Therapie. Das Training vermittelt Wissen über ADHS und Anregungen für den Arbeitsalltag. Für Diagnose, Behandlung und Medikamente sind ärztliche und psychotherapeutische Praxen zuständig."
   - q: "Wo findet das Training statt?"
     a: "In Präsenz im Raum München. Den genauen Ort gebe ich bekannt, sobald er feststeht."
   - q: "Wie lange dauert das Training?"
@@ -31,6 +31,8 @@ faq:
     a: "Der Preis steht noch nicht fest. Wenn Sie mir Ihren Wunschtermin schreiben, schicke ich Ihnen den Preis zu, sobald er feststeht. Erst danach entscheiden Sie verbindlich."
   - q: "Was ist der Unterschied zum ADHS-Coaching?"
     a: "Im Training lernen Sie in der Gruppe Grundlagen zu ADHS kennen. Im Coaching arbeiten wir zu zweit an Ihrer persönlichen Situation im Beruf. Beides geht unabhängig voneinander."
+sources:
+  - text: "Philipsen, A., Rösler, M., Retz, W. & D’Amelio, R.: Psychoedukation und Coaching ADHS im Erwachsenenalter. Urban & Fischer, S. 80–91."
 cta:
   title: "Haben Sie Fragen zum Training?"
   text: "Rufen Sie mich an oder schreiben Sie mir. Angaben zu einer Diagnose brauche ich dafür nicht."
@@ -59,16 +61,34 @@ Sie bekommen verständliches Wissen, Beispiele aus dem Berufsalltag und Zeit, be
 <div class="kaesten">
 
 - **ADHS verstehen** Was ist ADHS, und was ist ein Klischee? Sie erfahren, wie sich ADHS bei Erwachsenen zeigt und was es mit Aufmerksamkeit, Antrieb und innerer Unruhe auf sich hat.
-- **Den eigenen Arbeitsalltag einordnen** Wo kostet ADHS Sie Kraft, und wann läuft es gut? Sie erkennen typische Muster und sehen klarer, welche Bedingungen Ihnen guttun.
-- **Gut mit ADHS arbeiten** Anfangen, dranbleiben, Prioritäten setzen, Unterbrechungen begrenzen: Sie lernen erste Ansätze kennen und überlegen, welche davon zu Ihrem Job passen.
-- **Stärken sehen und nutzen** ADHS ist mehr als eine Liste von Schwierigkeiten. Wir schauen auch darauf, was Ihnen leichtfällt und wie Sie mehr davon in Ihre Arbeit bringen.
+- **Den eigenen Standort bestimmen** Wo geht es drunter und drüber, und was klappt schon gut? Sie schauen sich Ihre Lebens- und Arbeitsbereiche einzeln an. Oft ist das Bild danach freundlicher als gedacht.
+- **Organisation und Struktur** Anfangen, dranbleiben, Zeit realistisch einschätzen: Sie finden heraus, was Sie immer wieder ausbremst, und wählen Hilfen aus, die zu Ihrem Job passen.
+- **Mit Stress umgehen** Was setzt Sie unter Druck, von außen und von innen? Sie lernen, Ihre Warnzeichen früh zu bemerken, und sammeln, was Ihnen in solchen Momenten guttut.
+- **Fair mit sich selbst sein** Wann ist gut eigentlich gut genug? Sie überprüfen Ihre Ansprüche, setzen sich erreichbare Ziele und üben, Erfolge auch als Erfolge zu sehen.
+- **Stärken sehen und nutzen** Neugierig, spontan, flexibel: Ob eine Eigenschaft stört oder hilft, hängt auch vom Umfeld ab. Wir schauen, wo Ihre Stärken bei der Arbeit am besten zum Tragen kommen.
 
 </div>
+
+## Ein kleiner Vorgeschmack
+
+Viele Stolpersteine im Arbeitsalltag wiederholen sich. Wer seine eigenen kennt, kann gezielt etwas dagegen setzen. Ein paar Beispiele:
+
+<div class="kaesten">
+
+- **Sie legen los, ohne Plan?** Teilen Sie die Aufgabe in kleine Schritte und beginnen Sie mit dem ersten.
+- **Der Tag ist immer zu kurz?** Verplanen Sie höchstens 60 Prozent Ihrer Zeit. Der Rest füllt sich von allein.
+- **Sie sagen schnell Ja?** Schauen Sie erst in den Kalender und sagen Sie dann zu. Am besten gibt es nur einen Kalender für alles.
+- **Sie verzetteln sich?** Schalten Sie aus, was Sie ablenkt, bevor Sie anfangen, und nicht erst, wenn es stört.
+
+</div>
+
+Nicht jeder Tipp passt zu jedem Menschen. Im Training finden Sie heraus, was für Sie funktioniert.
 
 ## Was Sie mitnehmen
 
 - **Verständnis:** Sie können besser einordnen, warum manches so viel Kraft kostet.
 - **Erste Ideen für den Alltag:** Sie wissen, was Sie in Ihrer nächsten Arbeitswoche ausprobieren möchten.
+- **Hilfe für stressige Tage:** Sie haben eine persönliche Sammlung, auf die Sie zurückgreifen können, wenn es eng wird.
 - **Worte dafür:** Es fällt Ihnen leichter zu sagen, was Sie zum guten Arbeiten brauchen, wenn Sie das möchten.
 - **Austausch:** Sie treffen andere Berufstätige, denen Sie vieles nicht lange erklären müssen.
 
