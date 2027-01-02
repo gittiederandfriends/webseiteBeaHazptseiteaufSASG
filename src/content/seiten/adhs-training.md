@@ -1,10 +1,10 @@
 ---
 title: "ADHS-Training für Berufstätige in München | eder & friends"
-description: "Eintägiges ADHS-Training in München für Menschen mit ADHS im Arbeitsleben: ADHS verstehen und Coaching kennenlernen. Drei Samstage 2027, 15 Plätze."
+description: "Eintägiges ADHS-Training in München für Menschen mit ADHS im Arbeitsleben: Grundlagen verstehen, gut damit umgehen. Drei Samstage 2027, 15 Plätze."
 h1: "ADHS-Training"
 eyebrow: "Ein Tag für Menschen mit ADHS im Arbeitsleben"
-claim: "ADHS verstehen und Coaching kennenlernen."
-lead: "An einem Samstag im Raum München erfahren Sie verständlich, was ADHS ausmacht und wie es sich im Alltag und im Beruf zeigt. Außerdem bekommen Sie einen ersten Einblick, wie ADHS-Coaching Sie unterstützen kann."
+claim: "Ein guter Umgang mit ADHS im Arbeitsleben."
+lead: "Viele Ideen, schnelle Gedanken, und trotzdem bleibt die wichtigste Aufgabe liegen? An einem Samstag im Raum München lernen Sie die Grundlagen kennen: was bei ADHS anders läuft, warum gute Vorsätze allein oft nicht reichen und was Ihnen den Arbeitsalltag leichter machen kann. Verständlich erklärt, nah an der Praxis und gemeinsam mit Menschen, die das kennen."
 kind: angebot
 design: baender
 portrait:
@@ -14,13 +14,19 @@ updated: "2027-01-02"
 related: ["adhs-im-beruf", "resilienz-im-betrieb", "ueber-bea"]
 faq:
   - q: "Brauche ich eine ADHS-Diagnose, um teilzunehmen?"
-    a: "Nein, einen Nachweis brauchen Sie nicht. Das Training richtet sich an Menschen mit ADHS. Wenn Sie unsicher sind, ob es für Sie passt, sprechen Sie mich gerne an."
+    a: "Nein, einen Nachweis brauchen Sie nicht. Das Training richtet sich an Menschen mit ADHS, auch wenn Sie sich gerade erst mit dem Thema beschäftigen. Wenn Sie unsicher sind, ob es für Sie passt, sprechen Sie mich gerne an."
+  - q: "Brauche ich Vorkenntnisse?"
+    a: "Nein. Wir fangen bei den Grundlagen an und erklären alles verständlich. Wenn Sie schon einiges über ADHS gelesen haben, können Sie Ihr Wissen ordnen und auf Ihren Arbeitsalltag übertragen."
+  - q: "Muss ich in der Gruppe von mir erzählen?"
+    a: "Nein. Was und wie viel Sie von sich erzählen, entscheiden Sie selbst. Zuhören ist genauso in Ordnung."
+  - q: "Erfährt mein Arbeitgeber von meiner Teilnahme?"
+    a: "Von mir nicht. Ob Sie im Betrieb darüber sprechen, entscheiden allein Sie."
   - q: "Ersetzt das Training eine Diagnose oder Behandlung?"
-    a: "Nein. Das Training vermittelt Wissen über ADHS. Für Diagnose, Behandlung und Medikamente sind ärztliche und psychotherapeutische Praxen zuständig."
+    a: "Nein. Das Training vermittelt Wissen über ADHS und Anregungen für den Arbeitsalltag. Für Diagnose, Behandlung und Medikamente sind ärztliche und psychotherapeutische Praxen zuständig."
   - q: "Wo findet das Training statt?"
     a: "In Präsenz im Raum München. Den genauen Ort gebe ich bekannt, sobald er feststeht."
   - q: "Was kostet die Teilnahme?"
-    a: "Der Preis steht noch nicht fest. Wenn Sie sich unverbindlich vormerken lassen, schicke ich Ihnen Preis und Anmeldeunterlagen zu, sobald beides vorliegt."
+    a: "Der Preis steht noch nicht fest. Wenn Sie mir Ihren Wunschtermin schreiben, schicke ich Ihnen den Preis zu, sobald er feststeht. Erst danach entscheiden Sie verbindlich."
   - q: "Was ist der Unterschied zum ADHS-Coaching?"
     a: "Im Training lernen Sie in der Gruppe Grundlagen zu ADHS kennen. Im Coaching arbeiten wir zu zweit an Ihrer persönlichen Situation im Beruf. Beides geht unabhängig voneinander."
 cta:
@@ -30,30 +36,51 @@ cta:
 ---
 
 <div class="actions">
-  <a class="btn" href="mailto:bea.eder@ederandfriends.com?subject=ADHS-Training%3A%20bitte%20vormerken">Unverbindlich vormerken</a>
+  <a class="btn" href="mailto:bea.eder@ederandfriends.com?subject=ADHS-Training%20buchen">Training buchen</a>
   <a class="btn btn-ghost" href="#termine">Termine ansehen</a>
 </div>
 
+## Kennen Sie solche Arbeitstage?
+
+- Sie haben zehn Dinge angefangen, und das wichtigste liegt noch da.
+- Kurz vor dem Termin läuft es plötzlich. Davor ging stundenlang nichts.
+- Eine Nachricht, eine Rückfrage, und der Faden ist weg.
+- Was Sie begeistert, geht leicht von der Hand. Die Reisekostenabrechnung wartet seit Wochen.
+- Abends sind Sie erschöpft und fragen sich, warum es bei anderen so einfach aussieht.
+
+Mit Faulheit oder fehlendem Willen hat das nichts zu tun. Wer versteht, was bei ADHS anders läuft, kann freundlicher mit sich umgehen und gezielter ausprobieren, was hilft. Genau dafür ist dieser Tag da.
+
 ## Was Sie an diesem Tag erwartet
 
-<div class="teaser-grid">
-  <section class="card">
-    <h3>ADHS verstehen</h3>
-    <p>Sie erfahren, was ADHS ausmacht und wie es sich im Alltag und bei der Arbeit zeigt. Fachleute nennen das Psychoedukation: verständliches Wissen, mit dem Sie sich selbst besser einordnen können.</p>
-  </section>
-  <section class="card">
-    <h3>Coaching kennenlernen</h3>
-    <p>Sie bekommen einen ersten Einblick, wie ADHS-Coaching funktionieren kann. So können Sie danach in Ruhe entscheiden, ob es für Sie das Richtige ist.</p>
-  </section>
+Sie bekommen verständliches Wissen, Beispiele aus dem Berufsalltag und Zeit, beides auf Ihre eigene Situation zu übertragen. Fachleute nennen das Psychoedukation. Um diese Themen geht es:
+
+<div class="kaesten">
+
+- **ADHS verstehen** Was ist ADHS, und was ist ein Klischee? Sie erfahren, wie sich ADHS bei Erwachsenen zeigt und was es mit Aufmerksamkeit, Antrieb und innerer Unruhe auf sich hat.
+- **Den eigenen Arbeitsalltag einordnen** Wo kostet ADHS Sie Kraft, und wann läuft es gut? Sie erkennen typische Muster und sehen klarer, welche Bedingungen Ihnen guttun.
+- **Gut mit ADHS arbeiten** Anfangen, dranbleiben, Prioritäten setzen, Unterbrechungen begrenzen: Sie lernen erste Ansätze kennen und überlegen, welche davon zu Ihrem Job passen.
+- **Stärken sehen und nutzen** ADHS ist mehr als eine Liste von Schwierigkeiten. Wir schauen auch darauf, was Ihnen leichtfällt und wie Sie mehr davon in Ihre Arbeit bringen.
+
 </div>
+
+## Was Sie mitnehmen
+
+- **Verständnis:** Sie können besser einordnen, warum manches so viel Kraft kostet.
+- **Erste Ideen für den Alltag:** Sie wissen, was Sie in Ihrer nächsten Arbeitswoche ausprobieren möchten.
+- **Worte dafür:** Es fällt Ihnen leichter zu sagen, was Sie zum guten Arbeiten brauchen, wenn Sie das möchten.
+- **Austausch:** Sie treffen andere Berufstätige, denen Sie vieles nicht lange erklären müssen.
+
+Ein Tag löst nicht alles. Er gibt Ihnen eine gute Grundlage, auf der Sie weitermachen können.
 
 ## Für wen das Training gedacht ist
 
-Für Menschen mit ADHS, vor allem für Berufstätige. Ob Sie im Team arbeiten oder selbst ein Team führen, spielt keine Rolle. Die Gruppe hat höchstens 15 Teilnehmende.
+Für Menschen mit ADHS, die im Berufsleben stehen. Ob Sie im Team arbeiten, selbst ein Team führen oder selbstständig sind, spielt keine Rolle. Sie brauchen keine Vorkenntnisse.
+
+Die Gruppe hat höchstens 15 Teilnehmende. So bleibt Raum für Ihre Fragen und für den Austausch untereinander.
 
 <h2 id="termine">Termine 2027</h2>
 
-Jeder Termin ist ein vollständiges Training. Sie suchen sich den Tag aus, der Ihnen passt.
+Ein Samstag, ein vollständiges Training. Suchen Sie sich den Tag aus, der Ihnen passt.
 
 <div class="grid3">
   <section class="card">
@@ -70,14 +97,14 @@ Jeder Termin ist ein vollständiges Training. Sie suchen sich den Tag aus, der I
   </section>
 </div>
 
-Ort, Uhrzeit und Preis gebe ich bekannt, sobald sie feststehen. Schreiben Sie mir, welcher Termin Sie interessiert, dann melde ich mich bei Ihnen.
+Schreiben Sie mir einfach, welchen Termin Sie buchen möchten. Ort, Uhrzeit und Preis schicke ich Ihnen, sobald sie feststehen. Verbindlich wird Ihre Buchung erst, wenn Sie alle Angaben kennen und zusagen.
 
 <div class="actions">
-  <a class="btn" href="mailto:bea.eder@ederandfriends.com?subject=ADHS-Training%3A%20bitte%20vormerken">Unverbindlich vormerken</a>
+  <a class="btn" href="mailto:bea.eder@ederandfriends.com?subject=ADHS-Training%20buchen">Training buchen</a>
 </div>
 
 ## Wer das Training leitet
 
-Ich bin Bea Eder, Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie. Seit 2013 arbeite ich als Trainerin, Beraterin und Coach. Das Training führe ich gemeinsam mit einer Kollegin durch. [Mehr über mich](/ueber-bea/).
+Ich bin Bea Eder, Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie. Über 20 Jahre habe ich in der Personalarbeit Mitarbeitende und Führungskräfte begleitet, seit 2013 arbeite ich auch als Trainerin, Beraterin und Coach. Ich weiß deshalb, wie Arbeitstage in Unternehmen wirklich aussehen. Das Thema ADHS kenne ich außerdem aus meinem familiären Umfeld sehr gut. Das Training führe ich gemeinsam mit einer Kollegin durch. [Mehr über mich](/ueber-bea/).
 
 Sie möchten lieber einzeln an Ihrer Situation arbeiten? Dann ist das [ADHS-Coaching im Beruf](/adhs-im-beruf/) der passende Weg.

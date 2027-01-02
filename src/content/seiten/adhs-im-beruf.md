@@ -50,7 +50,7 @@ cta:
   </section>
   <section class="card">
     <h3>ADHS-Training</h3>
-    <p>Ein Tag in der Gruppe im Raum München. Sie erfahren, was ADHS ausmacht, und bekommen einen ersten Einblick, wie ADHS-Coaching funktionieren kann.</p>
+    <p>Ein Tag in der Gruppe im Raum München. Sie lernen die Grundlagen kennen und bekommen erste Ideen für einen guten Umgang mit ADHS im Arbeitsleben.</p>
     <div class="actions"><a class="btn" href="/adhs-training/">Zum ADHS-Training</a></div>
   </section>
 </div>
