@@ -114,4 +114,6 @@ Vorab lernen wir uns in einem kostenfreien Erstgespräch kennen.
 
 Ich bin Bea Eder, Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie. Über 20 Jahre habe ich in der Personalarbeit Mitarbeitende und Führungskräfte begleitet, seit 2013 arbeite ich auch als Trainerin, Beraterin und Coach. Ich kenne deshalb beide Seiten: was Menschen brauchen, um gut zu arbeiten, und was im Betrieb machbar ist.
 
+Derzeit in Weiterbildung zur ADHS-Trainerin für Erwachsene (nach Lauth)
+
 Das Thema ADHS kenne ich außerdem aus meinem familiären Umfeld sehr gut. Deshalb kann ich die Herausforderungen gut nachvollziehen und unterstütze Sie gerne dabei, Ihren Weg im Beruf zu finden. [Mehr über mich](/ueber-bea/).
