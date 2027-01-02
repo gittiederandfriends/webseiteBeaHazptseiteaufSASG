@@ -95,6 +95,21 @@ An solchen Situationen setzen wir im Coaching an.
   </section>
 </div>
 
+## Ein kleiner Vorgeschmack
+
+Viele Stolpersteine im Arbeitsalltag wiederholen sich. Wer seine eigenen kennt, kann gezielt etwas dagegen setzen. Ein paar Beispiele:
+
+<div class="kaesten">
+
+- **Sie legen los, ohne Plan?** Teilen Sie die Aufgabe in kleine Schritte und beginnen Sie mit dem ersten.
+- **Der Tag ist immer zu kurz?** Verplanen Sie höchstens 60 Prozent Ihrer Zeit. Der Rest füllt sich von allein.
+- **Sie sagen schnell Ja?** Schauen Sie erst in den Kalender und sagen Sie dann zu. Am besten gibt es nur einen Kalender für alles.
+- **Sie verzetteln sich?** Schalten Sie aus, was Sie ablenkt, bevor Sie anfangen, und nicht erst, wenn es stört.
+
+</div>
+
+Nicht jeder Tipp passt zu jedem Menschen. Im Coaching finden wir gemeinsam heraus, was für Sie funktioniert.
+
 <h2 id="ablauf">So läuft das Coaching ab</h2>
 
 Ich arbeite nach dem Coaching-Konzept aus dem Manual „Psychoedukation und Coaching ADHS im Erwachsenenalter“ von D’Amelio, Retz, Philipsen und Rösler. Es führt in acht Stufen vom Anliegen zum Ergebnis. Den Schwerpunkt lege ich auf Ihren Beruf. Wir nehmen uns immer nur ein Vorhaben auf einmal vor.

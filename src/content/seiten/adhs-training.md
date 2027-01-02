@@ -69,21 +69,6 @@ Sie bekommen verständliches Wissen, Beispiele aus dem Berufsalltag und Zeit, be
 
 </div>
 
-## Ein kleiner Vorgeschmack
-
-Viele Stolpersteine im Arbeitsalltag wiederholen sich. Wer seine eigenen kennt, kann gezielt etwas dagegen setzen. Ein paar Beispiele:
-
-<div class="kaesten">
-
-- **Sie legen los, ohne Plan?** Teilen Sie die Aufgabe in kleine Schritte und beginnen Sie mit dem ersten.
-- **Der Tag ist immer zu kurz?** Verplanen Sie höchstens 60 Prozent Ihrer Zeit. Der Rest füllt sich von allein.
-- **Sie sagen schnell Ja?** Schauen Sie erst in den Kalender und sagen Sie dann zu. Am besten gibt es nur einen Kalender für alles.
-- **Sie verzetteln sich?** Schalten Sie aus, was Sie ablenkt, bevor Sie anfangen, und nicht erst, wenn es stört.
-
-</div>
-
-Nicht jeder Tipp passt zu jedem Menschen. Im Training finden Sie heraus, was für Sie funktioniert.
-
 ## Was Sie mitnehmen
 
 - **Verständnis:** Sie können besser einordnen, warum manches so viel Kraft kostet.
