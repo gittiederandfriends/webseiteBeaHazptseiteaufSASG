@@ -107,6 +107,23 @@ Schreiben Sie mir einfach, welchen Termin Sie buchen möchten. Seminarort und Pr
 
 ## Wer das Training leitet
 
-Ich bin Bea Eder, Diplom-Psychologin mit Schwerpunkt Arbeits- und Organisationspsychologie. Über 20 Jahre habe ich in der Personalarbeit Mitarbeitende und Führungskräfte begleitet, seit 2013 arbeite ich auch als Trainerin, Beraterin und Coach. Ich weiß deshalb, wie Arbeitstage in Unternehmen wirklich aussehen. Das Thema ADHS kenne ich außerdem aus meinem familiären Umfeld sehr gut. Das Training führe ich gemeinsam mit einer Kollegin durch. [Mehr über mich](/ueber-bea/).
+Zwei Fachfrauen führen Sie gemeinsam durch den Tag.
+
+<div class="teaser-grid leitung">
+  <section class="card">
+    <img src="/img/bea.jpg" alt="Bea Eder" width="160" height="160" loading="lazy" />
+    <h3>Bea Eder</h3>
+    <p class="network-role">Diplom-Psychologin, Trainerin und Coach</p>
+    <p>Über 20 Jahre Personalarbeit, seit 2013 auch Trainerin, Beraterin und Coach. Sie weiß, wie Arbeitstage in Unternehmen wirklich aussehen, und kennt das Thema ADHS auch aus ihrem familiären Umfeld.</p>
+    <p><a href="/ueber-bea/">Mehr über Bea Eder</a></p>
+  </section>
+  <section class="card">
+    <!-- PLATZHALTER: Foto und Kurzbeschreibung liefert Bea Eder nach. Vor dem Livegang ersetzen. -->
+    <div class="foto-folgt">Foto folgt</div>
+    <h3>Dr. Angela Schmidt</h3>
+    <p class="network-role">Psychiaterin</p>
+    <p>Die Kurzbeschreibung folgt.</p>
+  </section>
+</div>
 
 Sie möchten lieber einzeln an Ihrer Situation arbeiten? Dann ist das [ADHS-Coaching im Beruf](/adhs-im-beruf/) der passende Weg.

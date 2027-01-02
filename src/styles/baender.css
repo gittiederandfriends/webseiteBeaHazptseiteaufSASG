@@ -149,3 +149,8 @@
 
 /* Schaltfläche in einem Kasten: Abstand zum Text darüber */
 .prose .card .actions { margin-top: 18px; }
+
+/* Leitung eines Trainings: Personen als Kästen nebeneinander, Foto oben */
+.prose .leitung { margin-top: 28px; }
+.prose .leitung :is(img, .foto-folgt) { display: block; width: 160px; height: 160px; margin: 0 0 20px; border-radius: 50%; object-fit: cover; }
+.prose .leitung .foto-folgt { display: grid; place-items: center; border: 1px dashed var(--ink-soft); color: var(--ink-soft); font-size: 15px; }
